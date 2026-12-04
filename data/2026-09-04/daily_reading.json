@@ -5970,5 +5970,621 @@
         "explanation_zh": "第四段指出年度訂閱會自動續約，若不想被收取下一年費用，須在續約日前至少七天取消，因此答案是 (D)。"
       }
     ]
+  },
+  {
+    "date": "2026-11-15",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Road Closures for the Brookhaven Harbor Half Marathon",
+        "meta": [
+          {
+            "label": "Issued by:",
+            "value": "Brookhaven Department of Transportation"
+          }
+        ],
+        "paragraphs": [
+          "The ninth annual Brookhaven Harbor Half Marathon will take place on Sunday, November 22. About 4,000 runners are expected, and several downtown streets will be closed to traffic during the event.",
+          "From 5:00 A.M. to 1:00 P.M., Shore Drive will be closed between Elm Street and Lighthouse Point. Kendall Avenue will be closed from 6:30 A.M. to 11:00 A.M. while runners pass through the business district. Vehicles parked on either street after midnight on Saturday will be towed at the owner's expense.",
+          "City bus routes 4 and 12 will be detoured along Grant Boulevard until the roads reopen. Riders can check updated stop locations on the Brookhaven Transit app. Residents who need to leave the closed area by car during the event should use the exit at Pearl Street, where police officers will direct traffic.",
+          "Volunteers are still needed to staff water stations along the route. Those interested should register at www.brookhavenhalf.org by November 18. Each volunteer will receive an event T-shirt and a free breakfast."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the notice?",
+        "question_zh": "這則公告的目的為何?",
+        "options": [
+          "To recruit runners for a race",
+          "To inform residents about street closures for an event",
+          "To announce a new bus route",
+          "To explain an increase in parking fees"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告說明半程馬拉松舉辦當天市區多條道路將封閉，並說明公車改道與車輛拖吊等事項，目的是通知居民活動期間的道路封閉，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Until what time will Kendall Avenue be closed?",
+        "question_zh": "Kendall Avenue 會封閉到幾點?",
+        "options": [
+          "1:00 P.M.",
+          "6:30 A.M.",
+          "5:00 A.M.",
+          "11:00 A.M."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段提到 Kendall Avenue 從早上 6:30 封閉到上午 11:00；下午 1:00 是 Shore Drive 的解封時間，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will happen to vehicles parked on Shore Drive after midnight on Saturday?",
+        "question_zh": "星期六午夜過後停在 Shore Drive 的車輛會怎樣?",
+        "options": [
+          "They will be towed.",
+          "They will receive a warning.",
+          "They will be moved to Pearl Street for free.",
+          "They will be charged a daily fee."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段指出星期六午夜後停在這兩條街上的車輛將被拖吊，費用由車主負擔，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What are volunteers asked to do by November 18?",
+        "question_zh": "志工被要求在 11 月 18 日前做什麼?",
+        "options": [
+          "Pick up their T-shirts",
+          "Register online",
+          "Attend a training session",
+          "Contact the police department"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一段請有意擔任志工者在 11 月 18 日前到 www.brookhavenhalf.org 報名，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Westbrook Farmers' Market – Winter Vendor Stall Application",
+        "meta": [
+          {
+            "label": "Submitted:",
+            "value": "November 10"
+          }
+        ],
+        "paragraphs": [
+          "Applicant: Priya Raman, Owner, Hillside Honey Co. Phone: 555-0187. E-mail: priya@hillsidehoney.com",
+          "Products to be sold: Raw honey, beeswax candles, and honey-based skin care products. All honey is produced at our farm in Corwin Valley.",
+          "Market season: Saturdays, December 5 through February 27, 8:00 A.M. to 1:00 P.M., indoors at the Westbrook Community Hall.",
+          "Stall type requested (check one): [ ] Standard table, 6 feet – $25 per Saturday   [X] Corner table, 8 feet – $35 per Saturday   [ ] Full-season standard table – $260",
+          "Electrical outlet needed: Yes (additional $5 per Saturday). The applicant will bring an extension cord.",
+          "Notes from applicant: I would like to offer free tasting samples of our honey. Please let me know if a food handler's permit is required for this.",
+          "Office use only: Application received November 10. Stall assigned: C-3. Payment for the first four Saturdays is due by November 28. Health permit: required for samples – a copy must be submitted before December 5."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What does Hillside Honey Co. sell?",
+        "question_zh": "Hillside Honey Co. 販售什麼?",
+        "options": [
+          "Fresh vegetables",
+          "Baked goods",
+          "Honey and honey-based products",
+          "Handmade furniture"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表格中列出販售商品為生蜂蜜、蜂蠟蠟燭與蜂蜜保養品，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much will Ms. Raman pay for each Saturday, including the electrical outlet?",
+        "question_zh": "包含電源插座在內，Raman 女士每個星期六要付多少錢?",
+        "options": [
+          "$25",
+          "$30",
+          "$35",
+          "$40"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "申請人勾選的是每週六 35 美元的轉角攤位，另外需要電源插座每週六加收 5 美元，合計 40 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What did Ms. Raman ask about?",
+        "question_zh": "Raman 女士詢問了什麼事?",
+        "options": [
+          "The location of the community hall",
+          "Whether a permit is needed to offer samples",
+          "The cost of a full-season table",
+          "The date the market opens"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "申請人備註中詢問提供免費試吃是否需要食品從業人員許可證，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is indicated about the market?",
+        "question_zh": "關於這個市集，文中提到什麼?",
+        "options": [
+          "It takes place on Saturdays at a community hall.",
+          "It is held outdoors in the town square.",
+          "It is open until 3:00 P.M.",
+          "It begins in November."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表格寫明市集於 12 月 5 日至 2 月 27 日的每週六，在 Westbrook 社區活動中心室內舉行，營業到下午 1 點，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "type": "double",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Quote for Catalog Translation",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Linnea Holm, Verbatim Bridge Translations"
+          },
+          {
+            "label": "To:",
+            "value": "Daniel Okafor, Sunvale Kitchenware"
+          },
+          {
+            "label": "Date:",
+            "value": "November 11"
+          },
+          {
+            "label": "Subject:",
+            "value": "Quote for product catalog translation"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Okafor,",
+          "Thank you for sending us your spring product catalog. As requested, here is our quote for translating the 48-page catalog into Spanish, French, and Japanese.",
+          "Our standard rate is $0.14 per word. The catalog contains approximately 12,000 words, so each language will cost about $1,680. Because you are ordering three languages at once, we can offer a 10 percent discount on the total. Standard delivery is 15 business days after we receive your approval. Express delivery in 8 business days is available for an additional 25 percent.",
+          "Every translation is reviewed by a second linguist who specializes in consumer products. We also provide formatted files ready for printing at no extra cost. Please note that any text changes made after translation begins will be billed separately.",
+          "If you would like to proceed, simply reply to this e-mail with your preferred delivery option.",
+          "Best regards,\nLinnea Holm, Project Manager"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Reply Regarding the Translation Quote",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Daniel Okafor, Sunvale Kitchenware"
+          },
+          {
+            "label": "To:",
+            "value": "Linnea Holm, Verbatim Bridge Translations"
+          },
+          {
+            "label": "Date:",
+            "value": "November 12"
+          },
+          {
+            "label": "Subject:",
+            "value": "RE: Quote for product catalog translation"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Holm,",
+          "Thank you for the detailed quote. We would like to go ahead with all three languages. However, we have decided to launch our products in Japan two weeks earlier than planned, so the Japanese version must be ready as soon as possible. Please use express delivery for Japanese only and standard delivery for the other two languages.",
+          "Also, our product team is still finalizing prices for six items on pages 30 to 33. I will send the updated pages by November 16. Could your translators begin with the other sections in the meantime so that no time is lost?",
+          "Finally, please send the invoice to our accounts department at ap@sunvalekitchen.com rather than to me.",
+          "Regards,\nDaniel Okafor, Marketing Director"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What type of business is Verbatim Bridge?",
+        "question_zh": "Verbatim Bridge 是什麼類型的公司?",
+        "options": [
+          "A printing company",
+          "A translation service",
+          "A kitchenware manufacturer",
+          "A marketing agency"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一封電子郵件中 Holm 女士提供將型錄翻譯成西班牙文、法文與日文的報價，可知 Verbatim Bridge 是翻譯公司，因此答案是 (B)。"
+      },
+      {
+        "question_en": "About how many words does the catalog contain?",
+        "question_zh": "這份型錄大約有多少字?",
+        "options": [
+          "1,680",
+          "4,800",
+          "12,000",
+          "15,000"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第一封電子郵件提到型錄約有 12,000 字；1,680 是每種語言的費用(美元)，因此答案是 (C)。"
+      },
+      {
+        "question_en": "According to the first e-mail, what is indicated about formatted files?",
+        "question_zh": "根據第一封電子郵件，關於排版好的檔案提到什麼?",
+        "options": [
+          "They are provided at no extra cost.",
+          "They take 8 business days to prepare.",
+          "They must be approved by Mr. Okafor.",
+          "They are available only in Japanese."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第一封電子郵件說明公司會免費提供可直接印刷的排版檔案，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Mr. Okafor request express delivery for the Japanese version?",
+        "question_zh": "Okafor 先生為什麼要求日文版採快速交件?",
+        "options": [
+          "The Japanese catalog is longer.",
+          "A discount applies only to express orders.",
+          "Japanese translators are in short supply.",
+          "The product launch in Japan has been moved up."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二封電子郵件提到公司決定將日本的產品上市時間提前兩週，所以日文版必須盡快完成，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will Mr. Okafor most likely send by November 16?",
+        "question_zh": "Okafor 先生在 11 月 16 日前最可能寄出什麼?",
+        "options": [
+          "A signed contract",
+          "Payment for the translation",
+          "Updated pages with final prices",
+          "A list of new products"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二封電子郵件說產品團隊仍在確認第 30 到 33 頁六項商品的價格，更新後的頁面會在 11 月 16 日前寄出，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is suggested about the Japanese translation?",
+        "question_zh": "關於日文翻譯，文中暗示了什麼?",
+        "options": [
+          "It will be completed in 15 business days.",
+          "It will cost more than the Spanish translation.",
+          "It will be reviewed by Mr. Okafor.",
+          "It will not include pages 30 to 33."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一封電子郵件提到快速交件需加收 25% 費用，而第二封電子郵件要求只有日文版採快速交件，所以日文版的費用會高於採標準交件的西班牙文版，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "FreshFold Laundry – Pickup and Delivery Now in Ashton Heights",
+        "meta": [
+          {
+            "label": "Phone:",
+            "value": "555-0142"
+          },
+          {
+            "label": "Website:",
+            "value": "www.freshfoldlaundry.com"
+          }
+        ],
+        "paragraphs": [
+          "Too busy to do laundry? FreshFold Laundry has expanded its pickup and delivery service to the Ashton Heights neighborhood. Schedule a pickup through our app or website, leave your bag at your door, and we'll return your clothes clean and folded within 48 hours.",
+          "Wash-and-fold service costs $1.90 per pound, with a minimum order of 15 pounds. Dry cleaning is priced per item, starting at $6 for shirts and $14 for suits. Pickup and delivery are free for orders over $30; smaller orders are charged a $5 delivery fee.",
+          "To celebrate our expansion, first-time customers in Ashton Heights will receive 25 percent off their first order when they enter the code ASHTON25 before December 15. Customers who sign up for weekly service will also receive a free FreshFold laundry bag.",
+          "Please note that we do not accept leather, fur, or items labeled \"hand wash only.\" Business customers such as restaurants and fitness centers should call our commercial team for special pricing."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "這則廣告在宣傳什麼?",
+        "options": [
+          "A laundry service expanding to a new area",
+          "A clothing store's seasonal sale",
+          "Job openings at a dry cleaner",
+          "A new washing machine model"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告開頭說明 FreshFold Laundry 將收送洗衣服務擴展到 Ashton Heights 地區，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is the lowest possible price for a wash-and-fold order, not including delivery fees?",
+        "question_zh": "不含運費，水洗摺疊服務的最低訂單金額是多少?",
+        "options": [
+          "$6.00",
+          "$19.00",
+          "$28.50",
+          "$30.00"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "水洗摺疊每磅 1.90 美元，最低訂購量為 15 磅，1.90 乘以 15 等於 28.50 美元，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How can new customers receive a discount?",
+        "question_zh": "新客戶要如何獲得折扣?",
+        "options": [
+          "By signing up for weekly service",
+          "By entering a code before December 15",
+          "By ordering more than 15 pounds",
+          "By referring a friend"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段指出首次消費的客戶在 12 月 15 日前輸入代碼 ASHTON25 即可享首單七五折；每週服務送的是洗衣袋而非折扣，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What items will FreshFold NOT accept?",
+        "question_zh": "FreshFold 不接受下列哪一種物品?",
+        "options": [
+          "Suits",
+          "Shirts",
+          "Towels from a fitness center",
+          "Leather jackets"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一段寫明不接受皮革、毛皮或標示「僅限手洗」的衣物，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Sponsorship of the Riverside Chamber Orchestra Winter Concert",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Margaret Ellison, Development Director, Riverside Chamber Orchestra"
+          },
+          {
+            "label": "To:",
+            "value": "Tomas Varga, Owner, Varga Bakery & Café"
+          },
+          {
+            "label": "Date:",
+            "value": "November 12"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Varga,",
+          "On behalf of the Riverside Chamber Orchestra, I would like to thank you for supporting our concerts over the past three seasons. The pastries your café provided at our spring reception were enjoyed by everyone who attended.",
+          "I am writing to invite Varga Bakery & Café to become a sponsor of our Winter Concert, which will be held on December 19 at the Lindell Opera House. This year, the orchestra will perform music from film soundtracks, and we expect an audience of around 900 people.",
+          "Silver sponsors ($500) will have their business name printed in the concert program. Gold sponsors ($1,200) will also receive four complimentary tickets and a display table in the lobby during intermission. Instead of a cash donation, we would also gladly accept refreshments for the post-concert reception as a Silver-level contribution.",
+          "To be listed in the program, sponsors must confirm by November 30, when the program goes to the printer. Please contact me at 555-0163 or mellison@riversidechamber.org with any questions.",
+          "Sincerely,\nMargaret Ellison"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why did Ms. Ellison write the letter?",
+        "question_zh": "Ellison 女士為什麼寫這封信?",
+        "options": [
+          "To order pastries for a staff party",
+          "To announce the cancellation of a concert",
+          "To invite a business to sponsor a concert",
+          "To request a donation of musical instruments"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段說明寫信是為了邀請 Varga Bakery & Café 成為冬季音樂會的贊助商，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about Varga Bakery & Café?",
+        "question_zh": "關於 Varga Bakery & Café，文中提到什麼?",
+        "options": [
+          "It has supported the orchestra before.",
+          "It recently opened a second location.",
+          "It is located near the opera house.",
+          "It sells concert tickets."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信件開頭感謝對方過去三季對樂團音樂會的支持，並提到春季酒會的糕點由該店提供，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What do Gold sponsors receive that Silver sponsors do not?",
+        "question_zh": "金級贊助商可得到哪一項銀級贊助商沒有的回饋?",
+        "options": [
+          "Their name in the program",
+          "Free tickets",
+          "A discount on future concerts",
+          "A meeting with the conductor"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段指出金級贊助商除了名字印在節目單上，還可獲得四張免費門票與大廳展示桌；名字印在節目單上是兩級都有的，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Why must sponsors confirm by November 30?",
+        "question_zh": "贊助商為什麼必須在 11 月 30 日前確認?",
+        "options": [
+          "The concert will be sold out.",
+          "Ticket prices will increase.",
+          "The lobby will be reserved.",
+          "The program will be sent to be printed."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一段說明節目單會在 11 月 30 日送印，贊助商須在此之前確認才能被列入，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Hollis Bay Aquarium – Behind-the-Scenes Tours",
+        "meta": [
+          {
+            "label": "Location:",
+            "value": "210 Wharf Road, Hollis Bay"
+          },
+          {
+            "label": "Reservations:",
+            "value": "www.hollisbayaquarium.org/tours"
+          }
+        ],
+        "paragraphs": [
+          "Have you ever wondered how we care for more than 3,000 sea creatures? Starting December 1, Hollis Bay Aquarium is offering guided behind-the-scenes tours that take visitors into areas normally closed to the public.",
+          "On the 60-minute Keeper's Tour, you'll visit our food preparation kitchen, see the filtration systems that keep our tanks clean, and watch staff feed the sharks from above the main tank. Tours begin at 10:00 A.M. and 2:00 P.M., Wednesday through Sunday, and are limited to 12 people.",
+          "Tickets are $18 for adults and $12 for children ages 8 to 15, in addition to regular admission. For safety reasons, children under 8 cannot join the tour, and all participants must wear closed-toe shoes. Aquarium members receive a 50 percent discount on tour tickets.",
+          "Groups of 8 or more, such as schools and companies, may book a private tour on Mondays or Tuesdays by calling our education office at 555-0129. Reservations are strongly recommended, as tours often sell out on weekends."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "這則廣告在宣傳什麼?",
+        "options": [
+          "A new shark exhibit",
+          "An aquarium membership sale",
+          "A job opening for animal keepers",
+          "Guided tours of areas usually closed to visitors"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "廣告說明水族館自 12 月 1 日起推出導覽，帶遊客進入平常不對外開放的區域，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How long does the Keeper's Tour last?",
+        "question_zh": "Keeper's Tour 進行多久?",
+        "options": [
+          "30 minutes",
+          "One hour",
+          "Two hours",
+          "Ninety minutes"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段寫明 Keeper's Tour 為 60 分鐘，也就是一小時，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How much would an aquarium member pay for an adult tour ticket?",
+        "question_zh": "水族館會員購買一張成人導覽票需付多少錢?",
+        "options": [
+          "$9",
+          "$6",
+          "$12",
+          "$18"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "成人導覽票為 18 美元，會員可享五折，18 乘以 0.5 等於 9 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is indicated about private group tours?",
+        "question_zh": "關於團體私人導覽，文中提到什麼?",
+        "options": [
+          "They are offered on weekends only.",
+          "They can be booked online.",
+          "They are available early in the week.",
+          "They include free admission."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "最後一段指出 8 人以上團體可透過電話預約星期一或星期二的私人導覽，也就是一週的前段，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Greenleaf Interiors – Office Plant Service Request Form",
+        "meta": [
+          {
+            "label": "Date Submitted:",
+            "value": "November 21"
+          },
+          {
+            "label": "Company:",
+            "value": "Orinda Architecture Group"
+          },
+          {
+            "label": "Contact:",
+            "value": "Mei Takahashi, Office Manager"
+          }
+        ],
+        "paragraphs": [
+          "Service requested: Monthly plant maintenance for our second-floor offices (approximately 40 plants), beginning in January. Our current provider will be closing its business at the end of December.",
+          "Preferred visit time: Friday mornings before 10:00 A.M., when our design studio is quiet. Please note that all deliveries must use the loading entrance on Clay Street, as the building's main lobby is being renovated until March.",
+          "Additional requests: We would like a quote for replacing six large floor plants in the reception area that are no longer healthy. We are also interested in learning more about your seasonal flower displays for our client meeting room.",
+          "Billing: We would prefer to be invoiced quarterly rather than monthly. A representative may reach me at extension 214 to arrange an on-site assessment.",
+          "For office use only — On-site assessment scheduled: December 3. Assigned technician: Joon Park."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is Orinda Architecture Group looking for a new plant service?",
+        "question_zh": "Orinda Architecture Group 為什麼要找新的植物照護服務？",
+        "options": [
+          "It is moving to a new building.",
+          "Its current provider is going out of business.",
+          "It was unhappy with the quality of service.",
+          "It is adding a third floor to its offices."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一段提到目前的服務廠商將在 12 月底結束營業，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is indicated about the building?",
+        "question_zh": "關於這棟大樓，文中提到什麼？",
+        "options": [
+          "It was recently sold.",
+          "It is closed on Friday mornings.",
+          "It has a new parking area.",
+          "Its main lobby is under renovation."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段說明大樓主大廳正在整修到 3 月，所以送貨須走 Clay Street 的卸貨入口，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does Ms. Takahashi request a price estimate for?",
+        "question_zh": "Takahashi 女士要求針對哪一項提供報價？",
+        "options": [
+          "Replacing several plants in the reception area",
+          "Weekly watering of the meeting room plants",
+          "Removing plants from the second floor",
+          "Delivering flowers to clients"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段寫明她想要接待區六株狀況不佳的大型落地植物的更換報價，因此答案是 (A)。"
+      },
+      {
+        "question_en": "When will a Greenleaf Interiors employee most likely first visit the office?",
+        "question_zh": "Greenleaf Interiors 的員工最可能在什麼時候第一次到辦公室？",
+        "options": [
+          "On November 21",
+          "In January",
+          "On December 3",
+          "In March"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表單最下方的公司內部欄位顯示現場評估安排在 12 月 3 日，由技師 Joon Park 前往，早於 1 月開始的例行服務，因此答案是 (C)。"
+      }
+    ]
   }
 ]
