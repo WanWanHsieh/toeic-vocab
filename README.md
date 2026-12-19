@@ -4,6 +4,8 @@
 
 **線上使用：<https://wanwanhsieh.github.io/toeic-vocab/>**
 
+> 🎡 更多作品都在 **[小丸童樂園](https://wanwanhsieh.github.io/xiaowantong-park/)**
+
 ![首頁：今日任務、連續天數與月曆](docs/images/home-desktop.png)
 
 ## 功能
