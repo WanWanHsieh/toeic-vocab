@@ -6586,5 +6586,699 @@
         "explanation_zh": "表單最下方的公司內部欄位顯示現場評估安排在 12 月 3 日，由技師 Joon Park 前往，早於 1 月開始的例行服務，因此答案是 (C)。"
       }
     ]
+  },
+  {
+    "date": "2026-11-22",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Gondola Inspection at Silverpine Mountain Resort",
+        "meta": [
+          {
+            "label": "Posted:",
+            "value": "November 22"
+          }
+        ],
+        "paragraphs": [
+          "Silverpine Mountain Resort would like to inform guests that the Summit Gondola will be closed from December 1 to December 5 for its annual safety inspection. During this period, engineers from the manufacturer will test the cables, cabins, and emergency braking systems, as required by state regulations.",
+          "Guests who wish to reach the Summit Lodge during the closure may use the Eagle Chairlift, which will operate from 8:30 A.M. to 4:00 P.M. Please note that the chairlift is not suitable for visitors carrying large equipment, such as sleds or snowboards wider than 30 centimeters.",
+          "The Summit Lodge restaurant will remain open, but it will serve a reduced menu, because food deliveries normally travel up the mountain by gondola. Hot drinks and sandwiches will be available as usual.",
+          "Guests holding a multi-day lift pass that includes any of the closure dates may request a free one-day extension at the ticket office in the main village. Requests must be made by December 20. We apologize for any inconvenience and thank you for your understanding."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the notice?",
+        "question_zh": "這則公告的目的是什麼？",
+        "options": [
+          "To advertise a new chairlift",
+          "To announce a temporary closure",
+          "To introduce a new restaurant menu",
+          "To explain a change in ticket prices"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一段說明 Summit Gondola 將在 12 月 1 日至 5 日因年度安全檢查暫停營運，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What will engineers do during the closure?",
+        "question_zh": "停駛期間工程師會做什麼？",
+        "options": [
+          "Install new cabins",
+          "Train resort staff",
+          "Test safety systems",
+          "Extend the cable route"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第一段提到製造商的工程師會檢測纜線、車廂與緊急煞車系統，也就是測試安全系統，因此答案是 (C)。"
+      },
+      {
+        "question_en": "Why will the Summit Lodge restaurant offer fewer items?",
+        "question_zh": "Summit Lodge 餐廳為什麼會提供較少的餐點？",
+        "options": [
+          "Some cooks will be on vacation.",
+          "The kitchen is being renovated.",
+          "Fewer guests are expected.",
+          "Supplies usually arrive by gondola."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段說明食材平常是靠纜車運上山，停駛期間只能提供精簡菜單，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What can holders of some multi-day passes do?",
+        "question_zh": "持有部分多日券的旅客可以做什麼？",
+        "options": [
+          "Receive an extra day of use",
+          "Get a full refund",
+          "Ride the chairlift for free",
+          "Bring large equipment on the chairlift"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段提到持有涵蓋停駛日期之多日券的旅客，可在 12 月 20 日前到售票處申請免費延長一天，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Rescheduling Your Podcast Recording Session",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Dana Whitlock, Studio Nine Audio"
+          },
+          {
+            "label": "To:",
+            "value": "Priya Raman"
+          },
+          {
+            "label": "Date:",
+            "value": "November 23"
+          },
+          {
+            "label": "Subject:",
+            "value": "Your December 2 recording session"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Raman,",
+          "Thank you for booking Studio B to record three episodes of your podcast, Small Business Stories, on December 2. Unfortunately, I must ask whether you could change your session. A water pipe above Studio B leaked last night, and although no equipment was damaged, the room's soundproofing panels need to be replaced before we can use it again.",
+          "I can offer you two options. First, you could keep your original date and record in Studio A, which is larger and normally costs $20 more per hour. We would charge you only the Studio B rate. Second, you could move to December 9, when Studio B will be ready. If you choose the second option, we will include one hour of free audio editing.",
+          "Whichever option you choose, your guest speakers are welcome to arrive 30 minutes early to test their microphones. Please reply by November 26 so that we can update our schedule.",
+          "Best regards,\nDana Whitlock\nBooking Manager, Studio Nine Audio"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is Ms. Whitlock writing to Ms. Raman?",
+        "question_zh": "Whitlock 女士為什麼寫信給 Raman 女士？",
+        "options": [
+          "To confirm a payment",
+          "To ask her to change a booking",
+          "To recommend a podcast guest",
+          "To announce new studio prices"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段說明 Studio B 漏水、隔音板須更換，因此詢問對方能否調整錄音時段，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is indicated about Studio A?",
+        "question_zh": "關於 Studio A，文中提到什麼？",
+        "options": [
+          "It is usually more expensive than Studio B.",
+          "It was damaged by water.",
+          "It is reserved on December 2.",
+          "It has new soundproofing panels."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段提到 Studio A 比較大，平常每小時多收 20 美元，表示通常比 Studio B 貴，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What will Ms. Raman receive if she records on December 9?",
+        "question_zh": "如果 Raman 女士改在 12 月 9 日錄音，她會得到什麼？",
+        "options": [
+          "A discount on Studio A",
+          "A free microphone",
+          "Extra time for her guests",
+          "A free editing service"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段說明若改到 12 月 9 日錄音，將贈送一小時免費音訊剪輯，因此答案是 (D)。"
+      },
+      {
+        "question_en": "By when should Ms. Raman respond?",
+        "question_zh": "Raman 女士應該在何時之前回覆？",
+        "options": [
+          "December 2",
+          "December 9",
+          "November 26",
+          "November 23"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "倒數第二段請對方在 11 月 26 日前回覆，以便更新排程，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Harrowgate Car Rental – Winter Weekend Rates",
+        "meta": [
+          {
+            "label": "Website:",
+            "value": "www.harrowgaterental.com"
+          }
+        ],
+        "paragraphs": [
+          "Planning a holiday trip? From December 1 to February 28, Harrowgate Car Rental is offering special weekend rates at all 14 of its locations. Pick up a compact car on Friday and return it by noon on Monday for just $89, or choose a sport utility vehicle (SUV) for $139.",
+          "Every winter rental comes with snow tires and an ice scraper at no extra charge. Customers traveling to mountain areas may also add a ski rack to the roof for $10 per day.",
+          "Members of the Harrowgate Rewards program earn double points on all weekend rentals during the promotion. Joining is free and takes only a few minutes on our Web site.",
+          "Please note that weekend rates are available only when you book online at least 48 hours in advance. Drivers must be at least 21 years old, and an additional fee applies to drivers under 25. One-way rentals between locations are not included in this offer."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "這則廣告在宣傳什麼？",
+        "options": [
+          "A car repair service",
+          "Discounted rental prices",
+          "A new rental location",
+          "Ski equipment for sale"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告說明 12 月 1 日至 2 月 28 日期間，所有據點都提供週末特惠租車價格，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is included with every winter rental?",
+        "question_zh": "每筆冬季租車都附有什麼？",
+        "options": [
+          "A ski rack",
+          "A GPS device",
+          "Snow tires",
+          "Free fuel"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段寫明每筆冬季租車都免費附雪胎和除冰刮刀；滑雪架則每天須另付 10 美元，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is mentioned about the Harrowgate Rewards program?",
+        "question_zh": "關於 Harrowgate Rewards 會員方案，文中提到什麼？",
+        "options": [
+          "It costs nothing to join.",
+          "It is only for drivers over 25.",
+          "It offers free upgrades.",
+          "It ends on February 28."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段提到加入 Harrowgate Rewards 免費，只需在網站上花幾分鐘，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Which customer would NOT be able to get the weekend rate?",
+        "question_zh": "哪一位顧客無法享有週末優惠價？",
+        "options": [
+          "A 23-year-old driver booking online",
+          "A customer renting an SUV",
+          "A customer traveling to the mountains",
+          "A customer returning the car to a different location"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一段指出不同據點之間的單程租車不適用此優惠，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "type": "double",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Old Mill Brewery Hall – Private Event Booking Request",
+        "meta": [
+          {
+            "label": "Submitted:",
+            "value": "November 18"
+          },
+          {
+            "label": "Name:",
+            "value": "Carlos Ibarra"
+          },
+          {
+            "label": "Organization:",
+            "value": "Ferrante Engineering"
+          }
+        ],
+        "paragraphs": [
+          "Event type and date: Year-end staff appreciation dinner on Friday, December 18, from 6:00 P.M. to 10:00 P.M.",
+          "Expected number of guests: 85 (employees and their partners). Space requested: the Barrel Room, which we understand can hold up to 100 seated guests.",
+          "Food and drinks: We would like the three-course dinner package. About 15 guests will require vegetarian meals, and two guests have nut allergies. We would also like a selection of non-alcoholic drinks, as several employees will be driving home.",
+          "Other requests: We plan to present awards after dinner and will need a microphone and a screen for a short slideshow. We would also like to know whether parking is available for guests.",
+          "Budget: Approximately $7,500. Please contact me at cibarra@ferrante-eng.com or 555-0187."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Your December 18 Booking at Old Mill Brewery Hall",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Hannah Ostrowski, Events Coordinator, Old Mill Brewery Hall"
+          },
+          {
+            "label": "To:",
+            "value": "Carlos Ibarra"
+          },
+          {
+            "label": "Date:",
+            "value": "November 20"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Ibarra,",
+          "Thank you for choosing Old Mill Brewery Hall for Ferrante Engineering's year-end dinner. I am pleased to confirm that the Barrel Room is available on December 18. Our chef can easily prepare vegetarian meals, and our kitchen staff will make sure that the dishes for guests with nut allergies are prepared separately.",
+          "Our three-course dinner package costs $78 per person and includes a choice of five non-alcoholic drinks. For a group of your size, this comes to $6,630 before tax. The microphone and projection screen are provided free of charge, but the projector itself must be rented for $50.",
+          "Regarding parking, our own lot has only 20 spaces. However, the city garage on Pine Street is a two-minute walk away and is free after 6:00 P.M.",
+          "To hold the date, we require a deposit of 25 percent of the estimated total by November 27. Please let me know if you have any further questions.",
+          "Kind regards,\nHannah Ostrowski"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the event Mr. Ibarra is planning?",
+        "question_zh": "Ibarra 先生籌辦的活動目的是什麼？",
+        "options": [
+          "To welcome new clients",
+          "To celebrate a company anniversary",
+          "To thank employees at the end of the year",
+          "To launch a new product"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表單第一項寫明活動是年終員工感謝晚宴，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is suggested about the Barrel Room?",
+        "question_zh": "關於 Barrel Room，文中暗示什麼？",
+        "options": [
+          "It is large enough for Mr. Ibarra's group.",
+          "It has its own parking area.",
+          "It is usually booked in December.",
+          "It was recently renovated."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表單提到 Barrel Room 最多可容納 100 位入座賓客，而預計人數為 85 人，空間足夠，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does Ms. Ostrowski say about the guests with nut allergies?",
+        "question_zh": "Ostrowski 女士對堅果過敏的賓客有什麼說明？",
+        "options": [
+          "They should bring their own meals.",
+          "Their meals will be prepared separately.",
+          "They will be seated at a separate table.",
+          "They must inform the chef in advance."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "電子郵件第二段說廚房人員會確保堅果過敏賓客的餐點分開準備，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What will Mr. Ibarra most likely have to pay extra for?",
+        "question_zh": "Ibarra 先生最可能需要額外付費的是什麼？",
+        "options": [
+          "A microphone",
+          "Vegetarian meals",
+          "Non-alcoholic drinks",
+          "A projector"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "表單提到頒獎後要播放投影片，而郵件說明麥克風和投影幕免費，但投影機須另付 50 美元租用，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is indicated about the cost of the dinner package?",
+        "question_zh": "關於晚餐套餐的費用，文中提到什麼？",
+        "options": [
+          "It exceeds Mr. Ibarra's budget.",
+          "It includes parking fees.",
+          "It is within Mr. Ibarra's budget.",
+          "It must be paid in full by November 27."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表單預算約 7,500 美元，郵件報價為稅前 6,630 美元，在預算之內；11 月 27 日前只需支付 25% 訂金，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What does Ms. Ostrowski suggest guests do?",
+        "question_zh": "Ostrowski 女士建議賓客怎麼做？",
+        "options": [
+          "Park in a nearby garage",
+          "Arrive before 6:00 P.M.",
+          "Use public transportation",
+          "Share rides with coworkers"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "郵件第四段提到場地停車場只有 20 個車位，但步行兩分鐘的 Pine Street 市立停車場晚上 6 點後免費，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "memo",
+        "title": "Memo: New Document Shredding Schedule at Dorsey & Lam",
+        "meta": [
+          {
+            "label": "To:",
+            "value": "All staff"
+          },
+          {
+            "label": "From:",
+            "value": "Gregory Lam, Office Administrator"
+          },
+          {
+            "label": "Date:",
+            "value": "November 26"
+          },
+          {
+            "label": "Subject:",
+            "value": "Disposal of confidential documents"
+          }
+        ],
+        "paragraphs": [
+          "Starting Monday, December 7, Dorsey & Lam will change the way confidential paper documents are destroyed. Until now, an outside company has collected the locked gray bins on each floor every two weeks. Because several bins have become full before the collection date, we have signed a new contract with SecureShred, which will visit our office every Monday and Thursday.",
+          "In addition, the old gray bins will be replaced by larger blue bins with narrower openings. The new bins will be delivered on Friday, December 4, after 5:00 P.M., so please do not place anything in the gray bins after noon that day.",
+          "As a reminder, client files, contracts, and any papers containing personal information must never be put in the regular recycling containers. Magazines, envelopes, and other non-confidential paper should still go in recycling, since SecureShred charges by weight.",
+          "If you have a large amount of material to dispose of, such as old case files, please contact me at extension 330 at least one week in advance so that I can arrange a special pickup."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is the firm changing its shredding service?",
+        "question_zh": "這家事務所為什麼要更換碎紙服務？",
+        "options": [
+          "The old company went out of business.",
+          "The bins were sometimes full before pickup.",
+          "Clients requested a more secure service.",
+          "The firm is moving to a new office."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一段說明好幾個文件箱在收取日前就已經滿了，所以改與 SecureShred 簽約，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How often will SecureShred visit the office?",
+        "question_zh": "SecureShred 多久會到辦公室一次？",
+        "options": [
+          "Once every two weeks",
+          "Once a week",
+          "Twice a week",
+          "Every day"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第一段寫明 SecureShred 每週一和週四到辦公室，也就是一週兩次，因此答案是 (C)。"
+      },
+      {
+        "question_en": "Why should employees put magazines in recycling containers?",
+        "question_zh": "員工為什麼應該把雜誌丟進一般回收箱？",
+        "options": [
+          "To reduce shredding costs",
+          "To protect client information",
+          "To make room in the blue bins",
+          "To follow city regulations"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段說明雜誌、信封等非機密紙張仍應丟回收，因為 SecureShred 依重量收費，這樣可降低碎紙費用，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What are employees asked to do on December 4?",
+        "question_zh": "員工在 12 月 4 日被要求做什麼？",
+        "options": [
+          "Clean out their desks",
+          "Contact Mr. Lam",
+          "Pick up the new blue bins",
+          "Stop using the gray bins in the afternoon"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段提到新文件箱於 12 月 4 日下午 5 點後送達，當天中午過後請勿再將文件放入灰色文件箱，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "type": "triple",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Pembrook Event Rentals – Winter Celebration Packages",
+        "meta": [
+          {
+            "label": "Website:",
+            "value": "www.pembrookrentals.com"
+          }
+        ],
+        "paragraphs": [
+          "Hosting a holiday party, a wedding, or a company celebration this winter? Pembrook Event Rentals has everything you need to turn any outdoor space into a memorable venue.",
+          "Our Cozy Package ($450) includes a heated 6-by-9-meter tent, 60 folding chairs, and string lighting. Our Grand Package ($980) includes a heated 10-by-15-meter tent, 120 padded chairs, 15 round tables with linens, and a portable dance floor.",
+          "All packages include delivery, setup, and removal within 40 kilometers of our warehouse in Dalton. A travel fee of $2 per kilometer applies beyond this distance.",
+          "Book before December 10 and receive 10 percent off any package. Because demand is high in December, we recommend reserving at least three weeks before your event."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Question About the Grand Package",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Aisha Coleman"
+          },
+          {
+            "label": "To:",
+            "value": "Pembrook Event Rentals"
+          },
+          {
+            "label": "Date:",
+            "value": "November 27"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I am organizing a winter festival for the Kingsley Rowing Club on January 16. We expect about 110 guests, so I am interested in your Grand Package. The event will take place next to the club's boathouse on Lake Morrow, which is about 55 kilometers from Dalton.",
+          "I have two questions. First, could we replace the dance floor with a small stage for a band? Second, would it be possible to set up the tent on January 15, the day before the event, so that our volunteers can decorate it?",
+          "Thank you,\nAisha Coleman"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Reply from Pembrook Event Rentals",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Victor Haines, Pembrook Event Rentals"
+          },
+          {
+            "label": "To:",
+            "value": "Aisha Coleman"
+          },
+          {
+            "label": "Date:",
+            "value": "November 28"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Coleman,",
+          "Thank you for your interest in our Grand Package. We would be glad to replace the dance floor with a 4-by-3-meter stage at no additional cost. Setting up the tent on January 15 is also possible, although we would need to add a rental charge of $150 for the extra day.",
+          "Since your boathouse is outside our standard delivery area, a travel fee will be added to your total. If you reserve your package by December 10, the 10 percent discount will still apply even though your event is in January.",
+          "Best regards,\nVictor Haines"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is NOT included in the Cozy Package?",
+        "question_zh": "Cozy Package 不包含下列哪一項？",
+        "options": [
+          "A heated tent",
+          "Folding chairs",
+          "Round tables",
+          "String lighting"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告第二段列出 Cozy Package 含暖氣帳篷、60 張折疊椅和燈串；圓桌只包含在 Grand Package 中，因此答案是 (C)。"
+      },
+      {
+        "question_en": "According to the advertisement, why should customers reserve early?",
+        "question_zh": "根據廣告，顧客為什麼應該提早預訂？",
+        "options": [
+          "Prices will rise in January.",
+          "Many people rent equipment in December.",
+          "Setup takes three weeks.",
+          "The warehouse closes for the holidays."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告最後一段提到 12 月需求很高，建議至少在活動前三週預訂，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Who most likely is Ms. Coleman?",
+        "question_zh": "Coleman 女士最可能是什麼人？",
+        "options": [
+          "A member of a sports club",
+          "A professional musician",
+          "A wedding planner",
+          "An employee of Pembrook Event Rentals"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二篇郵件中 Coleman 女士表示她正為 Kingsley Rowing Club 籌辦冬季活動，地點在俱樂部的船屋旁，可推知她是運動俱樂部的成員，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Ms. Coleman want the tent set up early?",
+        "question_zh": "Coleman 女士為什麼希望提早搭好帳篷？",
+        "options": [
+          "To test the heating system",
+          "To hold a rehearsal for the band",
+          "To avoid bad weather",
+          "To give volunteers time to decorate"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Coleman 女士在信中說希望 1 月 15 日先搭好帳篷，讓志工可以佈置，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How much will Ms. Coleman most likely pay as a travel fee?",
+        "question_zh": "Coleman 女士最可能需要支付多少車馬費？",
+        "options": [
+          "$110",
+          "$30",
+          "$40",
+          "$15"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告說明倉庫 40 公里內免收運費，超出部分每公里 2 美元；船屋距 Dalton 約 55 公里，超出 15 公里，15 乘以 2 等於 30 美元，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does Mr. Haines agree to provide at no extra charge?",
+        "question_zh": "Haines 先生同意免費提供什麼？",
+        "options": [
+          "An extra rental day",
+          "Delivery to Lake Morrow",
+          "Additional chairs",
+          "A stage"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Haines 先生回信表示可免費將舞池換成 4×3 公尺的舞台；多租一天則須加收 150 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about Ms. Coleman's booking?",
+        "question_zh": "關於 Coleman 女士的預訂，文中暗示什麼？",
+        "options": [
+          "It must be made by January 15.",
+          "It will not include a tent.",
+          "It can receive a discount if made soon.",
+          "It will be confirmed by phone."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "回信最後提到若在 12 月 10 日前預訂，即使活動在 1 月仍可享九折優惠，與廣告的早鳥優惠一致，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Crestview Stadium – Lost and Found Claim Form",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "November 28"
+          },
+          {
+            "label": "Claim Number:",
+            "value": "LF-2291"
+          }
+        ],
+        "paragraphs": [
+          "Name: Benjamin Osei. Phone: 555-0142. E-mail: bosei@quickmail.net",
+          "Event attended: Crestview Falcons vs. Harbor City Mariners soccer match, Wednesday, November 25. Seat: Section 112, Row K, Seat 8.",
+          "Description of item: Black leather backpack with a silver zipper and a small red tag on the front pocket. It contains a laptop computer, a charger, and a notebook with my name written on the cover. I believe I left it under my seat when I went to buy food during halftime, and I forgot to take it when I left the stadium.",
+          "Preferred method of return: I would prefer to pick up the item in person. I work near the stadium and can stop by on weekdays after 5:30 P.M. If this is not possible, I am willing to pay for delivery.",
+          "For staff use only — Item located: Yes. Storage: Guest Services Office, Gate C. Note: Guest Services is open Monday to Friday, 10:00 A.M. to 6:00 P.M. Photo identification is required for pickup."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the form?",
+        "question_zh": "這份表單的目的是什麼？",
+        "options": [
+          "To report a damaged seat",
+          "To request a ticket refund",
+          "To claim a lost item",
+          "To complain about food service"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "這是 Crestview Stadium 的失物認領表，Osei 先生在表中描述他遺失的背包，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about the notebook?",
+        "question_zh": "關於筆記本，文中提到什麼？",
+        "options": [
+          "It has Mr. Osei's name on it.",
+          "It was found in Section 112.",
+          "It has a red cover.",
+          "It was purchased at the stadium."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "物品描述中提到筆記本封面寫有他的名字，因此答案是 (A)。"
+      },
+      {
+        "question_en": "When does Mr. Osei think he left the item behind?",
+        "question_zh": "Osei 先生認為自己是在什麼時候把物品留下的？",
+        "options": [
+          "Before the match started",
+          "During the halftime break",
+          "While parking his car",
+          "After going to Gate C"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "他表示中場休息去買食物時把背包放在座位下，離場時忘了帶走，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What will Mr. Osei most likely need to do?",
+        "question_zh": "Osei 先生最可能需要做什麼？",
+        "options": [
+          "Pay a delivery fee",
+          "Visit on a weekend",
+          "Call the stadium after 6:00 P.M.",
+          "Bring photo identification"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "員工欄位顯示物品已找到並存放在 C 門服務處，領取須出示附照片的身分證件，而他希望親自領取，因此答案是 (D)。"
+      }
+    ]
   }
 ]
