@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>多益單字通｜設計原型</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Serif:wght@400;500&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap">
+<style>
+/* 顏色用 light-dark(淺,深)；data-theme 只切 color-scheme */
+:root{ color-scheme:light dark; }
+:root[data-theme="light"]{ color-scheme:light; }
+:root[data-theme="dark"]{ color-scheme:dark; }
+/* 1 墨綠燙金（預設） */
+:root, :root[data-palette="1"]{
+  --bg:light-dark(#eef0e1,#121b16); --surface:light-dark(#fbfaf0,#1a251f); --tint:light-dark(#e2e7d2,#233128);
+  --text:light-dark(#1e2a22,#ece8d6); --muted:light-dark(#4c5a4e,#a9b3a4);
+  --rule:light-dark(#cbd1b8,#314237); --rule-strong:light-dark(#7d866f,#6f8072);
+  --accent:light-dark(#22503a,#a8d5ae); --accent-hover:light-dark(#173a29,#c0e4c4); --on-accent:light-dark(#fbf8e8,#0f2416);
+  --cover:light-dark(#21483a,#1f3c31); --on-cover:light-dark(#f6efd8,#f3ecd4); --foil:light-dark(#e3c070,#e2bd6b);
+  --gilt:light-dark(#a67c22,#c9a55a); --ribbon:light-dark(#a8323e,#d0626a); --leaf:light-dark(#5e7d4f,#8fae7e);
+  --danger:light-dark(#8f2f28,#f2a79a); --danger-soft:light-dark(#f4e2d8,#3a2823);
+  --success:light-dark(#1f5c3a,#9bd0ab);
+}
+/* 2 莓果緞帶 */
+:root[data-palette="2"]{
+  --bg:light-dark(#fbecec,#1f1217); --surface:light-dark(#fff8f6,#2b1a21); --tint:light-dark(#f5dfe0,#39232b);
+  --text:light-dark(#35191f,#f6e6e4); --muted:light-dark(#6e4a52,#c4a5aa);
+  --rule:light-dark(#e8cbcd,#47303a); --rule-strong:light-dark(#9d767c,#8a6a72);
+  --accent:light-dark(#8c2646,#f2a0b4); --accent-hover:light-dark(#6c1a34,#f8bccb); --on-accent:light-dark(#fff6f4,#3d0a1a);
+  --cover:light-dark(#7a2240,#4c1a2c); --on-cover:light-dark(#fdeee6,#fbe9e2); --foil:light-dark(#f0c98a,#efc88c);
+  --gilt:light-dark(#a86f2c,#d5a866); --ribbon:light-dark(#2f6a62,#6fb3a8); --leaf:light-dark(#55735a,#8fb093);
+  --danger:light-dark(#8a3b0c,#f3b27c); --danger-soft:light-dark(#fae4d3,#42291c);
+  --success:light-dark(#22603f,#9bd0ab);
+}
+/* 3 蜜黃藍墨 */
+:root[data-palette="3"]{
+  --bg:light-dark(#f8e7b6,#231a12); --surface:light-dark(#fff6da,#2f241a); --tint:light-dark(#f0da9c,#3e3022);
+  --text:light-dark(#2b2214,#f4e8cf); --muted:light-dark(#5c4a2a,#c3ae8a);
+  --rule:light-dark(#ddc37c,#4d3d2b); --rule-strong:light-dark(#8a7440,#8d7a5c);
+  --accent:light-dark(#0f5260,#f0c15c); --accent-hover:light-dark(#093b46,#f7d488); --on-accent:light-dark(#fff7df,#2b1c00);
+  --cover:light-dark(#12505e,#4a3320); --on-cover:light-dark(#fdf0c8,#f9ecc9); --foil:light-dark(#f3c65b,#f0c15c);
+  --gilt:light-dark(#8f610c,#d3a548); --ribbon:light-dark(#a33b2a,#79b7bd); --leaf:light-dark(#4d6b3a,#9cba85);
+  --danger:light-dark(#8c2a20,#f4a58f); --danger-soft:light-dark(#f6ddb0,#43291f);
+  --success:light-dark(#245a30,#a8cf95);
+}
+:root{
+  --font-zh:"LXGW WenKai TC","Noto Serif TC","Songti TC","Microsoft JhengHei",serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .3 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  --font-en:"Newsreader","Noto Serif",Cambria,Georgia,serif;
+  --font-ipa:"Noto Serif","Charis SIL",Cambria,"Lucida Sans Unicode","Times New Roman",serif;
+  --font-serif:"Newsreader","Noto Serif TC","Songti TC","Source Han Serif TC","Microsoft JhengHei",serif;
+  --font-sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px;
+  --radius:12px;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+[hidden]{ display:none !important; }
+body{ background:var(--bg); color:var(--text); font-family:var(--font-sans); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+button,input{ font:inherit; color:inherit; }
+button{ background:none; border:0; cursor:pointer; touch-action:manipulation; }
+button:disabled{ opacity:.45; cursor:default; }
+:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+[tabindex="-1"]:focus{ outline:none; }
+svg.i{ width:20px; height:20px; flex:none; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.wrap{ max-width:1120px; margin:0 auto; padding-left:20px; padding-right:20px; }
+.num{ font-family:var(--font-en); font-variant-numeric:lining-nums tabular-nums; }
+
+/* buttons */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:var(--s2); min-height:48px; padding:0 var(--s5); border:1px solid var(--rule-strong); border-radius:var(--radius); font-weight:500; letter-spacing:.04em; transition:background-color .15s,border-color .15s; }
+.btn:hover:not(:disabled){ border-color:var(--text); }
+.btn.primary{ background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:700; }
+.btn.primary:hover{ background:var(--accent-hover); border-color:var(--accent-hover); }
+.icon-btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px; min-width:44px; min-height:44px; border-radius:var(--radius); }
+.icon-btn:hover{ background:var(--tint); }
+
+/* masthead */
+.mast{ border-bottom:3px double var(--rule-strong); }
+.mast-row{ display:flex; align-items:center; justify-content:space-between; gap:var(--s3); padding-top:var(--s4); padding-bottom:var(--s3); }
+.mast h1{ font-family:var(--font-serif); font-size:24px; font-weight:700; letter-spacing:.14em; line-height:1.3; }
+.mast .date{ font-size:13px; color:var(--muted); letter-spacing:.08em; }
+.mast-tools{ display:flex; align-items:center; gap:var(--s1); position:relative; }
+.goal{ flex-direction:column; gap:0; padding:0 var(--s2); line-height:1.25; }
+.goal b{ font-size:18px; font-weight:500; }
+.goal small{ font-size:12px; color:var(--muted); }
+.menu{ position:absolute; top:52px; right:0; z-index:30; min-width:180px; background:var(--surface); border:1px solid var(--rule-strong); padding:var(--s1); }
+.menu button{ width:100%; justify-content:flex-start; padding:0 var(--s3); }
+
+/* navigation: bottom bar on phones, section bar on desktop */
+.nav{ position:fixed; left:0; right:0; bottom:0; z-index:20; display:grid; grid-template-columns:repeat(5,1fr); background:var(--surface); border-top:1px solid var(--rule); padding-bottom:env(safe-area-inset-bottom); }
+.nav button{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:60px; font-size:12px; color:var(--muted); border-top:2px solid transparent; margin-top:-1px; }
+.nav button[aria-current="page"]{ color:var(--accent); border-top-color:var(--accent); font-weight:700; }
+
+/* home */
+.home{ padding-top:var(--s6); padding-bottom:calc(60px + var(--s7) + env(safe-area-inset-bottom)); }
+.eyebrow{ font-size:13px; font-weight:700; letter-spacing:.24em; color:var(--muted); }
+.feature{ padding-bottom:var(--s6); border-bottom:1px solid var(--text); }
+.feature h2{ font-family:var(--font-serif); font-size:40px; font-weight:700; line-height:1.3; letter-spacing:.06em; margin-top:var(--s2); }
+.feature-body{ display:flex; align-items:flex-end; justify-content:space-between; gap:var(--s4); margin:var(--s5) 0 var(--s5); }
+.big{ font-size:128px; line-height:.9; font-weight:400; color:var(--accent); }
+.big small{ font-family:var(--font-serif); font-size:20px; color:var(--muted); margin-left:var(--s2); }
+.split{ display:grid; grid-template-columns:auto auto; gap:0 var(--s4); align-items:baseline; }
+.split dt{ color:var(--muted); font-size:14px; }
+.split dd{ font-size:24px; text-align:right; line-height:1.4; }
+.feature .btn{ width:100%; min-height:56px; font-size:18px; }
+
+.rows{ list-style:none; }
+.row{ display:flex; align-items:center; gap:var(--s4); min-height:80px; padding:var(--s3) 0; border-bottom:1px solid var(--rule); }
+.row > svg{ width:24px; height:24px; color:var(--muted); }
+.row h3{ font-family:var(--font-serif); font-size:18px; font-weight:600; }
+.row p{ font-size:14px; color:var(--muted); }
+
+.record{ margin-top:var(--s7); }
+.streak{ display:flex; align-items:baseline; gap:var(--s2); margin-top:var(--s3); }
+.streak b{ font-size:56px; font-weight:400; line-height:1.1; }
+.hint{ font-size:14px; color:var(--muted); }
+.figs{ display:grid; grid-template-columns:1fr 1fr; margin-top:var(--s4); border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.figs div{ padding:var(--s3) 0; }
+.figs div + div{ border-left:1px solid var(--rule); padding-left:var(--s4); }
+.figs dt{ font-size:13px; color:var(--muted); }
+.figs dd{ font-size:24px; line-height:1.4; }
+.figs dd small{ font-size:16px; color:var(--muted); }
+.week-title{ font-size:13px; color:var(--muted); margin:var(--s4) 0 var(--s2); }
+.grid7{ display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); text-align:center; row-gap:var(--s1); }
+.wd{ font-size:12px; color:var(--muted); }
+.day{ display:grid; place-items:center; height:40px; font-size:16px; color:var(--muted); }
+.day span{ display:grid; place-items:center; width:34px; height:34px; border-radius:50%; }
+.day.past span, .day.today span{ color:var(--text); }
+.day.today span{ border:1px solid var(--accent); }
+.day.on span{ background:var(--accent); color:var(--on-accent); }
+.cal-toggle{ border-radius:0; margin-top:var(--s2); width:100%; border-bottom:1px solid var(--rule); font-size:14px; color:var(--accent); }
+.cal-toggle[aria-expanded="true"] svg{ transform:rotate(180deg); }
+.month{ padding-top:var(--s3); }
+
+/* word page */
+.session-head{ position:sticky; top:0; z-index:15; background:var(--bg); border-bottom:1px solid var(--rule); }
+.session-head .wrap{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; min-height:56px; }
+.session-head .icon-btn{ justify-self:start; padding:0 var(--s2); margin-left:calc(var(--s2) * -1); font-size:14px; }
+.session-head #save{ justify-self:end; margin:0 calc(var(--s2) * -1) 0 0; }
+#save[aria-pressed="true"]{ color:var(--accent); }
+#save[aria-pressed="true"] svg{ fill:currentColor; }
+.count{ font-size:20px; text-align:center; }
+.track{ height:2px; background:var(--rule); }
+.fill{ height:2px; background:var(--accent); }
+.session{ padding-bottom:calc(112px + env(safe-area-inset-bottom)); }
+.entry{ padding-top:var(--s6); padding-bottom:var(--s6); }
+.tags{ display:flex; flex-wrap:wrap; gap:var(--s1) var(--s3); font-size:13px; color:var(--muted); letter-spacing:.08em; }
+.tags span + span{ border-left:1px solid var(--rule-strong); padding-left:var(--s3); }
+.tags .strong{ color:var(--accent); font-weight:700; }
+.word{ font-family:var(--font-en); font-size:clamp(56px,17vw,112px); font-weight:400; line-height:1.08; letter-spacing:-.015em; overflow-wrap:anywhere; margin-top:var(--s4); }
+.pron{ display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--s2) var(--s4); margin-top:var(--s2); }
+.ipa{ font-family:var(--font-ipa); font-size:20px; color:var(--muted); }
+.pos{ font-family:var(--font-en); font-style:italic; font-size:20px; color:var(--accent); }
+.audio{ display:flex; gap:var(--s2); margin-top:var(--s4); }
+.audio .btn{ min-height:44px; padding:0 var(--s4); font-size:14px; }
+.block{ margin-top:var(--s5); padding-top:var(--s4); border-top:1px solid var(--rule); }
+.block-head{ display:flex; align-items:center; justify-content:space-between; }
+.block h3, .sec h3{ font-size:13px; font-weight:700; letter-spacing:.24em; color:var(--muted); }
+.eye{ font-size:13px; color:var(--accent); padding:0 var(--s2); }
+.meaning{ font-family:var(--font-serif); font-size:28px; font-weight:600; line-height:1.5; }
+.note{ font-size:15px; color:var(--muted); line-height:1.8; margin-top:var(--s2); }
+.zhh{ display:block; width:100%; text-align:left; transition:filter .18s; }
+.ex .zhh, .kv .zhh{ width:auto; }
+.sense-zh.zhh{ display:inline-block; width:auto; }
+.zh-off .zhh:not(.shown){ filter:blur(7px); user-select:none; cursor:pointer; }
+.ex{ display:flex; gap:var(--s2); align-items:flex-start; margin-top:var(--s2); }
+.ex .icon-btn{ margin-left:calc(var(--s3) * -1); }
+.ex .en{ font-family:var(--font-en); font-size:22px; line-height:1.45; padding-top:6px; }
+.ex .zh{ font-family:var(--font-serif); font-size:15px; color:var(--muted); margin-top:var(--s1); }
+
+.more{ border-top:3px double var(--rule-strong); }
+.sec{ padding:var(--s5) 0; border-bottom:1px solid var(--rule); }
+.sec h3{ margin-bottom:var(--s3); }
+.toggle{ display:flex; align-items:center; gap:var(--s3); min-height:44px; font-size:14px; cursor:pointer; }
+.toggle input{ width:20px; height:20px; accent-color:var(--accent); }
+.pr-input{ width:100%; min-height:52px; background:transparent; border:0; border-bottom:1px solid var(--rule-strong); font-family:var(--font-en); font-size:24px; }
+.pr-input::placeholder{ font-family:var(--font-sans); font-size:14px; color:var(--muted); }
+.pr-actions{ display:flex; flex-wrap:wrap; gap:var(--s2); margin-top:var(--s3); }
+.pr-actions .btn{ min-height:44px; font-size:14px; padding:0 var(--s4); }
+.fb{ font-family:var(--font-en); font-size:24px; letter-spacing:.14em; min-height:38px; overflow-wrap:anywhere; }
+.fb .ok{ color:var(--success); } .fb .bad{ color:var(--danger); text-decoration:underline wavy; } .fb .pending{ color:var(--muted); }
+.msg{ font-size:14px; color:var(--muted); }
+.chunks{ display:flex; flex-wrap:wrap; gap:var(--s2); }
+.chunk{ display:flex; flex-direction:column; align-items:center; min-width:56px; padding:var(--s1) var(--s3); border-bottom:1px solid var(--rule-strong); }
+.chunk.stress{ border:1px solid var(--accent); }
+.chunk b{ font-family:var(--font-en); font-weight:500; font-size:28px; }
+.chunk span{ font-family:var(--font-ipa); font-size:14px; color:var(--muted); }
+.notes{ list-style:none; margin-top:var(--s3); font-size:14px; }
+.notes li{ display:flex; gap:var(--s3); }
+.notes li span:first-child{ font-family:var(--font-en); color:var(--accent); min-width:40px; }
+.sense + .sense{ margin-top:var(--s4); }
+.sense-zh{ font-family:var(--font-serif); font-weight:600; margin-left:var(--s2); }
+.sense .ex .en{ font-size:19px; }
+.kv{ display:grid; grid-template-columns:auto minmax(0,1fr); gap:var(--s2) var(--s5); }
+.kv b{ font-family:var(--font-en); font-weight:500; font-size:19px; }
+.kv span:nth-child(even){ color:var(--muted); font-size:15px; align-self:center; }
+.words{ display:flex; flex-wrap:wrap; gap:var(--s2); }
+.words > *{ min-height:44px; display:inline-flex; align-items:center; gap:6px; padding:0 var(--s3); border:1px solid var(--rule); font-family:var(--font-en); font-size:18px; }
+.dict-on:not(.revealed) .word, .dict-on:not(.revealed) .chunk b, .dict-on:not(.revealed) .ex .en, .dict-on:not(.revealed) .notes li span:first-child{ filter:blur(11px); user-select:none; }
+
+.answer{ position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--surface); border-top:1px solid var(--rule); padding:var(--s3) 0 calc(var(--s3) + env(safe-area-inset-bottom)); }
+.answer .wrap{ display:grid; grid-template-columns:1fr 1fr; gap:var(--s3); }
+.answer .btn{ min-height:56px; font-size:17px; }
+.answer .forgot{ color:var(--danger); }
+.answer .forgot:hover{ background:var(--danger-soft); border-color:var(--danger); }
+
+.finish{ max-width:560px; margin:0 auto; padding-top:var(--s8); text-align:center; }
+.finish h2{ font-family:var(--font-serif); font-size:36px; margin-bottom:var(--s4); outline:none; }
+.finish .actions{ display:flex; flex-wrap:wrap; gap:var(--s3); justify-content:center; margin-top:var(--s6); }
+
+.toast{ position:fixed; left:50%; bottom:88px; transform:translateX(-50%); z-index:40; width:max-content; max-width:calc(100% - 32px); background:var(--text); color:var(--bg); padding:var(--s2) var(--s4); font-size:14px; }
+.enter{ animation:enter .22s ease-out; }
+@keyframes enter{ from{ transform:translateY(6px); } }
+
+@media (min-width:900px){
+  .wrap{ padding-left:var(--s7); padding-right:var(--s7); }
+  .mast-row{ padding-top:var(--s5); }
+  .mast h1{ font-size:30px; }
+  .nav{ position:static; display:flex; justify-content:flex-start; gap:var(--s6); background:none; border-top:1px solid var(--rule); border-bottom:3px double var(--rule-strong); width:calc(100% - 96px); max-width:1024px; margin:0 auto; padding:0; }
+  .mast{ border-bottom:0; }
+  .nav button{ flex-direction:row; gap:var(--s2); min-height:52px; min-width:64px; font-size:15px; margin:0 0 -3px; border-top:0; border-bottom:3px solid transparent; }
+  .nav button[aria-current="page"]{ border-bottom-color:var(--accent); }
+  .home{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,4fr); gap:var(--s8); padding-top:var(--s7); padding-bottom:var(--s8); align-items:start; }
+  .feature h2{ font-size:56px; }
+  .big{ font-size:200px; }
+  .feature .btn{ width:auto; min-width:280px; }
+  .record{ margin-top:0; border-left:1px solid var(--rule); padding-left:var(--s7); }
+  .session-head .wrap, .answer .wrap{ max-width:1120px; }
+  .spread{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:var(--s8); align-items:start; }
+  .entry{ padding-top:var(--s7); }
+  .more{ border-top:0; border-left:1px solid var(--rule); padding:var(--s5) 0 0 var(--s7); margin-top:var(--s5); }
+  .answer .wrap{ grid-template-columns:minmax(0,240px) minmax(0,240px); justify-content:center; }
+  .toast{ bottom:104px; }
+}
+/* ===== 溫暖裝飾層：舊字典 ===== */
+body{ background-image:var(--grain); }
+.mast h1, .feature h2, .row h3, .finish h2, .meaning, .sense-zh, .mast .date, .hint{ font-family:var(--font-zh); }
+.mast .date, .hint{ font-size:15px; }
+.word{ font-weight:500; }
+.meaning{ font-weight:700; }
+
+/* 布面書封刊頭 */
+.mast{ position:relative; background:var(--cover) var(--grain); color:var(--on-cover); border-bottom:3px solid var(--foil); }
+.mast::after{ content:""; position:absolute; inset:6px; border:1px solid var(--foil); border-radius:6px; pointer-events:none; }
+.mast-row{ position:relative; z-index:2; }
+.mast .date, .mast .goal small{ color:var(--on-cover); }
+.mast .icon-btn:hover{ background:rgb(255 255 255 / .12); }
+.mast :focus-visible{ outline-color:var(--foil); }
+.menu{ color:var(--text); border-radius:var(--radius); min-width:200px; }
+.menu .icon-btn:hover{ background:var(--tint); }
+.menu :focus-visible{ outline-color:var(--accent); outline-offset:-2px; }
+.menu p{ font-size:12px; color:var(--muted); padding:var(--s2) var(--s3) 0; border-top:1px solid var(--rule); }
+.menu button[data-palette-btn]{ gap:var(--s3); }
+.menu button[aria-pressed="true"]{ background:var(--tint); font-weight:700; }
+.swatch{ width:20px; height:20px; border-radius:50%; border:1px solid var(--rule-strong); }
+.hang{ position:absolute; z-index:1; top:100%; right:max(34px, calc(50% - 504px)); width:18px; height:28px; background:var(--ribbon); clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%); pointer-events:none; }
+
+/* 首頁：藏書票 */
+.feature{ display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"head plate" "body body" "btn btn"; column-gap:var(--s4); align-items:center; border-bottom-color:var(--rule-strong); }
+.f-head{ grid-area:head; }
+.plate{ grid-area:plate; width:116px; height:145px; }
+.feature-body{ grid-area:body; }
+.feature .btn{ grid-area:btn; }
+.row > svg{ width:44px; height:44px; padding:10px; border-radius:50%; background:var(--tint); color:var(--accent); }
+.orn{ display:block; width:160px; height:20px; color:var(--gilt); margin:0 auto; }
+.rows{ padding-top:var(--s3); }
+.record .orn{ margin:0 0 var(--s3); }
+
+/* 打卡印章 */
+.day.on span{ background:transparent; color:var(--accent); font-weight:700; border:2px solid var(--accent); box-shadow:inset 0 0 0 2px var(--bg), inset 0 0 0 3px var(--accent); transform:rotate(-10deg); }
+
+/* 字卡：只留章首花飾與書籤 */
+.entry .block:first-of-type{ border-top:0; padding-top:0; }
+.entry > .orn{ margin:var(--s5) 0 var(--s3); }
+.chunk.stress{ border-radius:8px; }
+.words > *{ border-radius:999px; }
+.pr-input{ border-radius:0; }
+.session-head #save{ position:relative; align-self:start; width:44px; height:56px; padding:0; margin:0; overflow:visible; }
+.session-head #save:hover{ background:transparent; }
+#save svg{ width:28px; height:52px; fill:var(--surface); stroke:var(--ribbon); stroke-width:1.5; transform:translateY(-8px); transition:transform .25s ease-out, fill .2s; }
+#save .stitch{ fill:none; stroke-dasharray:3 3; stroke-width:1; }
+#save[aria-pressed="true"] svg{ fill:var(--ribbon); transform:translateY(8px); }
+#save[aria-pressed="true"] .stitch{ fill:none; stroke:var(--surface); }
+
+/* 完成畫面 */
+.finish{ padding-top:var(--s6); }
+.seal{ display:block; width:240px; height:218px; margin:0 auto var(--s4); }
+.seal .stamp{ transform-origin:110px 96px; animation:stamp .4s ease-out both; }
+@keyframes stamp{ from{ transform:scale(1.35) rotate(8deg); } }
+
+@media (min-width:900px){
+  .mast{ border-bottom-width:4px; }
+  .mast-row{ padding-bottom:var(--s5); }
+  .nav{ border-top:0; border-bottom:3px double var(--rule-strong); }
+  .feature{ grid-template-areas:"head plate" "body plate" "btn plate"; column-gap:var(--s6); }
+  .plate{ width:232px; height:290px; }
+  .big{ font-size:152px; }
+  .feature .btn{ min-width:0; width:100%; }
+}
+@media (min-width:900px) and (max-width:1199px){
+  .plate{ width:160px; height:200px; }
+  .big{ font-size:112px; }
+}
+.big, .split dd{ white-space:nowrap; }
+@media (min-width:900px) and (max-width:1199px){ .feature .big{ font-size:104px; } .feature .big small{ font-size:16px; margin-left:4px; } .feature-body{ gap:var(--s3); } .split{ column-gap:var(--s2); } .split dd{ font-size:20px; } }
+@media (prefers-reduced-motion:reduce){ *{ animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+  <symbol id="i-today" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-vocab" viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="13" rx="1"/><path d="M7 4h14v12"/></symbol>
+  <symbol id="i-toeic" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8.5 14l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zv14"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9c1.5 1.5 1.5 4.500 0 6M18.500 6.500c3 3 3 8 0 11"/></symbol>
+  <symbol id="i-slow" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 3h6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 000-16z" fill="currentColor"/></symbol>
+  <!-- 章首花飾 -->
+  <symbol id="orn" viewBox="0 0 160 20">
+    <path d="M80 3C85 7 85 13 80 17C75 13 75 7 80 3Z" fill="currentColor"/>
+    <g id="orn-half" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M87 10C98 10 103 3 111 4C117 5 118 13 112 14C108 14.500 106 10 110 8.500M94 10C104 11 108 17 118 16M116 10H154"/>
+      <circle cx="157" cy="10" r="1.500" fill="currentColor" stroke="none"/>
+    </g>
+    <use href="#orn-half" transform="matrix(-1 0 0 1 160 0)"/>
+  </symbol>
+  <defs>
+    <g id="leaf"><path d="M0 0C5-7 15-8 22 0C15 8 5 7 0 0Z" style="fill:var(--leaf)"/><path d="M2 0H16" style="stroke:var(--surface);stroke-width:.8;fill:none"/></g>
+    <g id="bloom">
+      <g style="fill:var(--ribbon)">
+        <path id="petal" d="M0 0C-7-4-8-13-3-13.500C-1-13.700 0-12 0-12C0-12 1-13.700 3-13.500C8-13 7-4 0 0Z"/>
+        <use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+      </g>
+      <circle r="3.500" style="fill:var(--foil)"/>
+    </g>
+    <path id="spark" d="M0-6C1-2 2-1 6 0C2 1 1 2 0 6C-1 2-2 1-6 0C-2-1-1-2 0-6Z"/>
+  </defs>
+</svg>
+
+<div id="home">
+  <header class="mast">
+    <div class="wrap mast-row">
+      <div>
+        <h1 tabindex="-1">多益單字通</h1>
+        <div class="date" id="date"></div>
+      </div>
+      <div class="mast-tools">
+        <button class="icon-btn goal" id="goal" title="點一下修改每日目標"><b class="num" id="goalNum"></b><small id="goalLabel"></small></button>
+        <button class="icon-btn" id="menuBtn" aria-expanded="false" aria-label="選單"><svg class="i"><use href="#i-menu"/></svg></button>
+        <div class="menu" id="menu" hidden>
+          <button class="icon-btn" id="themeBtn"><svg class="i" aria-hidden="true"><use href="#i-theme"/></svg><span id="themeLabel">外觀：自動</span></button>
+          <p>配色</p>
+          <button class="icon-btn" data-palette-btn="1"><span class="swatch" style="background:#21483a" aria-hidden="true"></span>墨綠燙金</button>
+          <button class="icon-btn" data-palette-btn="2"><span class="swatch" style="background:#8c2646" aria-hidden="true"></span>莓果緞帶</button>
+          <button class="icon-btn" data-palette-btn="3"><span class="swatch" style="background:#f3c65b" aria-hidden="true"></span>蜜黃藍墨</button>
+        </div>
+      </div>
+    </div>
+    <span class="hang" aria-hidden="true"></span>
+  </header>
+  <nav class="nav" aria-label="分類">
+    <button aria-current="page" data-cat="today"><svg class="i"><use href="#i-today"/></svg>今日</button>
+    <button data-cat="vocab"><svg class="i"><use href="#i-vocab"/></svg>單字</button>
+    <button data-cat="toeic"><svg class="i"><use href="#i-toeic"/></svg>TOEIC</button>
+    <button data-cat="reading"><svg class="i"><use href="#i-book"/></svg>閱讀</button>
+    <button data-cat="teach"><svg class="i"><use href="#i-pen"/></svg>文法</button>
+  </nav>
+  <main class="wrap home" id="homeMain"></main>
+</div>
+<div id="session" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+"use strict";
+/* 範例資料：取自 data/2026-09-04/（toeic_vocab.json、word_details.json）。原型不讀寫 localStorage。 */
+const WORDS = [
+  {word:"schedule",ipa:"[ˋskɛdʒʊl]",pos:"v.",zh:"排定時間",en:"Let's schedule the interview for Thursday morning.",exZh:"我們把面試排在星期四早上吧。",cat:"會議行程",imp:"必考",note:"也可作名詞「時程表」，商業英文中常見 be scheduled to（預定要...）。",
+   d:{chunks:[{t:"sche",k:"skɛ",s:1,n:"sch 念 [sk]"},{t:"dule",k:"dʒʊl",n:"d 遇到 u 念 [dʒ]"}],
+      senses:[{pos:"n.",zh:"時間表、行程、進度",ex:"The project is behind schedule.",exZh:"專案進度落後。"},{pos:"v.",zh:"安排、預定",ex:"The interview is scheduled for 3 p.m.",exZh:"面試安排在下午三點。"}],
+      family:[["v.","reschedule","重新安排時間"]],coll:[["ahead of schedule","進度超前"],["behind schedule","進度落後"],["be scheduled to V","預定要…"]],
+      syn:["timetable","agenda","arrange"],rule:"sch 念 [sk]",ruleWords:["school","scheme","scholar"],tip:"英式念 [ˋʃɛdjul]，多益聽力兩種口音都會出現"}},
+  {word:"negotiate",ipa:"[nɪˋgoʃɪˌet]",pos:"v.",zh:"協商",en:"They negotiated better payment terms.",exZh:"他們協商出更好的付款條件。",cat:"合約法律",imp:"常考",note:"常見搭配 negotiate terms（協商條件）、negotiate a deal（談成一筆交易），強調雙方來回磋商的過程。"},
+  {word:"invoice",ipa:"[ˋɪnvɔɪs]",pos:"n.",zh:"發票;請款單",en:"Please pay the invoice within thirty days.",exZh:"請於三十天內支付這張發票。",cat:"財務會計",imp:"必考",note:"商業書信中常見詞，強調「請款、催款」的正式文件，與 receipt(收據，證明已付款)用途不同。",
+   d:{chunks:[{t:"in",k:"ɪn",s:1},{t:"v",k:"v"},{t:"oi",k:"ɔɪ",n:"oi 念 [ɔɪ]"},{t:"ce",k:"s",n:"c 後面接 e 念 [s]，e 不發音"}],
+      senses:[{pos:"n.",zh:"發票、請款單",ex:"We will send the invoice at the end of the month.",exZh:"我們會在月底寄出請款單。"},{pos:"v.",zh:"開請款單給（某人）",ex:"The supplier invoiced us for the extra parts.",exZh:"供應商針對額外的零件向我們請款。"}],
+      family:[],coll:[["issue an invoice","開立發票"],["pay an invoice","支付帳單"],["overdue invoice","逾期未付的帳單"]],
+      syn:["bill","statement"],rule:"oi / oy 念 [ɔɪ]",ruleWords:["voice","choice","employ"],tip:"財務情境常一起出現：overdue（逾期）、payment terms（付款條件）"}},
+  {word:"itinerary",ipa:"[aɪˋtɪnəˌrɛrɪ]",pos:"n.",zh:"行程表",en:"The itinerary lists every meeting for the trip.",exZh:"行程表列出了此行的每一場會議。",cat:"會議行程",imp:"常考",note:"指旅行或出差的詳細行程安排，常見於商務旅行情境。"},
+  {word:"warranty",ipa:"[ˋwɔrəntɪ]",pos:"n.",zh:"保固",en:"The manufacturer offers a two-year warranty on all appliances.",exZh:"這家製造商為所有家電提供兩年保固。",cat:"製造生產",imp:"必考",note:"指廠商承諾在一定期限內為產品免費維修或更換的保證,如 one-year warranty(一年保固)。"},
+  {word:"reimburse",ipa:"[ˌriɪmˋbɝs]",pos:"v.",zh:"償還;報銷",en:"The company will reimburse your travel costs.",exZh:"公司將報銷您的差旅費用。",cat:"財務會計",imp:"常考",note:"常用於公司「歸還」員工先前墊付的費用，如差旅費，強調事後補償，名詞形式為 reimbursement。"}
+];
+const params = new URLSearchParams(location.search);
+const state = { done:0, known:0, total:15, goal:20, saved:new Set(), calOpen:false, showZh:false, dict:false };
+const canSpeak = "speechSynthesis" in window;
+const $ = s => document.querySelector(s);
+const icon = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const WD = ["日","一","二","三","四","五","六"];
+const now = new Date();
+const orn = '<svg class="orn" aria-hidden="true"><use href="#orn"/></svg>';
+const use = (id, x, y, r = 0, s = 1) => `<use href="#${id}" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`;
+
+/* 藏書票：舊書堆上攤開的字典，書裡長出花枝 */
+const PLATE = `<svg class="plate" viewBox="0 0 240 300" aria-hidden="true" focusable="false">
+  <rect x="3" y="3" width="234" height="294" rx="10" style="fill:var(--surface);stroke:var(--gilt);stroke-width:2"/>
+  <rect x="11" y="11" width="218" height="278" rx="6" style="fill:none;stroke:var(--gilt);stroke-width:1"/>
+  <g style="fill:var(--gilt)">${[[22,22],[218,22],[22,278],[218,278]].map(p=>use("spark",p[0],p[1])).join("")}</g>
+  <text x="122" y="40" text-anchor="middle" style="fill:var(--accent);font:600 17px var(--font-en);letter-spacing:5px">EX LIBRIS</text>
+  <path d="M38 236V124C38 78 74 54 120 54S202 78 202 124V236Z" style="fill:var(--tint);stroke:var(--gilt);stroke-width:1.5"/>
+  <path d="M45 236V125C45 84 77 62 120 62S195 84 195 125V236" style="fill:none;stroke:var(--gilt);stroke-width:.8;stroke-dasharray:1 4;stroke-linecap:round"/>
+  <g style="fill:none;stroke:var(--leaf);stroke-width:2;stroke-linecap:round">
+    <path d="M120 174C116 150 126 128 118 108C115 99 117 91 121 85"/>
+    <path d="M120 148C106 143 97 132 94 117"/>
+    <path d="M121 130C135 126 146 116 150 103"/>
+  </g>
+  ${use("leaf",119,162,202)}${use("leaf",120,160,-24)}${use("leaf",106,140,176,.9)}${use("leaf",121,118,212,.9)}${use("leaf",137,121,28,.9)}${use("leaf",119,101,-38,.8)}
+  ${use("bloom",121,84,0,1.2)}${use("bloom",93,113,-20,.9)}${use("bloom",151,100,22,.9)}
+  <g style="fill:var(--gilt)">${use("spark",70,104)}${use("spark",172,140,0,.8)}${use("spark",165,80,0,.7)}${use("spark",65,142,0,.6)}</g>
+
+  <path d="M58 166V193C80 188 104 190 120 199C136 190 160 188 182 193V166C160 160 136 162 120 172C104 162 80 160 58 166Z" style="fill:var(--cover)"/>
+  <g style="fill:var(--surface);stroke:var(--gilt);stroke-width:1">
+    <path d="M120 172C105 161 84 159 63 164V188C84 184 105 186 120 195Z"/>
+    <path d="M120 172C135 161 156 159 177 164V188C156 184 135 186 120 195Z"/>
+  </g>
+  <path d="M71 169C86 167 99 169 111 175M71 175C86 173 99 175 111 181M71 181C86 179 99 181 111 187M169 169C154 167 141 169 129 175M169 175C154 173 141 175 129 181M169 181C154 179 141 181 129 187" style="fill:none;stroke:var(--rule-strong);stroke-width:1;stroke-linecap:round"/>
+
+  <path d="M70 199H166C175 202 175 212 166 215H70Z" style="fill:var(--leaf)"/>
+  <rect x="70" y="202" width="94" height="10" style="fill:var(--surface)"/>
+  <path d="M74 205.500H160M74 208.500H160" style="stroke:var(--rule-strong);stroke-width:.7"/>
+  <path d="M184 215H65C53 219 53 231 65 235H184V232H69C65 228 65 222 69 218H184Z" style="fill:var(--cover)"/>
+  <rect x="69" y="218" width="112" height="14" style="fill:var(--surface)"/>
+  <path d="M73 222.500H178M73 227H178" style="stroke:var(--rule-strong);stroke-width:.7"/>
+  <path d="M60 219V231M63.500 217.500V232.500" style="stroke:var(--foil);stroke-width:1"/>
+  <path d="M117 196C118 208 126 215 121 229V249L126.500 244L132 249V229C137 214 126 208 124 196Z" style="fill:var(--ribbon)"/>
+
+  <path d="M42 256H198L188 269L198 282H42L52 269Z" style="fill:var(--cover);stroke:var(--foil);stroke-width:1.2"/>
+  <text x="121" y="274" text-anchor="middle" style="fill:var(--on-cover);font:700 14px var(--font-zh);letter-spacing:2px">多益單字藏書</text>
+</svg>`;
+
+/* 完成印章：月桂枝＋郵戳＋蝴蝶結 */
+const BRANCH = `<path d="M106 181C60 177 30 140 32 68" style="fill:none;stroke:var(--leaf);stroke-width:2;stroke-linecap:round"/>
+  ${[[80,174,204],[59,160,223],[44,138,245],[35,108,261]].map(([x,y,a])=>use("leaf",x,y,a-42,.85)+use("leaf",x,y,a+42,.85)).join("")}${use("leaf",32,70,268,.85)}`;
+const SEAL = `<svg class="seal" viewBox="0 0 220 200" aria-hidden="true" focusable="false">
+  ${BRANCH}<g transform="matrix(-1 0 0 1 220 0)">${BRANCH}</g>
+  <g class="stamp"><g transform="rotate(-9 110 96)">
+    <circle cx="110" cy="96" r="57" style="fill:var(--surface);stroke:var(--accent);stroke-width:3"/>
+    <circle cx="110" cy="96" r="51" style="fill:none;stroke:var(--accent);stroke-width:1"/>
+    <circle cx="110" cy="96" r="33" style="fill:none;stroke:var(--accent);stroke-width:1"/>
+    <path id="ring" d="M110 138A42 42 0 1 1 110.100 138" style="fill:none"/>
+    <text style="fill:var(--accent);font:700 11px var(--font-zh)"><textPath href="#ring" textLength="258" lengthAdjust="spacing">今日單字・打卡完成・多益單字通・</textPath></text>
+    <path d="M94 97L106 109L128 83" style="fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>
+  </g></g>
+  <g style="fill:var(--ribbon)">
+    <path d="M108 182L94 199L101 197L103 200L113 184ZM112 182L126 199L119 197L117 200L107 184Z"/>
+    <path d="M110 181C100 170 88 172 90 180C92 188 103 186 110 181ZM110 181C120 170 132 172 130 180C128 188 117 186 110 181Z"/>
+    <circle cx="110" cy="181" r="4.500"/>
+  </g>
+</svg>`;
+
+function toast(msg){
+  const t = $("#toast"); t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(()=> t.hidden = true, 2400);
+}
+function speak(text, rate){
+  if(!canSpeak) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = rate || .9; speechSynthesis.speak(u);
+}
+
+/* ---------- 今日首頁 ---------- */
+function dayCell(date){
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const isToday = +date === +today;
+  const on = isToday && state.done > 0;
+  const cls = `day${date < today ? " past" : ""}${isToday ? " today" : ""}${on ? " on" : ""}`;
+  return `<span class="${cls}" ${isToday ? 'aria-current="date"' : ""}><span class="num">${date.getDate()}</span>${on ? '<span class="sr">已打卡</span>' : ""}</span>`;
+}
+function renderHome(){
+  const y = now.getFullYear(), m = now.getMonth();
+  const head = WD.map(d=>`<span class="wd">${d}</span>`).join("");
+  let week = "";
+  for(let i = 0; i < 7; i++) week += dayCell(new Date(y, m, now.getDate() - now.getDay() + i));
+  let month = "<span></span>".repeat(new Date(y, m, 1).getDay());
+  for(let d = 1; d <= new Date(y, m+1, 0).getDate(); d++) month += dayCell(new Date(y, m, d));
+  const streak = state.done ? 1 : 0;
+  const btn = state.done === 0 ? "開始" : state.done < state.total ? "繼續" : "再看一次";
+
+  $("#date").textContent = `${m+1} 月 ${now.getDate()} 日　星期${WD[now.getDay()]}`;
+  $("#goalNum").textContent = `${state.done} / ${state.goal}`;
+  $("#goalLabel").textContent = state.done >= state.goal ? "目標達成" : "今日目標";
+  $("#homeMain").innerHTML = `
+    <div>
+      <section class="feature" aria-labelledby="featureTitle">
+        <div class="f-head">
+          <p class="eyebrow">今天的任務</p>
+          <h2 id="featureTitle">今日單字</h2>
+        </div>
+        ${PLATE}
+        <div class="feature-body">
+          <p class="big num">${state.total}<small>個</small></p>
+          <dl class="split">
+            <dt>複習</dt><dd class="num">0</dd>
+            <dt>新字</dt><dd class="num">${state.total}</dd>
+            <dt>進度</dt><dd class="num">${state.done} / ${state.total}</dd>
+          </dl>
+        </div>
+        <button class="btn primary" id="start">${btn}</button>
+      </section>
+      <ul class="rows">
+        <li aria-hidden="true">${orn}</li>
+        <li class="row">${icon("pen")}<div><h3>每日文法 20 題</h3><p>今天的題目還在準備中</p></div></li>
+        <li class="row">${icon("book")}<div><h3>每日一篇閱讀</h3><p>今天的文章還沒有</p></div></li>
+      </ul>
+    </div>
+    <aside class="record" aria-label="學習紀錄">
+      ${orn}
+      <p class="eyebrow">學習紀錄</p>
+      <p class="streak">連續 <b class="num">${streak}</b> 天</p>
+      <p class="hint">${streak ? "連續練習中" : "今天練習任何一項，就開始累計連續天數"}</p>
+      <dl class="figs">
+        <div><dt>已熟記</dt><dd class="num">${state.known} <small>/ 4,044</small></dd></div>
+        <div><dt>待複習</dt><dd class="num">${state.done - state.known}</dd></div>
+      </dl>
+      <p class="week-title">本週打卡</p>
+      <div class="grid7" id="week" ${state.calOpen ? "hidden" : ""}>${head}${week}</div>
+      <div class="month grid7" id="month" ${state.calOpen ? "" : "hidden"}>${head}${month}</div>
+      <button class="icon-btn cal-toggle" id="calBtn" aria-expanded="${state.calOpen}" aria-controls="month">${state.calOpen ? "收起月曆" : `展開 ${m+1} 月月曆`}${icon("down")}</button>
+    </aside>`;
+  $("#start").onclick = openSession;
+  $("#calBtn").onclick = ()=>{ state.calOpen = !state.calOpen; renderHome(); $("#calBtn").focus(); };
+}
+function openSession(){ state.showZh = false; $("#home").hidden = true; $("#session").hidden = false; renderSession(); }
+function goHome(){ $("#session").hidden = true; $("#session").innerHTML = ""; $("#home").hidden = false; if(canSpeak) speechSynthesis.cancel(); renderHome(); window.scrollTo(0,0); $("#start").focus({preventScroll:true}); }
+
+/* ---------- 字卡 ---------- */
+const spk = (text) => `<button class="icon-btn" data-say="${esc(text)}" aria-label="播放例句" ${canSpeak ? "" : "disabled"}>${icon("sound")}</button>`;
+const sec = (title, body) => `<section class="sec"><h3>${title}</h3>${body}</section>`;
+function moreHtml(w){
+  const practice = sec("拼寫練習", `
+    <label class="toggle"><input type="checkbox" id="dict" ${state.dict ? "checked" : ""}>默寫模式：蓋住單字，聽發音自己拼</label>
+    <input class="pr-input" id="pr" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="輸入這個單字練習拼寫">
+    <div class="pr-actions">
+      <button class="btn" id="check" ${state.dict ? "" : "hidden"}>檢查</button>
+      <button class="btn" id="peek" ${state.dict ? "" : "hidden"}>看答案</button>
+      <button class="btn" id="again">再寫一次</button>
+    </div>
+    <div class="fb" id="fb" aria-live="polite"></div><p class="msg" id="msg" aria-live="polite"></p>`);
+  const d = w.d;
+  if(!d) return practice;
+  const chunks = d.chunks.map(c=>`<div class="chunk${c.s === 1 ? " stress" : ""}"><b>${c.t}</b><span>${c.s === 1 ? "ˋ" : ""}${c.k}</span></div>`).join("");
+  const notes = d.chunks.filter(c=>c.n).map(c=>`<li><span>${c.t}</span><span>${c.n}</span></li>`).join("");
+  return practice
+    + sec("音節拆解", `<div class="chunks">${chunks}</div><p class="msg">框線＝重音所在</p><ul class="notes">${notes}</ul>`)
+    + sec("詞義與例句", d.senses.map(s=>`<div class="sense"><span class="pos">${s.pos}</span><span class="sense-zh zhh">${s.zh}</span><div class="ex">${spk(s.ex)}<div><p class="en" lang="en">${s.ex}</p><p class="zh zhh">${s.exZh}</p></div></div></div>`).join(""))
+    + (d.family.length ? sec("詞類變化", `<div class="kv">${d.family.map(f=>`<span class="pos">${f[0]}</span><span><b>${f[1]}</b><span class="zhh">${f[2]}</span></span>`).join("")}</div>`) : "")
+    + sec("常見搭配", `<div class="kv">${d.coll.map(c=>`<b lang="en">${c[0]}</b><span class="zhh">${c[1]}</span>`).join("")}</div>`)
+    + sec("同義改寫（Part 7 常用）", `<div class="words">${d.syn.map(s=>`<span>${s}</span>`).join("")}</div>`)
+    + sec("同樣發音規則的字", `<p class="msg">${d.rule}</p><div class="words">${d.ruleWords.map(x=>`<button data-say="${x}" ${canSpeak ? "" : "disabled"}>${icon("sound")}${x}</button>`).join("")}</div>`)
+    + sec("記憶與提醒", `<p><b>多益提醒</b>　${d.tip}</p>`);
+}
+function renderSession(){
+  const box = $("#session");
+  if(state.done >= state.total){
+    box.innerHTML = `<div class="wrap finish enter">${SEAL}<p class="eyebrow">${state.total} / ${state.total}</p><h2 tabindex="-1">今日單字完成</h2>
+      <p>${state.total} 個字：記得 ${state.known} 個、還不熟 ${state.total - state.known} 個。還不熟的字會明天再出現。</p>
+      <div class="actions"><button class="btn primary" id="moreWords">再學 5 個新字</button><button class="btn" id="back">回到今日</button></div></div>`;
+    $("#back").onclick = goHome;
+    $("#moreWords").onclick = ()=>{ state.total += 5; renderSession(); };
+    box.querySelector("h2").focus();
+    return;
+  }
+  const w = WORDS[state.done % WORDS.length];
+  const saved = state.saved.has(w.word);
+  box.innerHTML = `
+    <header class="session-head">
+      <div class="wrap">
+        <button class="icon-btn" id="back" aria-label="返回今日">${icon("back")}今日</button>
+        <p class="count num" aria-live="polite"><span class="sr">進度 </span>${state.done+1} / ${state.total}</p>
+        <button class="icon-btn" id="save" aria-pressed="${saved}" aria-label="收藏，之後複習" title="加入收藏，之後複習"><svg viewBox="0 0 28 52" aria-hidden="true"><path d="M3 0H25V49L14 40L3 49Z"/><path class="stitch" d="M7 0V41M21 0V41"/></svg></button>
+      </div>
+      <div class="track" aria-hidden="true"><div class="fill" style="width:${state.done / state.total * 100}%"></div></div>
+    </header>
+    <main class="wrap session enter card ${state.showZh ? "" : "zh-off"} ${state.dict ? "dict-on" : ""}">
+      <div class="spread">
+        <article class="entry">
+          <div class="tags"><span class="strong">新字</span><span>${w.cat}</span><span>${w.imp}</span></div>
+          <h2 class="word" lang="en" tabindex="-1">${w.word}</h2>
+          <div class="pron"><span class="ipa">${w.ipa}</span><span class="pos">${w.pos}</span></div>
+          <div class="audio">
+            <button class="btn" data-say="${w.word}" ${canSpeak ? "" : "disabled"}>${icon("sound")}發音</button>
+            <button class="btn" data-say="${w.word}" data-rate="0.5" ${canSpeak ? "" : "disabled"}>${icon("slow")}慢速</button>
+          </div>
+          ${orn}
+          <section class="block">
+            <div class="block-head"><h3>中文</h3><button class="icon-btn eye" id="eye" aria-pressed="${state.showZh}">${icon("eye")}<span>${state.showZh ? "隱藏中文" : "顯示中文"}</span></button></div>
+            <button class="meaning zhh">${w.zh}</button>
+            <button class="note zhh">${w.note}</button>
+          </section>
+          <section class="block">
+            <h3>例句</h3>
+            <div class="ex">${spk(w.en)}<div><p class="en" lang="en">${w.en}</p><p class="zh zhh">${w.exZh}</p></div></div>
+          </section>
+        </article>
+        <div class="more">${moreHtml(w)}</div>
+      </div>
+    </main>
+    <div class="answer"><div class="wrap">
+      <button class="btn forgot" id="forgot">還不熟</button>
+      <button class="btn primary" id="know">記得了</button>
+    </div></div>`;
+  bindSession(w);
+}
+function bindSession(w){
+  const card = $("#session .card");
+  $("#back").onclick = goHome;
+  $("#save").onclick = e=>{
+    const on = !state.saved.has(w.word);
+    on ? state.saved.add(w.word) : state.saved.delete(w.word);
+    e.currentTarget.setAttribute("aria-pressed", on);
+    toast(on ? "已加入收藏" : "已取消收藏");
+  };
+  card.querySelectorAll("[data-say]").forEach(b=> b.onclick = ()=> speak(b.dataset.say, Number(b.dataset.rate) || undefined));
+  $("#eye").onclick = e=>{
+    state.showZh = !state.showZh;
+    card.classList.toggle("zh-off", !state.showZh);
+    card.querySelectorAll(".zhh").forEach(el=> el.classList.remove("shown"));
+    e.currentTarget.setAttribute("aria-pressed", state.showZh);
+    e.currentTarget.querySelector("span").textContent = state.showZh ? "隱藏中文" : "顯示中文";
+  };
+  card.querySelectorAll(".zhh").forEach(el=> el.onclick = ()=> el.classList.add("shown"));
+  const rate = ok=>{ state.done++; if(ok) state.known++; state.showZh = false; renderSession(); window.scrollTo(0,0); $("#session .word, #session .finish h2")?.focus({preventScroll:true}); };
+  $("#forgot").onclick = ()=> rate(false);
+  $("#know").onclick = ()=> rate(true);
+  bindPractice(w, card);
+}
+function bindPractice(w, card){
+  const input = $("#pr"), fb = $("#fb"), msg = $("#msg");
+  const placeholder = ()=> input.placeholder = state.dict ? "聽發音，憑記憶拼出單字" : "看著單字，輸入一遍";
+  const diff = pending=>{
+    const v = input.value, n = pending ? Math.max(v.length, w.word.length) : v.length;
+    let h = "";
+    for(let i = 0; i < n; i++) h += i < v.length ? `<span class="${v[i].toLowerCase() === w.word[i] ? "ok" : "bad"}">${esc(v[i])}</span>` : '<span class="pending">·</span>';
+    return h;
+  };
+  const judge = ()=>{
+    if(input.value.trim().toLowerCase() === w.word){ card.classList.add("revealed"); msg.textContent = "拼對了！按「再寫一次」繼續"; speak(w.word); return true; }
+    return false;
+  };
+  const clear = ()=>{ input.value = ""; fb.innerHTML = state.dict ? "" : diff(true); msg.textContent = ""; card.classList.remove("revealed"); };
+  const check = ()=>{
+    if(!input.value.trim()){ msg.textContent = "先輸入你記得的拼法"; return; }
+    fb.innerHTML = diff(false);
+    if(!judge()) msg.textContent = "還不對，修改後再按「檢查」，或點「看答案」";
+  };
+  placeholder(); clear();
+  input.oninput = ()=>{ if(state.dict) return; fb.innerHTML = diff(true); if(!judge()) msg.textContent = ""; };
+  input.onkeydown = e=>{ if(e.key === "Enter" && state.dict){ e.preventDefault(); check(); } };
+  $("#dict").onchange = e=>{
+    state.dict = e.target.checked;
+    card.classList.toggle("dict-on", state.dict);
+    $("#check").hidden = $("#peek").hidden = !state.dict;
+    placeholder(); clear();
+  };
+  $("#check").onclick = check;
+  $("#peek").onclick = ()=>{ card.classList.add("revealed"); fb.textContent = w.word; msg.textContent = "答案在上方，看過再默寫一次"; };
+  $("#again").onclick = ()=>{ clear(); input.focus(); };
+}
+
+/* ---------- 頁首與導覽 ---------- */
+const THEMES = ["auto","light","dark"], THEME_TEXT = {auto:"外觀：自動", light:"外觀：淺色", dark:"外觀：深色"};
+let theme = THEMES.includes(params.get("theme")) ? params.get("theme") : "auto";
+function applyTheme(){
+  if(theme === "auto") document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.setAttribute("data-theme", theme);
+  $("#themeLabel").textContent = THEME_TEXT[theme];
+}
+$("#themeBtn").onclick = ()=>{ theme = THEMES[(THEMES.indexOf(theme)+1) % 3]; applyTheme(); };
+const setMenu = open =>{ $("#menu").hidden = !open; $("#menuBtn").setAttribute("aria-expanded", open); };
+$("#menuBtn").onclick = e=>{ e.stopPropagation(); setMenu($("#menu").hidden); };
+$("#menu").onclick = e=> e.stopPropagation();
+document.addEventListener("click", ()=> setMenu(false));
+document.addEventListener("keydown", e=>{ if(e.key === "Escape" && !$("#menu").hidden){ setMenu(false); $("#menuBtn").focus(); } });
+$("#goal").onclick = ()=>{
+  const v = prompt("每天想看幾個單字？", String(state.goal));
+  if(v === null) return;
+  const n = Math.round(Number(v));
+  if(!(n >= 1 && n <= 500)){ alert("請輸入 1 到 500 之間的數字"); return; }
+  state.goal = n; renderHome();
+};
+document.querySelectorAll(".nav button").forEach(b=> b.onclick = ()=>{
+  if(b.dataset.cat !== "today") toast("原型只包含「今日」與字卡畫面");
+});
+
+let palette = ["1","2","3"].includes(params.get("palette")) ? params.get("palette") : "1";
+function applyPalette(){
+  document.documentElement.setAttribute("data-palette", palette);
+  document.querySelectorAll("[data-palette-btn]").forEach(b=> b.setAttribute("aria-pressed", b.dataset.paletteBtn === palette));
+}
+document.querySelectorAll("[data-palette-btn]").forEach(b=> b.onclick = ()=>{ palette = b.dataset.paletteBtn; applyPalette(); });
+
+/* 截圖用參數：?palette=1|2|3、?view=card（第 3 張字卡）、?view=done（完成畫面）、?theme=dark、?cal=open */
+applyPalette();
+applyTheme();
+state.calOpen = params.get("cal") === "open";
+renderHome();
+if(params.get("view") === "card"){ state.done = 2; state.known = 2; openSession(); }
+if(params.get("view") === "done"){ state.done = state.total; state.known = 12; openSession(); }
+</script>
+</body>
+</html>

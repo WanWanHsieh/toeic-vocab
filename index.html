@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#f6fbfd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14232d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#21483a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f3c31" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,72 +13,42 @@
 <meta name="apple-mobile-web-app-title" content="多益單字">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>多益單字通</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Serif:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap">
 <style>
+  /* 墨綠燙金 — the dictionary theme (docs/design/ui.md). The dark values appear twice: system setting and manual choice. */
   :root{
     color-scheme:light;
-    --bg:#f6fbfd;
-    --surface:#ffffff;
-    --surface-2:#eaf5f9;
-    --border:#d9ebf2;
-    --text:#1f3a4a;
-    --text-muted:#5f7d8c;
-    --accent:#2b8bb5;
-    --accent-contrast:#ffffff;
-    --accent-soft:#dff1f8;
-    --gold:#d98a14;
-    --gold-soft:#fdf1d6;
-    --danger:#e4675a;
-    --danger-soft:#fde7e4;
-    --success:#2f9a84;
-    --success-soft:#d9f3ec;
-    --blue:#2b8bb5;
-    --blue-soft:#dff1f8;
-    --shadow:0 1px 2px rgba(31,58,74,.05), 0 10px 26px -16px rgba(43,139,181,.28);
+    --bg:#eef0e1; --surface:#fbfaf0; --surface-2:#e2e7d2; --border:#cbd1b8; --rule-strong:#7d866f;
+    --text:#1e2a22; --text-muted:#4c5a4e;
+    --accent:#22503a; --accent-contrast:#fbf8e8; --accent-soft:#d3e2ca;
+    --gold:#78560c; --gold-soft:#f4e8c3;
+    --danger:#8f2f28; --danger-soft:#f4e2d8; --success:#1f5c3a; --success-soft:#d6e8d3; --on-status:#ffffff;
+    --blue:#24587a; --blue-soft:#d9e7ec;
+    --cover:#21483a; --foil:#e3c070; --gilt:#a67c22; --ribbon:#a8323e; --leaf:#5e7d4f;
+    --shadow:none;
   }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      color-scheme:dark;
-      --bg:#14232d;
-      --surface:#1b2f3b;
-      --surface-2:#243b49;
-      --border:#35505f;
-      --text:#e6f3f8;
-      --text-muted:#9ab8c6;
-      --accent:#6cc6e6;
-      --accent-contrast:#08293a;
-      --accent-soft:#1f4658;
-      --gold:#f2b84a;
-      --gold-soft:#4a3b1c;
-      --danger:#f28b7e;
-      --danger-soft:#4a2c2a;
-      --success:#5fd0b5;
-      --success-soft:#1e4a43;
-      --blue:#6cc6e6;
-      --blue-soft:#1f4658;
-      --shadow:0 1px 2px rgba(0,0,0,.22), 0 14px 28px -16px rgba(0,0,0,.45);
-    }
-  }
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#121b16; --surface:#1a251f; --surface-2:#233128; --border:#314237; --rule-strong:#6f8072;
+    --text:#ece8d6; --text-muted:#a9b3a4;
+    --accent:#a8d5ae; --accent-contrast:#0f2416; --accent-soft:#28463a;
+    --gold:#e2bd6b; --gold-soft:#3b321a;
+    --danger:#f2a79a; --danger-soft:#3f2925; --success:#9bd0ab; --success-soft:#1f3e2c; --on-status:#24100c;
+    --blue:#8fc3de; --blue-soft:#1d3643;
+    --cover:#1f3c31; --foil:#e2bd6b; --gilt:#c9a55a; --ribbon:#d0626a; --leaf:#8fae7e;
+    --shadow:none;
+  } }
   :root[data-theme="dark"]{
     color-scheme:dark;
-    --bg:#14232d;
-    --surface:#1b2f3b;
-    --surface-2:#243b49;
-    --border:#35505f;
-    --text:#e6f3f8;
-    --text-muted:#9ab8c6;
-    --accent:#6cc6e6;
-    --accent-contrast:#08293a;
-    --accent-soft:#1f4658;
-    --gold:#f2b84a;
-    --gold-soft:#4a3b1c;
-    --danger:#f28b7e;
-    --danger-soft:#4a2c2a;
-    --success:#5fd0b5;
-    --success-soft:#1e4a43;
-    --blue:#6cc6e6;
-    --blue-soft:#1f4658;
-    --shadow:0 1px 2px rgba(0,0,0,.22), 0 14px 28px -16px rgba(0,0,0,.45);
+    --bg:#121b16; --surface:#1a251f; --surface-2:#233128; --border:#314237; --rule-strong:#6f8072;
+    --text:#ece8d6; --text-muted:#a9b3a4;
+    --accent:#a8d5ae; --accent-contrast:#0f2416; --accent-soft:#28463a;
+    --gold:#e2bd6b; --gold-soft:#3b321a;
+    --danger:#f2a79a; --danger-soft:#3f2925; --success:#9bd0ab; --success-soft:#1f3e2c; --on-status:#24100c;
+    --blue:#8fc3de; --blue-soft:#1d3643;
+    --cover:#1f3c31; --foil:#e2bd6b; --gilt:#c9a55a; --ribbon:#d0626a; --leaf:#8fae7e;
+    --shadow:none;
   }
 
   *{ box-sizing:border-box; }
@@ -86,20 +56,20 @@
   body{
     background:var(--bg);
     color:var(--text);
-    font-family:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family:var(--sans);
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3{ text-wrap:balance; }
-  .mono{ font-family:"IBM Plex Mono", ui-monospace, Consolas, monospace; }
+  .mono{ font-family:var(--font-ipa); }
   button{ font-family:inherit; }
 
   .app{ max-width:920px; margin:0 auto; padding:28px 20px 64px; }
 
   .top{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:20px; }
   .brand{ display:flex; flex-direction:column; gap:2px; }
-  .brand .kicker{ font-family:"IBM Plex Mono", monospace; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); }
-  .brand h1{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-weight:700; font-size:clamp(26px,4vw,34px); margin:0; }
-  .stats{ display:flex; gap:18px; font-family:"IBM Plex Mono", monospace; font-size:13px; color:var(--text-muted); }
+  .brand .kicker{ font-family:var(--font-ipa); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); }
+  .brand h1{ font-family:var(--sans); font-weight:700; font-size:clamp(26px,4vw,34px); margin:0; }
+  .stats{ display:flex; gap:18px; font-family:var(--font-ipa); font-size:13px; color:var(--text-muted); }
   .stats b{ color:var(--text); font-size:16px; display:block; font-weight:600; }
 
   .tabs{ display:flex; gap:4px; flex-wrap:wrap; background:var(--surface-2); border:1px solid var(--border); border-radius:10px; padding:3px; width:max-content; max-width:100%; margin-bottom:16px; }
@@ -152,12 +122,12 @@
     background:var(--bg); border:1px solid var(--border); transform:translateY(-50%);
   }
   .face-top{ display:flex; justify-content:space-between; align-items:flex-start; }
-  .chip{ font-family:"IBM Plex Mono", monospace; font-size:11px; letter-spacing:.06em; padding:4px 10px; border-radius:999px; text-transform:uppercase; }
+  .chip{ font-family:var(--font-ipa); font-size:11px; letter-spacing:.06em; padding:4px 10px; border-radius:999px; text-transform:uppercase; }
   .chip.cat{ background:var(--gold-soft); color:var(--gold); }
   .chip.pos{ background:var(--accent-soft); color:var(--accent); }
   .chip.imp{ background:var(--surface-2); color:var(--text-muted); text-transform:none; }
   .word-block{ flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; text-align:center; padding:18px 0; }
-  .word{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-weight:700; font-size:clamp(30px,5vw,42px); margin:0; }
+  .word{ font-family:var(--font-en); font-weight:700; font-size:clamp(30px,5vw,42px); margin:0; }
   .ipa{ color:var(--accent); font-size:16px; }
   .speak-row{ display:flex; gap:10px; align-items:center; justify-content:center; }
   .speak-btn{
@@ -167,7 +137,7 @@
   .speak-btn:hover{ transform:scale(1.08); }
   .speak-btn:disabled{ opacity:.4; cursor:not-allowed; }
   .hint{ text-align:center; font-size:12px; color:var(--text-muted); margin-top:auto; }
-  .meaning{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-size:26px; font-weight:700; text-align:center; margin:0 0 14px; }
+  .meaning{ font-family:var(--sans); font-size:26px; font-weight:700; text-align:center; margin:0 0 14px; }
   .back-word{ display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:6px; font-size:15px; font-weight:600; color:var(--text-muted); margin:16px 0 6px; }
   .back-word .ipa{ font-weight:400; }
   .example{ background:var(--surface-2); border-radius:12px; padding:14px 16px; font-size:14px; line-height:1.6; color:var(--text); display:flex; gap:10px; align-items:flex-start; }
@@ -193,13 +163,13 @@
     display:grid; grid-template-columns:1fr auto auto 44px 44px; gap:14px; align-items:start;
     background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:12px 16px;
   }
-  .row .w{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-weight:600; font-size:17px; }
+  .row .w{ font-family:var(--font-en); font-weight:600; font-size:17px; }
   .row .ipa{ font-size:13px; margin-left:8px; }
   .row .meaning-inline{ color:var(--text-muted); font-size:13px; margin-top:2px; }
   .row .example-inline{ font-size:12.5px; margin-top:6px; line-height:1.5; }
   .row .example-inline .en{ font-style:italic; color:var(--text-muted); }
   .row .example-inline .zh{ color:var(--text-muted); }
-  .row .cat-badge{ font-size:11px; color:var(--gold); font-family:"IBM Plex Mono",monospace; white-space:nowrap; padding-top:2px; }
+  .row .cat-badge{ font-size:11px; color:var(--gold); font-family:var(--font-ipa); white-space:nowrap; padding-top:2px; }
   .row .speak-btn{ width:36px; height:36px; font-size:15px; }
   /* Below ~640px the fixed grid columns leave almost no room for the word/example text, forcing it to
      wrap into a cramped sliver. Switch to a wrapping flex row instead: the word block claims the full
@@ -211,11 +181,11 @@
   }
   .empty-state{ text-align:center; color:var(--text-muted); padding:60px 20px; font-size:14px; }
   .load-more-wrap{ display:flex; justify-content:center; padding:18px 0 6px; }
-  .list-count{ text-align:center; font-size:12px; color:var(--text-muted); margin-bottom:10px; font-family:"IBM Plex Mono",monospace; }
+  .list-count{ text-align:center; font-size:12px; color:var(--text-muted); margin-bottom:10px; font-family:var(--font-ipa); }
 
   /* Quiz */
   .quiz-card{ max-width:560px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:18px; box-shadow:var(--shadow); padding:30px; text-align:center; }
-  .quiz-score{ font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--text-muted); text-align:center; margin-bottom:14px; }
+  .quiz-score{ font-family:var(--font-ipa); font-size:13px; color:var(--text-muted); text-align:center; margin-bottom:14px; }
   .quiz-options{ display:grid; gap:10px; margin-top:22px; }
   .opt-btn{
     background:var(--surface-2); border:1px solid var(--border); color:var(--text); padding:13px 16px;
@@ -230,7 +200,7 @@
   /* Spelling quiz */
   .spelling-input{
     width:100%; box-sizing:border-box; background:var(--surface-2); border:1px solid var(--border); color:var(--text);
-    padding:14px 16px; border-radius:10px; font-size:20px; text-align:center; font-family:"IBM Plex Mono",monospace;
+    padding:14px 16px; border-radius:10px; font-size:20px; text-align:center; font-family:var(--font-ipa);
     letter-spacing:.03em;
   }
   .spelling-input:focus{ outline:none; border-color:var(--accent); }
@@ -238,7 +208,7 @@
   .spelling-hint{ font-size:22px; letter-spacing:.12em; color:var(--text-muted); text-align:center; }
   .spelling-diff{ margin-top:10px; text-align:center; }
   .spelling-diff-ch{
-    display:inline-block; min-width:1em; font-family:"IBM Plex Mono",monospace; font-size:22px;
+    display:inline-block; min-width:1em; font-family:var(--font-ipa); font-size:22px;
     font-weight:700; padding:0 2px; border-bottom:3px solid transparent;
   }
   .spelling-diff-ch.ok{ color:var(--success); border-color:var(--success); }
@@ -250,7 +220,7 @@
   /* Reading */
   .reading-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:10px; }
   .reading-tag{ display:flex; gap:8px; align-items:center; }
-  .reading-nav{ display:flex; gap:8px; align-items:center; font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--text-muted); }
+  .reading-nav{ display:flex; gap:8px; align-items:center; font-family:var(--font-ipa); font-size:13px; color:var(--text-muted); }
   .reading-layout{ display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start; }
   @media (max-width:760px){ .reading-layout{ grid-template-columns:1fr; } }
   .doc-tabs{ display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap; }
@@ -278,7 +248,7 @@
   .q-opt:disabled{ cursor:default; }
   .q-explain{ margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); font-size:13px; color:var(--text-muted); line-height:1.6; }
   .reading-actions{ display:flex; justify-content:center; gap:10px; margin-top:20px; }
-  .reading-score{ text-align:center; font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--text-muted); margin-top:14px; }
+  .reading-score{ text-align:center; font-family:var(--font-ipa); font-size:13px; color:var(--text-muted); margin-top:14px; }
 
   /* Word detail panel under the flashcard */
   /* Word page (flashcard mode): one scrolling card + a sticky action bar */
@@ -290,10 +260,10 @@
   .wpg-top .speak-btn{ width:30px; height:30px; font-size:14px; flex:none; }
   .wpg-card.zh-off .zhh:not(.shown){ filter:blur(7px); user-select:none; cursor:pointer; }
   .wpg-card .zhh{ transition:filter .15s; }
-  .wpg-word{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-weight:700; font-size:clamp(32px,6vw,44px); text-align:center; margin:14px 0 2px; word-break:break-word; }
+  .wpg-word{ font-family:var(--font-en); font-weight:700; font-size:clamp(32px,6vw,44px); text-align:center; margin:14px 0 2px; word-break:break-word; }
   .wpg-ipa{ text-align:center; color:var(--accent); font-size:17px; }
   .wpg-audio{ display:flex; justify-content:center; gap:8px; margin:12px 0 4px; flex-wrap:wrap; }
-  .wpg-meaning{ font-family:"IBM Plex Sans", system-ui, sans-serif; font-size:24px; font-weight:700; text-align:center; margin:14px 0 10px; }
+  .wpg-meaning{ font-family:var(--sans); font-size:24px; font-weight:700; text-align:center; margin:14px 0 10px; }
   .wpg-card .note-zh{ margin:0 0 6px; }
   .wpg-sec{ border-top:1px solid var(--border); margin-top:16px; padding:14px 0 6px; }
   .wpg-sec h4{ margin:0 0 10px; font-size:12.5px; letter-spacing:.06em; color:var(--text-muted); font-weight:600; }
@@ -311,7 +281,7 @@
   .wd-chunks{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:8px 0 4px; }
   .wd-chunk{ display:flex; flex-direction:column; align-items:center; padding:6px 12px; border-radius:12px; border:2px solid transparent; min-width:46px; }
   .wd-letters{ font-size:26px; font-weight:700; line-height:1.15; }
-  .wd-kk{ font-size:16px; margin-top:2px; min-height:1.4em; font-family:"IBM Plex Mono",monospace; }
+  .wd-kk{ font-size:16px; margin-top:2px; min-height:1.4em; font-family:var(--font-ipa); }
   .wd-chunk.c0{ background:var(--blue-soft); color:var(--blue); }
   .wd-chunk.c1{ background:var(--gold-soft); color:var(--gold); }
   .wd-chunk.c2{ background:var(--success-soft); color:var(--success); }
@@ -348,12 +318,12 @@
   /* Grammar lessons */
   .lesson-title{ margin-bottom:6px; }
   .lesson-title-zh{ font-size:24px; font-weight:700; }
-  .lesson-title-en{ font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--text-muted); letter-spacing:.04em; }
+  .lesson-title-en{ font-family:var(--font-ipa); font-size:12.5px; color:var(--text-muted); letter-spacing:.04em; }
   .lesson-summary{ margin:8px 0 18px; font-size:14.5px; line-height:1.7; color:var(--text-muted); }
   .lesson-label{ font-weight:700; font-size:13px; letter-spacing:.04em; color:var(--accent); margin:22px 0 10px; }
   .lesson-sec{ background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); padding:16px 18px; margin-bottom:12px; }
   .lesson-h{ font-weight:700; font-size:15.5px; margin-bottom:6px; display:flex; align-items:center; gap:8px; }
-  .lesson-num{ display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:var(--accent); color:var(--accent-contrast); font-size:12px; font-family:"IBM Plex Mono",monospace; flex:none; }
+  .lesson-num{ display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:var(--accent); color:var(--accent-contrast); font-size:12px; font-family:var(--font-ipa); flex:none; }
   .lesson-p{ margin:0 0 6px; font-size:14.5px; line-height:1.75; }
   .lesson-ex{ background:var(--surface-2); border-radius:10px; padding:10px 12px; margin-top:8px; display:flex; gap:10px; align-items:flex-start; font-size:14px; line-height:1.55; }
   .lesson-ex .en{ font-style:italic; }
@@ -404,7 +374,7 @@
   .story-vocab-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:8px; }
   .story-vocab-item{ background:var(--surface-2); border-radius:8px; padding:8px 10px; font-size:13px; }
   .story-vocab-item .w-row{ display:flex; align-items:center; gap:6px; }
-  .story-vocab-item .w{ font-weight:700; font-family:"IBM Plex Mono",monospace; }
+  .story-vocab-item .w{ font-weight:700; font-family:var(--font-ipa); }
   .story-vocab-item .ipa{ font-size:11.5px; }
   .story-vocab-item .speak-btn{ width:22px; height:22px; font-size:10px; flex:none; margin-left:auto; }
   .story-vocab-item .m{ color:var(--text-muted); display:block; margin-top:2px; }
@@ -421,10 +391,10 @@
   .p5-sentence{ font-size:17px; line-height:1.8; margin-bottom:22px; }
   .p5-blank{ display:inline-block; min-width:70px; border-bottom:2px solid var(--accent); color:var(--accent); font-weight:600; text-align:center; }
   .p5-options{ display:grid; gap:10px; }
-  .blank-marker{ display:inline-flex; align-items:center; justify-content:center; min-width:34px; padding:1px 6px; border-radius:6px; background:var(--gold-soft); color:var(--gold); font-family:"IBM Plex Mono",monospace; font-weight:600; font-size:12.5px; }
+  .blank-marker{ display:inline-flex; align-items:center; justify-content:center; min-width:34px; padding:1px 6px; border-radius:6px; background:var(--gold-soft); color:var(--gold); font-family:var(--font-ipa); font-weight:600; font-size:12.5px; }
   .blank-marker.answered-correct{ background:var(--success-soft); color:var(--success); }
   .blank-marker.answered-wrong{ background:var(--danger-soft); color:var(--danger); }
-  .p6-blank-label{ font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--gold); font-weight:700; margin-bottom:4px; }
+  .p6-blank-label{ font-family:var(--font-ipa); font-size:12px; color:var(--gold); font-weight:700; margin-bottom:4px; }
 
   /* Listening (Part 2/3/4) */
   .listen-card{ max-width:640px; margin:0 auto; }
@@ -460,7 +430,7 @@
   .wp-close{ position:absolute; top:10px; right:12px; background:none; border:none; font-size:22px; line-height:1; color:var(--text-muted); cursor:pointer; }
   .wp-word{ font-size:24px; font-weight:700; margin:0 0 6px; padding-right:24px; }
   .wp-ipa{ color:var(--accent); font-size:15px; margin-bottom:10px; }
-  .wp-pos{ display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:11px; text-transform:uppercase; background:var(--accent-soft); color:var(--accent); padding:3px 9px; border-radius:999px; margin-bottom:10px; }
+  .wp-pos{ display:inline-block; font-family:var(--font-ipa); font-size:11px; text-transform:uppercase; background:var(--accent-soft); color:var(--accent); padding:3px 9px; border-radius:999px; margin-bottom:10px; }
   .wp-meaning{ font-size:18px; font-weight:600; margin-bottom:12px; }
   .wp-example{ background:var(--surface-2); border-radius:10px; padding:12px 14px; font-size:13.5px; line-height:1.6; }
   .wp-example .zh{ color:var(--text-muted); margin-top:4px; }
@@ -473,7 +443,7 @@
   .hub-card{ display:block; width:100%; text-align:left; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:14px; padding:18px 20px; cursor:pointer; box-shadow:var(--shadow); }
   .hub-card:hover{ border-color:var(--accent); }
   .hub-card-title{ font-size:17px; font-weight:700; margin-bottom:4px; }
-  .hub-card-sub{ font-size:13px; color:var(--text-muted); font-family:"IBM Plex Mono",monospace; }
+  .hub-card-sub{ font-size:13px; color:var(--text-muted); font-family:var(--font-ipa); }
   .hub-card-bar{ margin-top:10px; height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; }
   .hub-card-bar-fill{ height:100%; background:var(--success); border-radius:999px; }
   .hub-intro{ text-align:center; color:var(--text-muted); font-size:13px; margin-bottom:16px; }
@@ -495,69 +465,69 @@
   .auth-avatar{ width:24px; height:24px; border-radius:50%; }
   .auth-btn{ background:var(--accent); color:var(--accent-contrast); border:none; padding:7px 14px; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; }
   .auth-btn.secondary{ background:var(--surface-2); color:var(--text-muted); border:1px solid var(--border); }
-  .sync-note{ font-family:"IBM Plex Mono",monospace; font-size:11px; }
+  .sync-note{ font-family:var(--font-ipa); font-size:11px; }
 
   /* ================= Design theme (home + flashcards) ================= */
-  :root{ --sans:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",system-ui,-apple-system,"Segoe UI",sans-serif;
-         --hero-a:#8fd5ea; --hero-b:#cdeef8; --on-hero:#0f4259; --on-hero-soft:rgba(15,66,89,.74); --hero-gold:#b86f0a; --rule:var(--border);
-         --chip-bg:rgba(255,255,255,.62); --chip-bg-h:rgba(255,255,255,.85); --hero-ring:rgba(15,66,89,.16); --hero-ipa-bg:rgba(255,255,255,.7);
-         --hero-glow:rgba(255,205,90,.55); --hero-glow-ring:rgba(255,255,255,.5);
-         --hbtn-bg:#f5b335; --hbtn-fg:#3b2402; --hbtn-bg-h:#f0a51a; --hbtn2-bg:rgba(255,255,255,.7); --hbtn2-fg:#0f4259; --hbtn2-bg-h:rgba(255,255,255,.95); }
-  :root[data-theme="dark"]{
-      --hero-a:#1d6f90; --hero-b:#2a8cb0; --on-hero:#f0fbff; --on-hero-soft:rgba(240,251,255,.78); --hero-gold:#ffd37a;
-      --chip-bg:rgba(255,255,255,.14); --chip-bg-h:rgba(255,255,255,.24); --hero-ring:rgba(255,255,255,.25); --hero-ipa-bg:rgba(0,0,0,.22);
-      --hero-glow:rgba(255,200,90,.28); --hero-glow-ring:rgba(255,255,255,.07);
-      --hbtn-bg:#ffd27a; --hbtn-fg:#3b2402; --hbtn-bg-h:#ffe0a0; --hbtn2-bg:rgba(255,255,255,.16); --hbtn2-fg:#f0fbff; --hbtn2-bg-h:rgba(255,255,255,.28); }
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-      --hero-a:#1d6f90; --hero-b:#2a8cb0; --on-hero:#f0fbff; --on-hero-soft:rgba(240,251,255,.78); --hero-gold:#ffd37a;
-      --chip-bg:rgba(255,255,255,.14); --chip-bg-h:rgba(255,255,255,.24); --hero-ring:rgba(255,255,255,.25); --hero-ipa-bg:rgba(0,0,0,.22);
-      --hero-glow:rgba(255,200,90,.28); --hero-glow-ring:rgba(255,255,255,.07);
-      --hbtn-bg:#ffd27a; --hbtn-fg:#3b2402; --hbtn-bg-h:#ffe0a0; --hbtn2-bg:rgba(255,255,255,.16); --hbtn2-fg:#f0fbff; --hbtn2-bg-h:rgba(255,255,255,.28); } }
-  body{ font-family:var(--sans); font-weight:400; background-image:radial-gradient(1000px 420px at 85% -10%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 70%); background-attachment:fixed; }
+  :root{ --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",system-ui,-apple-system,"Segoe UI",sans-serif;
+         --font-zh:"LXGW WenKai TC","Noto Serif TC","Songti TC","Microsoft JhengHei",serif;
+         --font-en:"Newsreader","Noto Serif",Cambria,Georgia,"Noto Sans TC","PingFang TC","Microsoft JhengHei",serif;
+         --font-ipa:"Noto Serif","Charis SIL",Cambria,"Lucida Sans Unicode","Times New Roman","Noto Sans TC","PingFang TC","Microsoft JhengHei",serif;
+         --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .3 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+         --rule:var(--border); --hero-a:var(--cover); --hero-b:var(--cover); --hero-gold:var(--foil);
+         --on-hero:#f6efd8; --on-hero-soft:rgba(246,239,216,.86); --chip-bg:rgba(255,255,255,.12); --chip-bg-h:rgba(255,255,255,.2);
+         --hbtn-bg:#e3c070; --hbtn-fg:#2b2005; --hbtn-bg-h:#eed596; }
+  body{ font-family:var(--sans); font-weight:400; background-image:var(--grain); }
   html,body{ overflow-x:clip; }
+  svg.i{ width:20px; height:20px; flex:none; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+  :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
   b,strong{ font-weight:700; }
-  .app{ padding-top:16px; }
+  .app{ max-width:1064px; padding:24px 20px calc(108px + env(safe-area-inset-bottom)); }
+  @media (min-width:900px){ .app{ padding-top:0; padding-bottom:64px; } }
 
-  /* hero header */
-  .top{ position:relative; overflow:visible; display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:nowrap;
-        padding:20px 22px 40px; margin-bottom:0; border-radius:24px; color:var(--on-hero);
-        background:radial-gradient(circle at 94% -6%, var(--hero-glow), transparent 34%), radial-gradient(circle at 82% 112%, transparent 52px, var(--hero-glow-ring) 53px, var(--hero-glow-ring) 78px, transparent 79px), linear-gradient(135deg,var(--hero-a),var(--hero-b)); box-shadow:0 18px 36px -22px rgba(43,139,181,.28); }
-  .brand{ position:relative; z-index:1; min-width:0; }
-  .brand .kicker{ font-family:var(--sans); font-weight:700; font-size:10.5px; letter-spacing:.24em; color:var(--hero-gold); }
-  .brand h1{ font-family:var(--sans); font-weight:800; font-size:clamp(28px,6.5vw,40px); letter-spacing:.02em; line-height:1.15; margin:4px 0 14px; white-space:nowrap; color:var(--on-hero); }
-  .mast-stats{ display:flex; gap:22px; font-size:12px; color:var(--on-hero-soft); }
-  .mast-stats span{ display:flex; flex-direction:column; gap:1px; line-height:1.2; }
-  .mast-stats b{ font-size:22px; font-weight:800; color:var(--on-hero); letter-spacing:-.01em; }
-  .mast-stats i{ display:none; }
-  .top-right{ position:relative; z-index:20; display:flex; align-items:center; gap:10px; flex:none; }
-  .goal{ display:flex; align-items:center; gap:8px; cursor:pointer; user-select:none; background:var(--chip-bg); border-radius:999px; padding:5px 14px 5px 5px; }
-  .goal:hover{ background:var(--chip-bg-h); }
-  .goal-ring{ width:38px; height:38px; transform:rotate(-90deg); flex:none; }
-  .goal-ring circle{ fill:none; stroke-width:4; }
-  .goal-ring .bg{ stroke:var(--hero-ring); }
-  .goal-ring .fg{ stroke:var(--accent); stroke-linecap:round; stroke-dasharray:113.1; stroke-dashoffset:113.1; transition:stroke-dashoffset .5s cubic-bezier(.2,.8,.2,1), stroke .3s; }
-  .goal.done .goal-ring .fg{ stroke:var(--success); }
-  .goal-text{ display:flex; flex-direction:column; line-height:1.2; }
-  .goal-text b{ font-size:15px; font-weight:800; color:var(--on-hero); }
-  .goal-text span{ font-size:10.5px; color:var(--on-hero-soft); letter-spacing:.06em; }
-  .menu-btn{ width:38px; height:38px; border-radius:50%; border:0; background:var(--chip-bg); color:var(--on-hero); font-size:16px; cursor:pointer; line-height:1; }
-  .menu-btn:hover{ background:var(--chip-bg-h); }
-  .menu-pop{ position:absolute; right:0; top:48px; z-index:60; min-width:240px; display:flex; flex-direction:column; align-items:stretch; gap:8px; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:14px; padding:10px; box-shadow:0 18px 40px -16px rgba(0,0,0,.4); }
+  /* cloth-bound cover header (full width) */
+  .top{ position:relative; z-index:30; display:block; margin:0; background:var(--cover) var(--grain); color:var(--on-hero); border-bottom:3px solid var(--foil); }
+  .top::after{ content:""; position:absolute; inset:6px; border:1px solid var(--foil); border-radius:6px; pointer-events:none; }
+  .top-in{ position:relative; z-index:2; max-width:1064px; margin:0 auto; padding:16px 20px 12px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .hang{ position:absolute; z-index:1; top:100%; right:max(34px, calc(50% - 504px)); width:18px; height:28px; background:var(--ribbon); clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%); pointer-events:none; }
+  body:has(.wpg-save) .hang{ display:none; }   /* a word page has its own ribbon: the bookmark button */
+  .brand{ min-width:0; }
+  .brand h1{ font-family:var(--font-zh); font-weight:700; font-size:24px; letter-spacing:.14em; line-height:1.3; margin:0; white-space:nowrap; color:var(--on-hero); }
+  .mast-date{ font-family:var(--font-zh); font-size:15px; letter-spacing:.08em; }
+  .top-right{ position:relative; display:flex; align-items:center; gap:4px; flex:none; }
+  .goal{ display:flex; align-items:center; min-height:44px; padding:0 8px; border-radius:12px; cursor:pointer; user-select:none; }
+  .goal-text{ display:flex; flex-direction:column; align-items:center; line-height:1.25; }
+  .goal-text b{ font-family:var(--font-en); font-size:18px; font-weight:500; color:var(--on-hero); }
+  .goal-text span{ font-size:12px; color:var(--on-hero); }
+  .goal.done .goal-text b{ color:var(--foil); }
+  .menu-btn{ display:grid; place-items:center; width:44px; height:44px; border-radius:12px; border:0; background:transparent; color:var(--on-hero); cursor:pointer; }
+  .goal:hover, .menu-btn:hover{ background:var(--chip-bg); }
+  .top :focus-visible{ outline-color:var(--foil); }
+  .menu-pop{ position:absolute; right:0; top:52px; z-index:60; min-width:240px; display:flex; flex-direction:column; align-items:stretch; gap:8px; background:var(--surface); color:var(--text); border:1px solid var(--rule-strong); border-radius:12px; padding:10px; }
   .menu-pop[hidden]{ display:none; }
-  .menu-pop .auth-btn{ width:100%; text-align:center; }
+  .menu-pop :focus-visible{ outline-color:var(--accent); }
+  .menu-pop .auth-btn{ width:100%; min-height:44px; display:flex; align-items:center; justify-content:center; gap:8px; }
   .menu-pop .auth-user{ justify-content:center; }
   .menu-pop .sync-note{ text-align:center; }
 
-  /* main navigation: floating segmented bar overlapping the hero */
-  .subtabs, .tabs{ border-radius:0; width:auto; max-width:100%; }
-  #categoryTabs{ position:relative; z-index:3; display:grid; grid-template-columns:repeat(4,1fr); gap:4px; margin:-24px 14px 14px !important; padding:5px; background:var(--surface); border:1px solid var(--border); border-radius:18px; box-shadow:0 12px 26px -14px rgba(43,139,181,.20); }
-  .subtab{ border:0; background:transparent; border-radius:13px; padding:10px 4px; font-family:var(--sans); font-size:14.5px; font-weight:700; color:var(--text-muted); text-align:center; white-space:nowrap; }
-  .subtab:hover{ color:var(--text); background:var(--surface-2); }
-  .subtab[aria-selected="true"]{ background:var(--accent); color:var(--accent-contrast); box-shadow:0 6px 14px -8px var(--accent); }
-  .tabs{ background:transparent; border:0; padding:0; gap:6px; margin-bottom:14px; }
-  .tab{ border-radius:999px; padding:6px 14px; font-size:13px; font-weight:600; background:var(--surface); border:1px solid var(--border); color:var(--text-muted); }
+  /* main navigation: fixed bottom bar on phones, section bar under the cover on wide screens */
+  #categoryTabs{ position:fixed; left:0; right:0; bottom:0; z-index:20; display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin:0; padding:0 0 env(safe-area-inset-bottom); background:var(--surface); border:0; border-top:1px solid var(--rule); border-radius:0; }
+  .subtab{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:60px; margin-top:-1px; padding:0; border:0; border-top:2px solid transparent; border-radius:0; background:transparent; font-family:var(--sans); font-size:12px; font-weight:500; color:var(--text-muted); white-space:nowrap; }
+  .subtab:hover{ color:var(--text); }
+  .subtab[aria-selected="true"]{ background:transparent; color:var(--accent); border-top-color:var(--accent); font-weight:700; }
+  body.kb-open #categoryTabs, body.in-session #categoryTabs, body.in-session .top, body.in-session footer.note{ display:none; }
+  .tabs{ width:auto; max-width:100%; background:transparent; border:0; border-radius:0; padding:0; gap:6px; margin-bottom:14px; }
+  .tab{ border-radius:999px; padding:8px 14px; font-size:13px; font-weight:600; background:var(--surface); border:1px solid var(--border); color:var(--text-muted); }
   .tab[aria-selected="true"]{ background:var(--accent-soft); color:var(--accent); border-color:color-mix(in srgb, var(--accent) 45%, transparent); font-weight:700; }
   .tab:not([aria-selected="true"]):hover{ color:var(--text); border-color:var(--text-muted); }
+  @media (min-width:900px){
+    .top{ border-bottom-width:4px; }
+    .top-in{ padding-top:24px; padding-bottom:24px; }
+    .brand h1{ font-size:30px; }
+    #categoryTabs{ position:static; display:flex; gap:32px; margin:0 0 24px; padding:0; background:none; border-top:0; border-bottom:3px double var(--rule-strong); }
+    .subtab{ flex-direction:row; gap:8px; min-height:52px; min-width:64px; margin:0 0 -3px; padding:0 4px; font-size:15px; border-top:0; border-bottom:3px solid transparent; }
+    .subtab[aria-selected="true"]{ border-bottom-color:var(--accent); }
+  }
 
   /* search + folded filters */
   #vocabControls{ gap:8px; margin-bottom:18px; align-items:stretch; }
@@ -573,96 +543,128 @@
   .filter-panel .chk, .filter-panel .filter-actions{ grid-column:1 / -1; }
   .filter-actions{ display:flex; gap:8px; flex-wrap:wrap; }
 
-  /* flashcard page */
-  @keyframes wpgIn{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
-  .wpg{ max-width:620px; }
-  .wpg-card{ padding:0; overflow:hidden; background:var(--surface); border:1px solid var(--border); border-radius:24px; box-shadow:0 22px 44px -26px rgba(43,139,181,.22); animation:wpgIn .25s ease-out; }
-  .wpg-hero{ position:relative; overflow:hidden; padding:18px 22px 24px; color:var(--on-hero); text-align:center; background:linear-gradient(150deg,var(--hero-a),var(--hero-b)); }
-  .wpg-hero::before{ content:""; position:absolute; left:-70px; bottom:-90px; width:230px; height:230px; border-radius:50%; background:radial-gradient(circle at 60% 40%, var(--hero-glow), transparent 66%); pointer-events:none; }
-  .wpg-hero::after{ content:""; position:absolute; right:-40px; top:-46px; width:140px; height:140px; border-radius:50%; border:20px solid var(--hero-glow-ring); pointer-events:none; }
-  .wpg-hero > *{ position:relative; z-index:1; }
-  .wpg-top{ align-items:center; text-align:left; }
-  .wpg-hero .chip{ font-family:var(--sans); font-weight:600; font-size:11.5px; letter-spacing:.04em; background:var(--chip-bg); color:var(--on-hero); border:0; padding:4px 11px; font-style:normal; text-transform:none; }
-  .wpg-hero .chip.cat{ color:var(--hero-gold); }
-  .wpg-hero .wpg-top .speak-btn{ background:var(--chip-bg); border:0; color:var(--on-hero); }
-  .wpg-hero .wpg-top .speak-btn:hover{ background:var(--chip-bg-h); }
-  .wpg-word{ font-family:var(--sans); font-weight:800; font-size:clamp(38px,10vw,58px); letter-spacing:-.02em; line-height:1.08; margin:18px 0 8px; color:var(--on-hero); word-break:break-word; }
-  .wpg-ipa{ display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:15.5px; color:var(--hero-gold); background:var(--hero-ipa-bg); border-radius:999px; padding:4px 16px; letter-spacing:.02em; }
-  .wpg-audio{ margin:16px 0 0; gap:10px; display:flex; justify-content:center; flex-wrap:wrap; }
-  .wpg-audio .icon-btn{ border:0; border-radius:999px; font-family:var(--sans); font-weight:700; font-size:13.5px; padding:9px 20px; background:var(--hbtn-bg); color:var(--hbtn-fg); }
-  .wpg-audio .icon-btn + .icon-btn{ background:var(--hbtn2-bg); color:var(--hbtn2-fg); }
-  /* explicit hover/press colours: a phone keeps :hover after a tap, and inheriting the hero's white text turned the white 發音 button blank */
-  .wpg-audio .icon-btn:hover, .wpg-audio .icon-btn:active, .wpg-audio .icon-btn:focus-visible{ background:var(--hbtn-bg-h); color:var(--hbtn-fg); border:0; }
-  .wpg-audio .icon-btn + .icon-btn:hover, .wpg-audio .icon-btn + .icon-btn:active, .wpg-audio .icon-btn + .icon-btn:focus-visible{ background:var(--hbtn2-bg-h); color:var(--hbtn2-fg); }
-  .wpg-audio .icon-btn:disabled{ opacity:.5; }
-  .wpg-body{ padding:22px 24px 10px; }
-  .wpg-meaning{ position:relative; font-family:var(--sans); font-weight:800; font-size:clamp(23px,5.6vw,30px); letter-spacing:.02em; text-align:center; color:var(--accent); margin:0 0 12px; padding:0; }
-  .wpg-card .note-zh{ background:var(--gold-soft); color:var(--text); border:0; border-radius:14px; padding:12px 16px; margin:0 0 6px; text-align:left; font-size:14px; line-height:1.75; }
-  .wpg-sec{ border-top:1px solid var(--rule); margin-top:22px; padding:20px 0 4px; }
-  .wpg-sec h4{ display:flex; align-items:center; gap:9px; margin:0 0 14px; font-family:var(--sans); font-size:14px; font-weight:800; letter-spacing:.03em; text-transform:none; color:var(--text); background:transparent; padding:0; }
-  .wpg-sec h4::before{ content:""; width:4px; height:16px; border-radius:2px; background:var(--gold); }
-  .wpg-sec h4::after{ display:none; }
-  .wd-chunk{ border-radius:14px; }
-  .wd-example{ background:var(--surface-2); border:0; border-radius:14px; padding:12px 14px; }
-  .wd-example .en{ font-family:var(--sans); font-style:normal; font-weight:600; font-size:15px; }
-  .wd-sense-zh{ font-family:var(--sans); font-weight:800; }
-  .wd-chip{ background:var(--surface-2); border:0; font-weight:600; }
+  /* flashcard page: a dictionary entry. One column on phones, entry | extras on wide screens */
+  @keyframes wpgIn{ from{ transform:translateY(6px); } }
+  .wpg{ max-width:640px; }
+  .wpg-card{ position:relative; padding:0; background:none; border:0; border-radius:0; box-shadow:none; animation:wpgIn .22s ease-out; }
+  .wpg-entry{ padding:28px 0 32px; }
+  .wpg-tags{ display:flex; flex-wrap:wrap; gap:4px 12px; padding-right:56px; font-size:13px; letter-spacing:.08em; color:var(--text-muted); }
+  .wpg-tags span + span{ border-left:1px solid var(--rule-strong); padding-left:12px; }
+  .wpg-tags .strong{ color:var(--accent); font-weight:700; }
+  .wpg-tags .st-known{ color:var(--success); font-weight:700; }
+  .wpg-tags .st-unknown{ color:var(--danger); font-weight:700; }
+  .wpg-save{ position:absolute; z-index:2; top:0; right:0; width:44px; height:60px; padding:0; border:0; background:none; cursor:pointer; }
+  .wpg-save svg{ display:block; margin:0 auto; width:28px; height:52px; fill:var(--surface); stroke:var(--ribbon); stroke-width:1.5; transform:translateY(-8px); clip-path:inset(8px 0 0 0); transition:transform .25s ease-out; }
+  .wpg-save .stitch{ fill:none; stroke-dasharray:3 3; stroke-width:1; }
+  .wpg-save[aria-pressed="true"] svg{ fill:var(--ribbon); transform:none; clip-path:none; }
+  .wpg-save[aria-pressed="true"] .stitch{ fill:none; stroke:var(--surface); }
+  .wpg-word{ font-family:var(--font-en); font-weight:500; --col:min(100vw - 40px, 600px); font-size:min(clamp(44px,15vw,104px), var(--col) / (var(--n, 8) * .66)); letter-spacing:-.015em; line-height:1.08; margin:16px 0 0; text-align:left; color:var(--text); overflow-wrap:anywhere; word-break:normal; }
+  .wpg-pron{ display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 16px; margin-top:8px; }
+  .wpg-ipa{ font-family:var(--font-ipa); font-size:20px; color:var(--text-muted); text-align:left; }
+  .wpg-pos{ font-family:var(--font-en); font-style:italic; font-size:20px; color:var(--accent); }
+  .wpg-audio{ display:flex; flex-wrap:wrap; justify-content:flex-start; gap:8px; margin:16px 0 0; }
+  .wpg-card .icon-btn{ min-height:44px; padding:0 16px; border-radius:12px; border-color:var(--rule-strong); background:transparent; color:var(--text); font-size:14px; }
+  .wpg-card button:disabled{ opacity:.5; cursor:not-allowed; }
+  .wpg-card .icon-btn:hover{ border-color:var(--text); }
+  .wpg-entry > .orn{ margin:24px 0 12px; }
+  .wpg-block + .wpg-block{ margin-top:24px; padding-top:16px; border-top:1px solid var(--rule); }
+  .wpg-block-head{ display:flex; align-items:center; justify-content:space-between; }
+  .wpg-block h4, .wpg-sec h4{ display:block; margin:0; padding:0; font-family:var(--sans); font-size:13px; font-weight:700; letter-spacing:.24em; text-transform:none; color:var(--text-muted); }
+  .wpg-eye{ display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 8px; border:0; border-radius:12px; background:none; color:var(--accent); font-size:13px; cursor:pointer; }
+  .wpg-eye:hover{ background:var(--surface-2); }
+  .wpg-meaning{ font-family:var(--font-zh); font-weight:700; font-size:28px; line-height:1.5; letter-spacing:0; text-align:left; color:var(--text); margin:0; }
+  .wpg-card .note-zh{ margin:8px 0 0; padding:0; background:none; border:0; font-size:15px; line-height:1.8; color:var(--text-muted); }
+  .wpg-more{ border-top:3px double var(--rule-strong); }
+  .wpg-sec{ margin:0; padding:24px 0; border-top:0; border-bottom:1px solid var(--rule); }
+  .wpg-sec h4{ margin-bottom:12px; }
+  .wpg-grid{ display:block; }
+  .wpg-card .wd-example{ background:none; border-radius:0; padding:0; margin-top:8px; gap:8px; }
+  .wpg-spk{ display:grid; place-items:center; width:44px; height:44px; margin-left:-12px; border:0; background:none; color:var(--text); }
+  .wpg-spk:hover{ transform:none; background:var(--surface-2); }
+  .wd-example .en{ font-family:var(--font-en); font-style:normal; font-weight:400; font-size:19px; line-height:1.45; padding-top:7px; }
+  .wpg-entry .wd-example .en{ font-size:22px; padding-top:5px; }
+  .wpg-card .wd-example .zh{ font-family:var(--font-zh); font-size:16px; margin-top:4px; }
+  .wpg-card .wd-chunks{ justify-content:flex-start; gap:8px; margin:0; }
+  .wpg-card .wd-chunk{ min-width:56px; padding:4px 12px; border:0; border-bottom:1px solid var(--rule-strong); border-radius:0; background:none; color:var(--text); }
+  .wpg-card .wd-chunk.s1{ border:1px solid var(--accent); border-radius:8px; }
+  .wpg-card .wd-chunk.silent{ border:1px dashed var(--text-muted); border-radius:8px; color:var(--text-muted); }
+  .wpg-card .wd-letters{ font-family:var(--font-en); font-weight:500; font-size:28px; }
+  .wpg-card .wd-kk{ font-size:14px; color:var(--text-muted); }
+  .wpg-card .wd-stress{ color:inherit; }
+  .wpg-card .wd-legend{ text-align:left; font-size:14px; margin:4px 0 0; }
+  .wpg-card .wd-note{ background:var(--surface-2); }
+  .wpg-card .wd-chunk.wd-tag{ min-width:48px; padding:0; border:0; font-family:var(--font-en); font-weight:500; font-size:17px; text-align:left; color:var(--accent); }
+  .wpg-card .wd-chunk.wd-tag.silent{ color:var(--text-muted); }
+  .wpg-card .wd-sense-zh{ font-family:var(--font-zh); font-weight:700; }
+  .wpg-card .wd-kv b{ font-family:var(--font-en); font-weight:500; font-size:19px; }
+  .wpg-card .wd-kv .zhh{ display:inline-block; font-size:15px; color:var(--text-muted); }
+  .wpg-card .wd-chip{ display:inline-flex; align-items:center; gap:6px; min-height:36px; padding:0 14px; background:none; border:1px solid var(--rule); font-family:var(--font-en); font-weight:400; font-size:18px; }
+  .wpg-card button.wd-chip{ min-height:44px; }
   button.wd-chip:hover{ background:var(--accent-soft); color:var(--accent); }
-  .wd-callout{ border-radius:14px; }
-  .wpg-spk{ background:var(--accent-soft); border:0; color:var(--accent); }
+  .wd-callout{ border-radius:12px; }
+  @media (min-width:900px){
+    .wpg{ max-width:none; }
+    .wpg-spread{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:56px; align-items:start; }
+    .wpg-tags{ padding-right:0; }
+    .wpg-word{ --col:(min(100vw - 16px, 1064px) - 96px) * 7 / 12; }
+    .wpg-more{ border-top:0; border-left:1px solid var(--rule); padding:4px 0 0 48px; margin-top:24px; }
+  }
 
-  /* floating action bar */
-  .wpg-bar{ position:sticky; bottom:12px; margin-top:16px; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:color-mix(in srgb, var(--surface) 90%, transparent); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border:1px solid var(--border); border-radius:22px; box-shadow:0 16px 34px -14px rgba(30,42,53,.22); }
+  /* action bar */
+  .wpg-bar{ position:sticky; bottom:calc(68px + env(safe-area-inset-bottom)); margin-top:16px; padding:10px 12px; background:var(--surface); border:1px solid var(--rule-strong); border-radius:16px; }
   .progress-bar{ height:4px; background:var(--surface-2); border-radius:999px; }
-  .progress-fill{ background:linear-gradient(90deg,var(--gold),var(--accent)); border-radius:999px; }
+  .progress-fill{ background:var(--accent); border-radius:999px; }
   .wpg-bar .progress-bar{ margin-bottom:10px; }
   .nav-btn{ width:44px; height:44px; background:var(--surface-2); border:0; color:var(--text); }
-  .wpg-bar-row .mark-btn{ border-radius:14px; font-size:14px; font-weight:700; padding:11px 8px; border:1.5px solid; background:transparent; }
-  .wpg-bar-row .mark-btn.unknown{ color:var(--danger); border-color:color-mix(in srgb, var(--danger) 50%, transparent); }
-  .wpg-bar-row .mark-btn.known{ color:var(--success); border-color:color-mix(in srgb, var(--success) 55%, transparent); }
-  .wpg-bar-row .mark-btn.unknown.active{ background:var(--danger); color:#fff; border-color:var(--danger); }
-  .wpg-bar-row .mark-btn.known.active{ background:var(--success); color:#fff; border-color:var(--success); }
-  .wpg-count{ font-weight:700; color:var(--text-muted); }
+  .wpg-bar-row .mark-btn{ border-radius:12px; font-size:15px; font-weight:700; min-height:48px; padding:8px; border:1px solid var(--rule-strong); background:transparent; }
+  .wpg-bar-row .mark-btn.unknown{ color:var(--danger); }
+  .wpg-bar-row .mark-btn.known{ color:var(--accent); }
+  .wpg-bar-row .mark-btn.unknown:hover{ background:var(--danger-soft); border-color:var(--danger); }
+  .wpg-bar-row .mark-btn.known:hover{ background:var(--accent-soft); border-color:var(--accent); }
+  .wpg-bar-row .mark-btn.unknown.active{ background:var(--danger); color:var(--on-status); border-color:var(--danger); }
+  .wpg-bar-row .mark-btn.known.active{ background:var(--accent); color:var(--accent-contrast); border-color:var(--accent); }
+  .wpg-count{ font-family:var(--font-en); font-size:15px; color:var(--text-muted); }
+  @media (min-width:900px){ .wpg-bar{ bottom:12px; max-width:640px; margin-left:auto; margin-right:auto; } }
+
+  /* 今日單字 session: the cover and the navigation step aside, answers sit in a fixed bottom bar */
+  body.in-session .app{ padding-top:0; padding-bottom:calc(112px + env(safe-area-inset-bottom)); }
+  body.in-session .wpg-bar{ position:fixed; z-index:20; left:0; right:0; bottom:0; max-width:none; margin:0; padding:12px 20px calc(12px + env(safe-area-inset-bottom)); border-width:1px 0 0; border-color:var(--rule); border-radius:0; }
+  body.in-session .wpg-bar-row{ gap:12px; }
+  body.in-session .wpg-bar-row .mark-btn{ flex:1 1 0; max-width:320px; min-height:56px; font-size:17px; }
+  .ts-head{ position:sticky; top:0; z-index:15; background:var(--bg) var(--grain); }
+  .ts-row{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; min-height:56px; }
+  .ts-exit{ justify-self:start; display:inline-flex; align-items:center; gap:6px; min-height:44px; margin-left:-8px; padding:0 8px; border:0; border-radius:12px; background:none; color:var(--text); font-size:14px; cursor:pointer; }
+  .ts-exit:hover{ background:var(--surface-2); }
+  .ts-count{ font-family:var(--font-en); font-size:20px; }
+  .ts-head .progress-bar{ height:2px; margin:0; max-width:none; border-radius:0; background:var(--rule); }
 
   .toast{ position:fixed; left:50%; top:16px; transform:translate(-50%,-300%); background:var(--text); color:var(--bg); font-weight:700; padding:10px 20px; border-radius:999px; z-index:200; transition:transform .35s cubic-bezier(.2,.8,.2,1); pointer-events:none; }
   .toast.show{ transform:translate(-50%,0); }
 
   @media (max-width:520px){
-    .app{ padding:12px 14px 56px; }
-    .top{ padding:16px 16px 36px; border-radius:22px; }
-    .brand h1{ font-size:26px; margin-bottom:12px; }
-    .mast-stats{ gap:16px; }
-    .mast-stats b{ font-size:19px; }
-    .goal{ padding:4px; }
-    .goal-text{ display:none; }
-    .menu-btn{ width:36px; height:36px; }
-    #categoryTabs{ margin:-22px 8px 12px !important; }
-    .subtab{ font-size:13.5px; padding:9px 2px; }
-    .tabs{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-left:-14px; margin-right:-14px; padding:0 14px 2px; }
+    .tabs{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-left:-20px; margin-right:-20px; padding:0 20px 2px; }
     .tabs::-webkit-scrollbar{ display:none; }
     .tab{ flex:none; }
-    .wpg-hero{ padding:14px 16px 20px; }
-    .wpg-body{ padding:18px 16px 6px; }
     .filter-panel{ grid-template-columns:1fr; }
-    .wpg-bar{ bottom:8px; }
-    .wpg-count{ white-space:nowrap; font-size:12px; }
+    .wpg-count{ white-space:nowrap; font-size:13px; }
     .wpg-bar-row{ gap:6px; }
-    .nav-btn{ flex:none; width:40px; height:42px; }
-    .wpg-bar-row .mark-btn{ flex:1 1 0; min-width:0; padding:10px 4px; }
+    .nav-btn{ flex:none; width:40px; height:44px; }
+    .wpg-bar-row .mark-btn{ flex:1 1 0; min-width:0; padding:8px 4px; }
   }
-  @media (prefers-reduced-motion: reduce){ .wpg-card{ animation:none; } .goal-ring .fg, .toast{ transition:none; } }
+  @media (prefers-reduced-motion: reduce){ .wpg-card, .seal .stamp{ animation:none; } .toast, .wpg-save svg{ transition:none; } }
 
   /* spelling practice */
   .wpg-practice{ display:flex; flex-direction:column; gap:10px; }
   .pr-row{ display:flex; gap:8px; align-items:stretch; }
-  .pr-input{ flex:1; min-width:0; font-family:var(--sans); font-size:18px; font-weight:600; letter-spacing:.04em; text-align:center; padding:12px 14px; border:2px solid var(--border); border-radius:14px; background:var(--surface); color:var(--text); }
+  .pr-input{ flex:1; min-width:0; font-family:var(--font-en); font-size:22px; font-weight:400; letter-spacing:.04em; text-align:center; padding:12px 14px; border:2px solid var(--border); border-radius:14px; background:var(--surface); color:var(--text); }
+  .pr-input::placeholder{ font-family:var(--sans); font-size:15px; letter-spacing:0; color:var(--text-muted); }
   .pr-input:focus{ outline:none; border-color:var(--accent); }
   .pr-input.ok{ border-color:var(--success); background:var(--success-soft); }
   .pr-row .icon-btn{ border-radius:14px; white-space:nowrap; }
   .pr-fb{ min-height:34px; text-align:center; font-size:22px; letter-spacing:.1em; line-height:1.5; word-break:break-all; }
   .pr-fb .ok{ color:var(--success); font-weight:700; }
   .pr-fb .bad{ color:var(--danger); font-weight:700; text-decoration:underline wavy; text-underline-offset:4px; }
-  .pr-fb .pending{ color:var(--border); }
+  .pr-fb .pending{ color:var(--text-muted); }
   .pr-msg{ min-height:18px; text-align:center; font-size:13px; font-weight:600; color:var(--text-muted); }
 
   /* dictation mode */
@@ -677,19 +679,17 @@
   .pr-dict-actions{ display:none; gap:8px; }
   .wpg-card.dict-on .pr-dict-actions{ display:flex; }
   .pr-dict-actions .icon-btn{ flex:1; justify-content:center; border-radius:14px; }
-  #practiceCheck{ background:var(--accent); color:var(--accent-contrast); border-color:var(--accent); }
+  .wpg-card #practiceCheck{ background:var(--accent); color:var(--accent-contrast); border-color:var(--accent); }
   .wpg-card.dict-on:not(.dict-revealed) .wpg-word,
   .wpg-card.dict-on:not(.dict-revealed) .wd-chunk .wd-letters,
   .wpg-card.dict-on:not(.dict-revealed) .wd-example .en,
   .wpg-card.dict-on:not(.dict-revealed) .wd-notes li > span:first-child{ filter:blur(11px); user-select:none; }
   .wpg-card .wpg-word, .wpg-card .wd-letters, .wpg-card .wd-example .en{ transition:filter .2s; }
   body.kb-open .wpg-bar{ display:none; }
-  .wpg-hero .chip.st-known{ background:var(--success); color:#fff; }
-  .wpg-hero .chip.st-unknown{ background:var(--danger); color:#fff; }
 
   /* 每日文法 */
-  .gd-hero{ max-width:640px; margin:0 auto 18px; padding:22px 24px; border-radius:22px; color:var(--on-hero); background:linear-gradient(150deg,var(--hero-a),var(--hero-b)); box-shadow:0 18px 36px -24px rgba(0,0,0,.45); }
-  .gd-hero h2{ margin:4px 0 6px; font-size:28px; font-weight:800; color:var(--on-hero); }
+  .gd-hero{ max-width:640px; margin:0 auto 18px; padding:22px 24px; border-radius:22px; color:var(--on-hero); background:var(--cover) var(--grain); border-bottom:3px solid var(--foil); }
+  .gd-hero h2{ font-family:var(--font-zh); margin:4px 0 6px; font-size:28px; font-weight:800; color:var(--on-hero); }
   .gd-hero p{ margin:0; font-size:13.5px; color:var(--on-hero-soft); line-height:1.6; }
   .gd-date{ font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--hero-gold); }
   .gd-sub{ font-size:13px; font-weight:600; color:var(--on-hero-soft); }
@@ -710,38 +710,84 @@
 
   /* 今日 */
   .tabs[data-cat-group="today"]{ display:none !important; }
-  #categoryTabs{ grid-template-columns:repeat(5,1fr) !important; }
-  .td{ max-width:640px; margin:0 auto; }
-  .td-streak{ display:flex; align-items:center; gap:16px; padding:20px 22px; border-radius:22px; color:var(--on-hero); background:linear-gradient(150deg,var(--hero-a),var(--hero-b)); box-shadow:0 18px 36px -24px rgba(0,0,0,.45); }
-  .td-fire{ font-size:44px; line-height:1; }
-  .td-streak-num{ font-size:34px; font-weight:800; line-height:1.1; color:var(--on-hero); }
-  .td-streak-num span{ font-size:16px; font-weight:700; }
-  .td-streak-sub{ margin-top:4px; font-size:13px; color:var(--on-hero-soft); line-height:1.5; }
-  .td-banner{ margin:14px 0 0; padding:12px 16px; border-radius:14px; background:var(--success-soft); color:var(--success); font-weight:800; text-align:center; }
-  .td-list-title{ margin:20px 4px 8px; font-size:13px; font-weight:800; letter-spacing:.06em; color:var(--text-muted); }
-  .td-tasks{ display:flex; flex-direction:column; gap:10px; }
-  .td-task{ display:flex; align-items:center; gap:12px; padding:14px 16px; border:1px solid var(--border); border-radius:18px; background:var(--surface); box-shadow:var(--shadow); }
-  .td-task.done{ border-color:color-mix(in srgb, var(--success) 45%, transparent); background:color-mix(in srgb, var(--success-soft) 55%, var(--surface)); }
-  .td-ico{ width:42px; height:42px; border-radius:14px; display:grid; place-items:center; font-size:22px; background:var(--surface-2); flex:none; }
+  .eyebrow{ margin:0; font-size:13px; font-weight:700; letter-spacing:.24em; color:var(--text-muted); }
+  .orn{ display:block; width:160px; height:20px; margin:0 auto; color:var(--gilt); }
+  .td{ padding-top:16px; }
+  .td-feature{ display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"head plate" "body body" "btn btn"; column-gap:16px; align-items:center; padding-bottom:32px; border-bottom:1px solid var(--rule-strong); }
+  .td-head{ grid-area:head; }
+  .td-head h2{ margin:8px 0 0; font-family:var(--font-zh); font-size:40px; font-weight:700; line-height:1.3; letter-spacing:.06em; }
+  .plate{ grid-area:plate; width:116px; height:145px; }
+  .td-body{ grid-area:body; display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin:24px 0; }
+  .td-big{ margin:0; font-family:var(--font-en); font-variant-numeric:lining-nums tabular-nums; font-size:128px; line-height:.9; color:var(--accent); white-space:nowrap; }
+  .td-big small{ margin-left:8px; font-family:var(--font-zh); font-size:20px; color:var(--text-muted); }
+  .td-split{ display:grid; grid-template-columns:auto auto; gap:0 16px; align-items:baseline; margin:0; }
+  .td-split dt{ font-size:14px; color:var(--text-muted); }
+  .td-split dd{ margin:0; font-family:var(--font-en); font-size:24px; line-height:1.4; text-align:right; white-space:nowrap; }
+  .td-none{ grid-area:btn; margin:0; color:var(--text-muted); }
+  .td-btn{ min-height:44px; border:1px solid var(--accent); border-radius:12px; padding:0 20px; font-size:15px; font-weight:700; letter-spacing:.04em; cursor:pointer; font-family:inherit; background:var(--accent); color:var(--accent-contrast); }
+  .td-btn:hover{ filter:brightness(1.12); }
+  .td-btn.ghost{ background:transparent; color:var(--text); border-color:var(--rule-strong); }
+  .td-btn.ghost:hover{ filter:none; border-color:var(--text); }
+  .td-feature > .td-btn{ grid-area:btn; width:100%; min-height:56px; font-size:18px; }
+  .td-banner{ margin:0 0 24px; padding:12px 16px; border-radius:12px; background:var(--success-soft); color:var(--success); font-weight:700; text-align:center; }
+  .td-tasks{ list-style:none; margin:0; padding:12px 0 0; }
+  .td-task{ display:flex; align-items:center; gap:16px; min-height:80px; padding:12px 0; border-bottom:1px solid var(--rule); }
+  .td-ico{ display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:var(--surface-2); color:var(--accent); flex:none; }
+  .td-task.done .td-ico{ background:var(--accent); color:var(--accent-contrast); }
   .td-info{ flex:1; min-width:0; }
-  .td-title{ font-size:15.5px; font-weight:800; }
-  .td-sub{ margin-top:2px; font-size:12.5px; color:var(--text-muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .td-side{ display:flex; flex-direction:column; align-items:flex-end; gap:6px; flex:none; }
-  .td-prog{ font-size:12px; font-weight:800; color:var(--text-muted); }
-  .td-btn{ border:0; border-radius:12px; padding:9px 18px; font-size:14px; font-weight:800; cursor:pointer; font-family:inherit; background:var(--accent); color:var(--accent-contrast); }
-  .td-btn.ghost{ background:var(--surface-2); color:var(--text); }
-  .td-actions{ display:flex; gap:10px; justify-content:center; margin-top:18px; flex-wrap:wrap; }
-  .td-cal{ margin-top:22px; padding:16px; border:1px solid var(--border); border-radius:18px; background:var(--surface); }
-  .td-cal-title{ font-size:13px; font-weight:800; color:var(--text-muted); margin-bottom:8px; }
-  .td-cal-grid{ display:grid; grid-template-columns:repeat(7,1fr); gap:6px; text-align:center; }
-  .td-wd{ font-size:11px; font-weight:700; color:var(--text-muted); }
-  .td-day{ aspect-ratio:1; display:grid; place-items:center; border-radius:50%; font-size:12.5px; font-weight:700; color:var(--text-muted); }
-  .td-day.on{ background:var(--accent); color:var(--accent-contrast); }
-  .td-day.today{ outline:2px solid var(--accent); outline-offset:1px; }
-  .td-day.future{ opacity:.4; }
-  .ts-head{ display:flex; align-items:center; gap:10px; margin-bottom:12px; }
-  .ts-count{ margin-left:auto; font-weight:800; color:var(--text-muted); font-size:13px; }
-  @media (max-width:520px){ #categoryTabs .subtab{ font-size:13px; padding:9px 0; } .td-streak{ padding:16px 18px; } .td-sub{ white-space:normal; } }
+  .td-title{ margin:0; font-family:var(--font-zh); font-size:19px; font-weight:700; }
+  .td-sub{ margin:2px 0 0; font-size:14px; line-height:1.5; color:var(--text-muted); }
+  .td-side{ display:flex; align-items:center; gap:12px; flex:none; }
+  .td-prog{ font-family:var(--font-en); font-size:16px; color:var(--text-muted); white-space:nowrap; }
+  .td-record{ margin-top:48px; }
+  .td-record .orn{ margin:0 0 12px; }
+  .td-streak{ display:flex; align-items:baseline; gap:8px; margin:12px 0 0; }
+  .td-streak b{ font-family:var(--font-en); font-size:56px; font-weight:400; line-height:1.1; }
+  .td-streak-sub{ margin:0; font-family:var(--font-zh); font-size:15px; line-height:1.6; color:var(--text-muted); }
+  .td-figs{ display:grid; grid-template-columns:1fr 1fr; margin:16px 0 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+  .td-figs div{ padding:12px 0; }
+  .td-figs div + div{ border-left:1px solid var(--rule); padding-left:16px; }
+  .td-figs dt{ font-size:13px; color:var(--text-muted); }
+  .td-figs dd{ margin:0; font-family:var(--font-en); font-size:24px; line-height:1.4; }
+  .td-figs small{ font-size:16px; color:var(--text-muted); }
+  .td-cal-title{ margin:16px 0 8px; font-size:13px; color:var(--text-muted); }
+  .td-cal-grid{ display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); row-gap:4px; text-align:center; }
+  .td-cal-grid[hidden]{ display:none; }
+  .td-wd{ font-size:12px; color:var(--text-muted); }
+  .td-day{ display:grid; place-items:center; justify-self:center; width:34px; height:34px; margin:3px 0; border-radius:50%; font-family:var(--font-en); font-size:16px; color:var(--text); }
+  .td-day.future{ color:var(--text-muted); }
+  .td-day.today{ border:1px solid var(--accent); }
+  .td-day.on{ border:2px solid var(--accent); box-shadow:inset 0 0 0 2px var(--bg), inset 0 0 0 3px var(--accent); color:var(--accent); font-weight:700; transform:rotate(-10deg); }
+  .td-cal-toggle{ display:flex; align-items:center; justify-content:center; gap:6px; width:100%; min-height:44px; margin-top:8px; border:0; border-bottom:1px solid var(--rule); background:none; color:var(--accent); font-size:14px; cursor:pointer; }
+  .td-cal-toggle[aria-expanded="true"] svg{ transform:rotate(180deg); }
+  .td-finish{ max-width:560px; margin:0 auto; padding-top:32px; text-align:center; }
+  .td-finish h2{ margin:4px 0 16px; font-family:var(--font-zh); font-size:36px; }
+  .td-finish p{ line-height:1.7; }
+  .td-actions{ display:flex; gap:12px; justify-content:center; margin-top:32px; flex-wrap:wrap; }
+  .td-actions .td-btn{ min-height:48px; }
+  .seal{ display:block; width:240px; height:218px; margin:0 auto 16px; }
+  .seal .stamp{ transform-origin:110px 96px; animation:stamp .4s ease-out both; }
+  @keyframes stamp{ from{ transform:scale(1.35) rotate(8deg); } }
+  @media (min-width:900px){
+    .td-home{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,4fr); gap:64px; align-items:start; padding-top:24px; }
+    .td-banner{ grid-column:1 / -1; margin-bottom:-32px; }
+    .td-feature{ grid-template-areas:"head plate" "body plate" "btn plate"; column-gap:32px; }
+    .td-head h2{ font-size:56px; }
+    .plate{ width:232px; height:290px; }
+    .td-big{ font-size:152px; }
+    .td-record{ margin-top:0; padding-left:48px; border-left:1px solid var(--rule); }
+  }
+  @media (min-width:900px) and (max-width:1099px){
+    .td-home{ gap:40px; }
+    .td-record{ padding-left:32px; }
+    .plate{ width:160px; height:200px; }
+    .td-head h2{ font-size:48px; }
+    .td-big{ font-size:104px; }
+    .td-big small{ margin-left:4px; font-size:16px; }
+    .td-body{ gap:12px; }
+    .td-split{ column-gap:8px; }
+    .td-split dd{ font-size:20px; }
+  }
 
   /* 口說練習 */
   .sp{ max-width:640px; margin:0 auto; }
@@ -753,7 +799,7 @@
   .sp-listen{ display:flex; justify-content:center; gap:10px; margin:18px 0; flex-wrap:wrap; }
   .sp-listen .icon-btn{ border-radius:999px; }
   .sp-mic{ width:100%; border:0; border-radius:18px; padding:18px 16px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; background:var(--accent); color:var(--accent-contrast); }
-  .sp-mic.on{ background:var(--danger); color:#fff; animation:spPulse 1.2s ease-in-out infinite; }
+  .sp-mic.on{ background:var(--danger); color:var(--on-status); animation:spPulse 1.2s ease-in-out infinite; }
   @keyframes spPulse{ 0%,100%{ box-shadow:0 0 0 0 color-mix(in srgb, var(--danger) 45%, transparent); } 50%{ box-shadow:0 0 0 12px color-mix(in srgb, var(--danger) 0%, transparent); } }
   .sp-self{ padding:14px; border-radius:14px; background:var(--surface-2); }
   .sp-self p{ margin:0 0 10px; font-size:14px; color:var(--text-muted); }
@@ -788,34 +834,71 @@ try{ var t = localStorage.getItem("toeic-theme"); if(t === "light" || t === "dar
 </script>
 </head>
 <body>
-<div class="app">
-  <div class="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-today" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-vocab" viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="13" rx="1"/><path d="M7 4h14v12"/></symbol>
+  <symbol id="i-toeic" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8.5 14l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zv14"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9c1.5 1.5 1.5 4.500 0 6M18.500 6.500c3 3 3 8 0 11"/></symbol>
+  <symbol id="i-slow" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 3h6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 000-16z" fill="currentColor"/></symbol>
+  <!-- 章首花飾 -->
+  <symbol id="dx-orn" viewBox="0 0 160 20">
+    <path d="M80 3C85 7 85 13 80 17C75 13 75 7 80 3Z" fill="currentColor"/>
+    <g id="dx-orn-half" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M87 10C98 10 103 3 111 4C117 5 118 13 112 14C108 14.500 106 10 110 8.500M94 10C104 11 108 17 118 16M116 10H154"/>
+      <circle cx="157" cy="10" r="1.500" fill="currentColor" stroke="none"/>
+    </g>
+    <use href="#dx-orn-half" transform="matrix(-1 0 0 1 160 0)"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4.500 4.500L19 7"/></symbol>
+  <defs>
+    <g id="dx-leaf"><path d="M0 0C5-7 15-8 22 0C15 8 5 7 0 0Z" style="fill:var(--leaf)"/><path d="M2 0H16" style="stroke:var(--surface);stroke-width:.8;fill:none"/></g>
+    <g id="dx-bloom">
+      <g style="fill:var(--ribbon)">
+        <path id="dx-petal" d="M0 0C-7-4-8-13-3-13.500C-1-13.700 0-12 0-12C0-12 1-13.700 3-13.500C8-13 7-4 0 0Z"/>
+        <use href="#dx-petal" transform="rotate(72)"/><use href="#dx-petal" transform="rotate(144)"/><use href="#dx-petal" transform="rotate(216)"/><use href="#dx-petal" transform="rotate(288)"/>
+      </g>
+      <circle r="3.500" style="fill:var(--foil)"/>
+    </g>
+    <path id="dx-spark" d="M0-6C1-2 2-1 6 0C2 1 1 2 0 6C-1 2-2 1-6 0C-2-1-1-2 0-6Z"/>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="top-in">
     <div class="brand">
-      <span class="kicker">TOEIC Core Vocabulary</span>
       <h1>多益單字通</h1>
-      <div class="mast-stats"><span><b id="statTotal">0</b>總字數</span><span><b id="statKnown">0</b>已熟記</span><span><b id="statUnknown">0</b>待複習</span></div>
+      <div class="mast-date" id="mastDate"></div>
     </div>
     <div class="top-right">
       <div class="goal" id="goalCard" role="button" tabindex="0" title="點一下修改每日目標">
-        <svg class="goal-ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="bg" cx="22" cy="22" r="18"/><circle class="fg" id="goalArc" cx="22" cy="22" r="18"/></svg>
         <div class="goal-text"><b id="goalNum">0 / 20</b><span id="goalLabel">今日目標</span></div>
       </div>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="選單">☰</button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="選單"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
       <div class="menu-pop" id="menuPop" hidden>
         <span id="authBar" style="display:contents;"></span>
-        <button class="auth-btn secondary" id="themeToggle" title="切換外觀：自動／淺色／深色">🌓 自動</button>
+        <button class="auth-btn secondary" id="themeToggle" title="切換外觀：自動／淺色／深色"><svg class="i" aria-hidden="true"><use href="#i-theme"/></svg><span id="themeLabel">外觀：自動</span></button>
       </div>
     </div>
   </div>
+  <span class="hang" aria-hidden="true"></span>
+</header>
+<div class="app">
   <div class="toast" id="toast" role="status"></div>
   <div class="sent-live" id="sentLive" role="status"></div>
 
-  <div class="subtabs" id="categoryTabs" role="tablist" style="margin-bottom:10px;">
-    <button class="subtab" data-cat="today" role="tab" aria-selected="true">今日</button>
-    <button class="subtab" data-cat="vocab" role="tab" aria-selected="false">單字</button>
-    <button class="subtab" data-cat="toeic" role="tab" aria-selected="false">TOEIC</button>
-    <button class="subtab" data-cat="reading" role="tab" aria-selected="false">閱讀</button>
-    <button class="subtab" data-cat="teach" role="tab" aria-selected="false">文法</button>
+  <div class="subtabs" id="categoryTabs" role="tablist" aria-label="分類">
+    <button class="subtab" data-cat="today" role="tab" aria-selected="true"><svg class="i" aria-hidden="true"><use href="#i-today"/></svg>今日</button>
+    <button class="subtab" data-cat="vocab" role="tab" aria-selected="false"><svg class="i" aria-hidden="true"><use href="#i-vocab"/></svg>單字</button>
+    <button class="subtab" data-cat="toeic" role="tab" aria-selected="false"><svg class="i" aria-hidden="true"><use href="#i-toeic"/></svg>TOEIC</button>
+    <button class="subtab" data-cat="reading" role="tab" aria-selected="false"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg>閱讀</button>
+    <button class="subtab" data-cat="teach" role="tab" aria-selected="false"><svg class="i" aria-hidden="true"><use href="#i-pen"/></svg>文法</button>
   </div>
 
   <div class="tabs" role="tablist" data-cat-group="today" style="display:none;">
@@ -2087,9 +2170,7 @@ function showToast(msg){
   setTimeout(()=> t.classList.remove("show"), 2600);
 }
 function updateGoalRing(){
-  const arc = document.getElementById("goalArc"); if(!arc) return;
-  const goal = getDailyGoal(), n = loadSeenToday().ids.length, p = Math.min(1, n/goal);
-  arc.style.strokeDashoffset = String(113.1*(1-p));
+  const goal = getDailyGoal(), n = loadSeenToday().ids.length;
   document.getElementById("goalNum").textContent = n + " / " + goal;
   document.getElementById("goalLabel").textContent = n >= goal ? "目標達成" : "今日目標";
   document.getElementById("goalCard").classList.toggle("done", n >= goal);
@@ -2126,14 +2207,21 @@ function updateFilterSummary(){
   document.getElementById("filterSummary").textContent = parts.join(" · ");
 }
 
-function renderStats(){
-  const total = words.length;
-  const known = Object.values(progress).filter(v=>v==="known").length;
-  const unknown = Object.values(progress).filter(v=>v==="unknown").length;
-  document.getElementById("statTotal").textContent = total;
-  document.getElementById("statKnown").textContent = known;
-  document.getElementById("statUnknown").textContent = unknown;
+function vocabStats(){
+  const marks = Object.values(progress);
+  return { total: words.length, known: marks.filter(v=>v==="known").length, unknown: marks.filter(v=>v==="unknown").length };
+}
+function renderStats(){                       // the numbers live in 今日's 學習紀錄, so they are only there while it is showing
+  const st = vocabStats();
+  for(const [id, n] of [["statTotal", st.total], ["statKnown", st.known], ["statUnknown", st.unknown]]){
+    const el = document.getElementById(id);
+    if(el) el.textContent = n.toLocaleString("en-US");
+  }
   updateGoalRing();
+}
+function renderMastDate(){
+  const n = new Date();
+  document.getElementById("mastDate").textContent = `${n.getMonth() + 1} 月 ${n.getDate()} 日　星期${"日一二三四五六"[n.getDay()]}`;
 }
 
 /* Both card faces are absolutely positioned (inset:0) so the flip transform overlays them exactly, which means
@@ -2192,36 +2280,104 @@ function restoreCardCursor(id){
    breakdown, per-sense examples, word family, collocations, paraphrases and pronunciation-rule words. */
 function escHtml(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
-function renderWordPage(w, st, total){
+/* ---------- Icons and artwork of the dictionary theme (symbols are at the top of <body>) ---------- */
+const uiIcon = (n)=> `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const ORN_SVG = '<svg class="orn" aria-hidden="true"><use href="#dx-orn"/></svg>';
+const artUse = (id, x, y, r = 0, s = 1)=> `<use href="#dx-${id}" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`;
+
+/* 藏書票：舊書堆上攤開的字典，書裡長出花枝 */
+const PLATE_SVG = `<svg class="plate" viewBox="0 0 240 300" aria-hidden="true" focusable="false">
+  <rect x="3" y="3" width="234" height="294" rx="10" style="fill:var(--surface);stroke:var(--gilt);stroke-width:2"/>
+  <rect x="11" y="11" width="218" height="278" rx="6" style="fill:none;stroke:var(--gilt);stroke-width:1"/>
+  <g style="fill:var(--gilt)">${[[22,22],[218,22],[22,278],[218,278]].map(p=>artUse("spark",p[0],p[1])).join("")}</g>
+  <text x="122" y="40" text-anchor="middle" style="fill:var(--accent);font:600 17px var(--font-en);letter-spacing:5px">EX LIBRIS</text>
+  <path d="M38 236V124C38 78 74 54 120 54S202 78 202 124V236Z" style="fill:var(--surface-2);stroke:var(--gilt);stroke-width:1.5"/>
+  <path d="M45 236V125C45 84 77 62 120 62S195 84 195 125V236" style="fill:none;stroke:var(--gilt);stroke-width:.8;stroke-dasharray:1 4;stroke-linecap:round"/>
+  <g style="fill:none;stroke:var(--leaf);stroke-width:2;stroke-linecap:round">
+    <path d="M120 174C116 150 126 128 118 108C115 99 117 91 121 85"/>
+    <path d="M120 148C106 143 97 132 94 117"/>
+    <path d="M121 130C135 126 146 116 150 103"/>
+  </g>
+  ${artUse("leaf",119,162,202)}${artUse("leaf",120,160,-24)}${artUse("leaf",106,140,176,.9)}${artUse("leaf",121,118,212,.9)}${artUse("leaf",137,121,28,.9)}${artUse("leaf",119,101,-38,.8)}
+  ${artUse("bloom",121,84,0,1.2)}${artUse("bloom",93,113,-20,.9)}${artUse("bloom",151,100,22,.9)}
+  <g style="fill:var(--gilt)">${artUse("spark",70,104)}${artUse("spark",172,140,0,.8)}${artUse("spark",165,80,0,.7)}${artUse("spark",65,142,0,.6)}</g>
+
+  <path d="M58 166V193C80 188 104 190 120 199C136 190 160 188 182 193V166C160 160 136 162 120 172C104 162 80 160 58 166Z" style="fill:var(--cover)"/>
+  <g style="fill:var(--surface);stroke:var(--gilt);stroke-width:1">
+    <path d="M120 172C105 161 84 159 63 164V188C84 184 105 186 120 195Z"/>
+    <path d="M120 172C135 161 156 159 177 164V188C156 184 135 186 120 195Z"/>
+  </g>
+  <path d="M71 169C86 167 99 169 111 175M71 175C86 173 99 175 111 181M71 181C86 179 99 181 111 187M169 169C154 167 141 169 129 175M169 175C154 173 141 175 129 181M169 181C154 179 141 181 129 187" style="fill:none;stroke:var(--rule-strong);stroke-width:1;stroke-linecap:round"/>
+
+  <path d="M70 199H166C175 202 175 212 166 215H70Z" style="fill:var(--leaf)"/>
+  <rect x="70" y="202" width="94" height="10" style="fill:var(--surface)"/>
+  <path d="M74 205.500H160M74 208.500H160" style="stroke:var(--rule-strong);stroke-width:.7"/>
+  <path d="M184 215H65C53 219 53 231 65 235H184V232H69C65 228 65 222 69 218H184Z" style="fill:var(--cover)"/>
+  <rect x="69" y="218" width="112" height="14" style="fill:var(--surface)"/>
+  <path d="M73 222.500H178M73 227H178" style="stroke:var(--rule-strong);stroke-width:.7"/>
+  <path d="M60 219V231M63.500 217.500V232.500" style="stroke:var(--foil);stroke-width:1"/>
+  <path d="M117 196C118 208 126 215 121 229V249L126.500 244L132 249V229C137 214 126 208 124 196Z" style="fill:var(--ribbon)"/>
+
+  <path d="M42 256H198L188 269L198 282H42L52 269Z" style="fill:var(--cover);stroke:var(--foil);stroke-width:1.2"/>
+  <text x="121" y="274" text-anchor="middle" style="fill:var(--on-hero);font:700 14px var(--font-zh);letter-spacing:2px">多益單字藏書</text>
+</svg>`;
+
+/* 完成印章：月桂枝＋郵戳＋蝴蝶結 */
+const SEAL_BRANCH = `<path d="M106 181C60 177 30 140 32 68" style="fill:none;stroke:var(--leaf);stroke-width:2;stroke-linecap:round"/>
+  ${[[80,174,204],[59,160,223],[44,138,245],[35,108,261]].map(([x,y,a])=>artUse("leaf",x,y,a-42,.85)+artUse("leaf",x,y,a+42,.85)).join("")}${artUse("leaf",32,70,268,.85)}`;
+const SEAL_SVG = `<svg class="seal" viewBox="0 0 220 200" aria-hidden="true" focusable="false">
+  ${SEAL_BRANCH}<g transform="matrix(-1 0 0 1 220 0)">${SEAL_BRANCH}</g>
+  <g class="stamp"><g transform="rotate(-9 110 96)">
+    <circle cx="110" cy="96" r="57" style="fill:var(--surface);stroke:var(--accent);stroke-width:3"/>
+    <circle cx="110" cy="96" r="51" style="fill:none;stroke:var(--accent);stroke-width:1"/>
+    <circle cx="110" cy="96" r="33" style="fill:none;stroke:var(--accent);stroke-width:1"/>
+    <path id="dx-ring" d="M110 138A42 42 0 1 1 110.100 138" style="fill:none"/>
+    <text style="fill:var(--accent);font:700 11px var(--font-zh)"><textPath href="#dx-ring" textLength="258" lengthAdjust="spacing">今日單字・打卡完成・多益單字通・</textPath></text>
+    <path d="M94 97L106 109L128 83" style="fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/>
+  </g></g>
+  <g style="fill:var(--ribbon)">
+    <path d="M108 182L94 199L101 197L103 200L113 184ZM112 182L126 199L119 197L117 200L107 184Z"/>
+    <path d="M110 181C100 170 88 172 90 180C92 188 103 186 110 181ZM110 181C120 170 132 172 130 180C128 188 117 186 110 181Z"/>
+    <circle cx="110" cy="181" r="4.500"/>
+  </g>
+</svg>`;
+
+/* badge: 新字／複習 in the 今日單字 session, empty elsewhere */
+function renderWordPage(w, st, badge){
   const d = wordDetails[w.word.toLowerCase()];
   const dis = canSpeak ? "" : "disabled";
   const say = (txt, rate)=> `data-say="${escHtml(txt)}"${rate ? ` data-rate="${rate}"` : ""}`;
-  const spk = (txt)=> `<button class="speak-btn wpg-spk" ${say(txt)} title="播放" ${dis}>🔊</button>`;
+  const spk = (txt)=> `<button class="speak-btn wpg-spk" ${say(txt)} title="播放" aria-label="播放" ${dis}>${uiIcon("sound")}</button>`;
   const sec = (title, body)=> `<section class="wpg-sec"><h4>${title}</h4>${body}</section>`;
 
-  const hero = `
-    <div class="wpg-top">
+  const saved = isWordSaved(w.word);
+  const example = w.example_en ? `<section class="wpg-block"><h4>例句</h4>
+      <div class="wd-example">${spk(w.example_en)}<div><div class="en" lang="en">${w.example_en}</div>${w.example_zh ? `<div class="zh zhh">${w.example_zh}</div>` : ""}</div></div></section>` : "";
+  const entry = `
+    <div class="wpg-entry">
       <div class="wpg-tags">
-        <span class="chip cat">${categoryLabel(w.category)}</span>
-        ${w.importance ? `<span class="chip imp">${importanceLabel(w.importance)}</span>` : ""}
-        <span class="chip pos">${w.pos}</span>
-        ${st === "known" ? '<span class="chip st st-known">✅ 已熟記</span>' : st === "unknown" ? '<span class="chip st st-unknown">❌ 還不熟</span>' : ""}
+        ${badge ? `<span class="strong">${badge}</span>` : ""}
+        <span>${categoryLabel(w.category)}</span>
+        ${w.importance ? `<span>${importanceLabel(w.importance).replace(/^\S+\s+/, "")}</span>` : ""}
+        ${st === "known" ? '<span class="st-known">已熟記</span>' : st === "unknown" ? '<span class="st-unknown">還不熟</span>' : ""}
       </div>
-      <div class="wpg-btns">
-        <button class="speak-btn wpg-eye" id="eyeBtn" title="顯示／隱藏中文意思" aria-pressed="${showZh}">${showZh ? "🙈" : "👁"}</button>
-        <button class="speak-btn card-save-btn" title="加入收藏，之後複習">${isWordSaved(w.word) ? "❤️" : "🤍"}</button>
+      <h2 class="wpg-word" style="--n:${Math.max(...w.word.split(/[ -]/).map(x=>x.length))}" lang="en">${escHtml(w.word)}</h2>
+      <div class="wpg-pron"><span class="wpg-ipa">${escHtml(d ? d.kk : w.ipa)}</span><span class="wpg-pos">${w.pos}</span></div>
+      <div class="wpg-audio">
+        <button class="icon-btn" ${say(w.word)} ${dis}>${uiIcon("sound")}發音</button>
+        <button class="icon-btn" ${say(w.word, 0.5)} ${dis}>${uiIcon("slow")}慢速</button>
       </div>
-    </div>
-    <h2 class="wpg-word">${escHtml(w.word)}</h2>
-    <div class="wpg-ipa mono">${escHtml(d ? d.kk : w.ipa)}</div>
-    <div class="wpg-audio">
-      <button class="icon-btn" ${say(w.word)} ${dis}>🔊 發音</button>
-      <button class="icon-btn" ${say(w.word, 0.5)} ${dis}>🐢 慢速</button>
+      ${ORN_SVG}
+      <section class="wpg-block">
+        <div class="wpg-block-head"><h4>中文</h4><button class="wpg-eye" id="eyeBtn" aria-pressed="${showZh}">${uiIcon("eye")}<span>${showZh ? "隱藏中文" : "顯示中文"}</span></button></div>
+        <p class="wpg-meaning zhh">${w.meaning_zh}</p>
+        ${w.note_zh ? `<div class="note-zh zhh">${w.note_zh}</div>` : ""}
+      </section>
+      ${example}
     </div>`;
-  const lead = `
-    <p class="wpg-meaning zhh">${w.meaning_zh}</p>
-    ${w.note_zh ? `<div class="note-zh zhh">💡 ${w.note_zh}</div>` : ""}`;
-  const wrap = (rest)=> `<div class="wpg-hero">${hero}</div><div class="wpg-body">${lead}${rest}</div>`;
+  const wrap = (rest)=> `
+    <button class="wpg-save card-save-btn" title="加入收藏，之後複習" aria-label="收藏，之後複習" aria-pressed="${saved}"><svg viewBox="0 0 28 52" aria-hidden="true"><path d="M3 0H25V49L14 40L3 49Z"/><path class="stitch" d="M7 0V41M21 0V41"/></svg></button>
+    <div class="wpg-spread">${entry}<div class="wpg-more">${rest}</div></div>`;
   const practice = sec("拼寫練習", `
     <div class="wpg-practice">
       <label class="pr-toggle"><input type="checkbox" id="dictToggle"><span class="pr-switch"></span><span>默寫模式：蓋住單字，聽發音自己拼</span></label>
@@ -2237,10 +2393,7 @@ function renderWordPage(w, st, total){
       <div class="pr-msg" id="practiceMsg"></div>
     </div>`);
 
-  if(!d){
-    const ex = w.example_en ? sec("例句", `<div class="wd-example">${spk(w.example_en)}<div><div class="en">${w.example_en}</div>${w.example_zh ? `<div class="zh">${w.example_zh}</div>` : ""}</div></div>`) : "";
-    return wrap(practice + ex);
-  }
+  if(!d) return wrap(practice);
 
   let color = 0;
   const tiles = d.chunks.map(c=>{
@@ -2264,20 +2417,20 @@ function renderWordPage(w, st, total){
 
   const senses = sec("詞義與例句", d.senses.map(s=>`
     <div class="wd-sense">
-      <div class="wd-sense-head"><span class="chip pos">${escHtml(s.pos)}</span><span class="wd-sense-zh">${escHtml(s.zh.join("、"))}</span></div>
-      <div class="wd-example">${spk(s.ex)}<div><div class="en">${escHtml(s.ex)}</div><div class="zh">${escHtml(s.exZh)}</div></div></div>
+      <div class="wd-sense-head"><span class="wpg-pos">${escHtml(s.pos)}</span><span class="wd-sense-zh zhh">${escHtml(s.zh.join("、"))}</span></div>
+      <div class="wd-example">${spk(s.ex)}<div><div class="en" lang="en">${escHtml(s.ex)}</div><div class="zh zhh">${escHtml(s.exZh)}</div></div></div>
     </div>`).join(""));
 
   const family = d.family && d.family.length ? `<div>${sec("詞類變化", `<div class="wd-kv">
-    ${d.family.map(f=>`<span class="k">${escHtml(f.pos)}</span><span><b>${escHtml(f.w)}</b>　${escHtml(f.zh)}</span>`).join("")}</div>`)}</div>` : "";
+    ${d.family.map(f=>`<span class="k">${escHtml(f.pos)}</span><span><b>${escHtml(f.w)}</b>　<span class="zhh">${escHtml(f.zh)}</span></span>`).join("")}</div>`)}</div>` : "";
   const coll = d.collocations && d.collocations.length ? `<div>${sec("常見搭配", `<div class="wd-kv">
-    ${d.collocations.map(c=>`<span class="en"><b>${escHtml(c.en)}</b></span><span class="muted">${escHtml(c.zh)}</span>`).join("")}</div>`)}</div>` : "";
+    ${d.collocations.map(c=>`<span class="en"><b>${escHtml(c.en)}</b></span><span><span class="zhh">${escHtml(c.zh)}</span></span>`).join("")}</div>`)}</div>` : "";
   const usage = (family || coll) ? `<div class="wpg-grid">${family}${coll}</div>` : "";
 
   const syn = d.synonyms && d.synonyms.length ? sec("同義改寫（Part 7 常用）",
     `<div class="wd-chips">${d.synonyms.map(s=>`<span class="wd-chip">${escHtml(s)}</span>`).join("")}</div>`) : "";
   const pattern = d.pattern ? sec("同樣發音規則的字", `<p class="wd-p">${escHtml(d.pattern.rule)}</p>
-    <div class="wd-chips">${d.pattern.words.map(x=>`<button class="wd-chip" ${say(x)} ${dis}>🔊 ${escHtml(x)}</button>`).join("")}</div>`) : "";
+    <div class="wd-chips">${d.pattern.words.map(x=>`<button class="wd-chip" ${say(x)} ${dis}>${uiIcon("sound")}${escHtml(x)}</button>`).join("")}</div>`) : "";
   const callouts = (d.root || d.tip) ? sec("記憶與提醒",
     `${d.root ? `<div class="wd-callout root"><b>字根記憶　</b>${escHtml(d.root)}</div>` : ""}${d.tip ? `<div class="wd-callout tip"><b>多益提醒　</b>${escHtml(d.tip)}</div>` : ""}`) : "";
 
@@ -2289,10 +2442,11 @@ function renderWordPage(w, st, total){
    spoken aloud and counted, Enter (or 再寫一次) clears the box for another round. Case and accents
    are ignored (typing "resume" is accepted for "résumé"). */
 /* While the phone keyboard is open the sticky ◀ ❌ ✅ ▶ bar rides up on top of it and gets cut off by the keyboard's
-   toolbar. Detect the keyboard through the visual viewport and hide that bar until it closes. */
+   toolbar. Detect the keyboard through the visual viewport and hide that bar until it closes.
+   Pinch-zoom shrinks the visual viewport too, so it only counts at normal scale. */
 if(window.visualViewport){
   const vv = window.visualViewport;
-  const syncKeyboard = ()=> document.body.classList.toggle("kb-open", window.innerHeight - vv.height > 120);
+  const syncKeyboard = ()=> document.body.classList.toggle("kb-open", vv.scale < 1.05 && window.innerHeight - vv.height > 120);
   vv.addEventListener("resize", syncKeyboard);
   vv.addEventListener("scroll", syncKeyboard);
 }
@@ -2334,7 +2488,7 @@ function setupSpellingPractice(w){
     input.classList.add("ok");
     if(!pracLatched){ pracLatched = true; pracCount++; speak(target); }
     card.classList.add("dict-revealed");
-    msg.textContent = `✅ 拼對了！已拼對 ${pracCount} 次（按 Enter 或「再寫一次」繼續）`;
+    msg.textContent = `拼對了！已拼對 ${pracCount} 次（按 Enter 或「再寫一次」繼續）`;
   };
   const update = ()=>{                       // live feedback while typing (normal mode only)
     if(dictMode){ input.classList.remove("ok"); fb.innerHTML = ""; if(!pracLatched) msg.textContent = pracCount ? `已拼對 ${pracCount} 次` : ""; return; }
@@ -2350,7 +2504,7 @@ function setupSpellingPractice(w){
     if(input.value.trim() === ""){ msg.textContent = "先輸入你記得的拼法"; return; }
     fb.innerHTML = diffHtml(false);
     if(isDone()) finish();
-    else msg.textContent = "❌ 還不對，修改後再按「檢查」，或點「看答案」";
+    else msg.textContent = "還不對，修改後再按「檢查」，或點「看答案」";
   };
   const reset = ()=>{
     input.value = ""; input.classList.remove("ok"); pracLatched = false; fb.innerHTML = "";
@@ -2396,7 +2550,7 @@ function bindWordPage(container, w){
     showZh = !showZh;
     card.classList.toggle("zh-off", !showZh);
     card.querySelectorAll(".zhh.shown").forEach(el=>el.classList.remove("shown"));
-    eye.textContent = showZh ? "🙈" : "👁";
+    eye.querySelector("span").textContent = showZh ? "隱藏中文" : "顯示中文";
     eye.setAttribute("aria-pressed", String(showZh));
   });
   card.addEventListener("click", (e)=>{            // tap one blurred line to reveal just that line
@@ -2420,15 +2574,15 @@ function renderCardMode(container){
 
   container.innerHTML = `
     <div class="wpg">
-      <article class="wpg-card${showZh ? "" : " zh-off"}">${renderWordPage(w, st, finalList.length)}</article>
+      <article class="wpg-card${showZh ? "" : " zh-off"}">${renderWordPage(w, st)}</article>
       <div class="wpg-bar">
         <div class="progress-bar"><div class="progress-fill" style="width:${((cursor+1)/finalList.length*100).toFixed(1)}%"></div></div>
         <div class="wpg-bar-row">
-          <button class="nav-btn" id="prevBtn" title="上一個，不算已看過">◀</button>
-          <button class="mark-btn unknown ${st==='unknown'?'active':''}" id="markUnknownBtn">❌ 還不熟</button>
-          <span class="mono wpg-count">${cursor+1} / ${finalList.length}</span>
-          <button class="mark-btn known ${st==='known'?'active':''}" id="markKnownBtn">✅ 已熟記</button>
-          <button class="nav-btn" id="nextBtn" title="下一個，不算已看過">▶</button>
+          <button class="nav-btn" id="prevBtn" title="上一個，不算已看過" aria-label="上一個">◀</button>
+          <button class="mark-btn unknown ${st==='unknown'?'active':''}" id="markUnknownBtn">還不熟</button>
+          <span class="wpg-count">${cursor+1} / ${finalList.length}</span>
+          <button class="mark-btn known ${st==='known'?'active':''}" id="markKnownBtn">已熟記</button>
+          <button class="nav-btn" id="nextBtn" title="下一個，不算已看過" aria-label="下一個">▶</button>
         </div>
       </div>
     </div>
@@ -3687,6 +3841,8 @@ function renderStage(){
   if(mode !== "story" && typeof storyPlayer !== "undefined" && storyPlayer.state !== "idle") storyStopPlayback();
   if(mode !== "speak" && speakRec) stopSpeakRec();   // leaving 口說練習 while the microphone is open
   updateControlBarVisibility();   // the search/filter bar belongs to the vocab views only (not 今日)
+  document.body.classList.toggle("in-session", mode === "tsession");
+  renderMastDate();
   const container = document.getElementById("stage");
   if(vocabLoadFailed && (mode === "card" || mode === "list" || mode === "quiz")){
     container.innerHTML = `
@@ -4928,17 +5084,33 @@ function extendTodayQueue(n){
   }
   saveJSON("toeic-today-queue", q);
 }
+let calOpen = false;                          // 學習紀錄 shows this week; the whole month is one tap away
 function calendarHtml(){
-  const now = new Date(), y = now.getFullYear(), m = now.getMonth();
-  const first = new Date(y, m, 1).getDay(), dim = new Date(y, m + 1, 0).getDate();
-  const today = todayLocalStr();
-  let cells = ["日","一","二","三","四","五","六"].map(x=>`<span class="td-wd">${x}</span>`).join("");
-  for(let i = 0; i < first; i++) cells += `<span></span>`;
-  for(let d = 1; d <= dim; d++){
-    const ds = dateStr(new Date(y, m, d));
-    cells += `<span class="td-day${activeDays[ds] ? " on" : ""}${ds === today ? " today" : ""}${ds > today ? " future" : ""}">${d}</span>`;
-  }
-  return `<div class="td-cal"><div class="td-cal-title">${m + 1} 月</div><div class="td-cal-grid">${cells}</div></div>`;
+  const now = new Date(), y = now.getFullYear(), m = now.getMonth(), today = todayLocalStr();
+  const head = ["日","一","二","三","四","五","六"].map(x=>`<span class="td-wd">${x}</span>`).join("");
+  const cell = (dt)=>{
+    const ds = dateStr(dt), on = !!activeDays[ds];
+    return `<span class="td-day${on ? " on" : ""}${ds === today ? " today" : ""}${ds > today ? " future" : ""}"${ds === today ? ' aria-current="date"' : ""}>${dt.getDate()}${on ? '<span class="sr">已打卡</span>' : ""}</span>`;
+  };
+  let week = "", month = "<span></span>".repeat(new Date(y, m, 1).getDay());
+  for(let i = 0; i < 7; i++) week += cell(new Date(y, m, now.getDate() - now.getDay() + i));
+  for(let d = 1, dim = new Date(y, m + 1, 0).getDate(); d <= dim; d++) month += cell(new Date(y, m, d));
+  return `
+    <p class="td-cal-title" id="calTitle">${calOpen ? `${m + 1} 月打卡` : "本週打卡"}</p>
+    <div class="td-cal-grid" id="calWeek"${calOpen ? " hidden" : ""}>${head}${week}</div>
+    <div class="td-cal-grid" id="calMonth"${calOpen ? "" : " hidden"}>${head}${month}</div>
+    <button class="td-cal-toggle" id="calToggle" aria-expanded="${calOpen}" aria-controls="calMonth"><span>${calOpen ? "收起月曆" : `展開 ${m + 1} 月月曆`}</span>${uiIcon("down")}</button>`;
+}
+function bindCalendar(){
+  document.getElementById("calToggle").addEventListener("click", (e)=>{
+    calOpen = !calOpen;
+    const m = new Date().getMonth() + 1, btn = e.currentTarget;
+    document.getElementById("calWeek").hidden = calOpen;
+    document.getElementById("calMonth").hidden = !calOpen;
+    document.getElementById("calTitle").textContent = calOpen ? `${m} 月打卡` : "本週打卡";
+    btn.setAttribute("aria-expanded", String(calOpen));
+    btn.querySelector("span").textContent = calOpen ? "收起月曆" : `展開 ${m} 月月曆`;
+  });
 }
 function renderTodayMode(container){
   const q = getTodayQueue();
@@ -4948,41 +5120,58 @@ function renderTodayMode(container){
   const wDone = q.ids.filter(ratedToday).length, wTotal = q.ids.length;
   const gday = grammarDaily.find(d=>d.date === today), gsc = gday ? gdScore(gday) : null;
   const rset = findDailySet(today), rDone = !!dailyChecked[today];
+  const wordsDone = wTotal > 0 && wDone >= wTotal;
+  const wordsBtn = wTotal === 0 ? "" : wDone === 0 ? "開始" : wDone < wTotal ? "繼續" : "再看一次";
   const tasks = [
-    { key: "words", icon: "🃏", title: "今日單字",
-      sub: wTotal ? `複習 ${q.review} 個 ・ 新字 ${wTotal - q.review} 個` : "今天沒有需要複習的字",
-      prog: wTotal ? `${wDone} / ${wTotal}` : "", done: wTotal > 0 && wDone >= wTotal,
-      btn: wTotal === 0 ? "" : wDone === 0 ? "開始" : wDone < wTotal ? "繼續" : "再看一次" },
-    { key: "grammar", icon: "✏️", title: "每日文法 20 題",
+    { key: "grammar", icon: "pen", title: "每日文法 20 題",
       sub: gday ? "名詞、動詞、介系詞…各類型 Part 5 文法" : "今天的題目還在準備中",
       prog: gsc ? `${gsc.answered} / ${gsc.total}` : "", done: !!gsc && gsc.answered >= gsc.total,
       btn: !gday ? "" : gsc.answered === 0 ? "開始" : gsc.answered < gsc.total ? "繼續" : "看結果" },
-    { key: "reading", icon: "📖", title: "每日一篇閱讀",
+    { key: "reading", icon: "book", title: "每日一篇閱讀",
       sub: rset ? (rset.passages[0].title || "今天的文章") : "今天的文章還沒有",
       prog: rset ? (rDone ? "已完成" : "") : "", done: !!rset && rDone,
       btn: !rset ? "" : rDone ? "再看一次" : "開始" }
   ];
-  const allDone = tasks.every(t=>t.done);
+  const allDone = wordsDone && tasks.every(t=>t.done);
+  const st = vocabStats();
   const taskHtml = tasks.map(t=>`
-    <div class="td-task${t.done ? " done" : ""}">
-      <div class="td-ico">${t.done ? "✅" : t.icon}</div>
-      <div class="td-info"><div class="td-title">${t.title}</div><div class="td-sub">${t.sub}</div></div>
-      <div class="td-side">${t.prog ? `<span class="td-prog">${t.prog}</span>` : ""}${t.btn ? `<button class="td-btn" data-task="${t.key}">${t.btn}</button>` : ""}</div>
-    </div>`).join("");
+    <li class="td-task${t.done ? " done" : ""}">
+      <span class="td-ico">${uiIcon(t.done ? "check" : t.icon)}</span>
+      <div class="td-info"><h3 class="td-title">${t.title}</h3><p class="td-sub">${t.sub}</p></div>
+      ${t.prog || t.btn ? `<div class="td-side">${t.prog ? `<span class="td-prog">${t.prog}</span>` : ""}${t.btn ? `<button class="td-btn ghost" data-task="${t.key}">${t.btn}</button>` : ""}</div>` : ""}
+    </li>`).join("");
   container.innerHTML = `
-    <div class="td">
-      <section class="td-streak">
-        <div class="td-fire">🔥</div>
-        <div class="td-streak-main">
-          <div class="td-streak-num">${streak}<span> 天</span></div>
-          <div class="td-streak-sub">${streak ? "連續練習中" : "今天練習任何一項，就開始累計連續天數"}${best > 1 ? `　最長 ${best} 天` : ""}</div>
-        </div>
-      </section>
-      ${allDone ? `<div class="td-banner">🎉 今天的任務全部完成！</div>` : ""}
-      <div class="td-list-title">今天的任務</div>
-      <div class="td-tasks">${taskHtml}</div>
-      ${calendarHtml()}
+    <div class="td td-home">
+      ${allDone ? `<div class="td-banner">今天的任務全部完成！</div>` : ""}
+      <div>
+        <section class="td-feature" aria-labelledby="tdFeatureTitle">
+          <div class="td-head"><p class="eyebrow">今天的任務</p><h2 id="tdFeatureTitle">今日單字</h2></div>
+          ${PLATE_SVG}
+          <div class="td-body">
+            <p class="td-big">${wTotal}<small>個</small></p>
+            <dl class="td-split">
+              <dt>複習</dt><dd>${q.review}</dd>
+              <dt>新字</dt><dd>${wTotal - q.review}</dd>
+              <dt>進度</dt><dd>${wDone} / ${wTotal}</dd>
+            </dl>
+          </div>
+          ${wordsBtn ? `<button class="td-btn" data-task="words">${wordsBtn}</button>` : `<p class="td-none">今天沒有需要複習的字</p>`}
+        </section>
+        <ul class="td-tasks"><li aria-hidden="true">${ORN_SVG}</li>${taskHtml}</ul>
+      </div>
+      <aside class="td-record" aria-label="學習紀錄">
+        ${ORN_SVG}
+        <p class="eyebrow">學習紀錄</p>
+        <p class="td-streak">連續 <b>${streak}</b> 天</p>
+        <p class="td-streak-sub">${streak ? "連續練習中" : "今天練習任何一項，就開始累計連續天數"}${best > 1 ? `　最長 ${best} 天` : ""}</p>
+        <dl class="td-figs">
+          <div><dt>已熟記</dt><dd><span id="statKnown">${st.known.toLocaleString("en-US")}</span> <small>/ <span id="statTotal">${st.total.toLocaleString("en-US")}</span></small></dd></div>
+          <div><dt>待複習</dt><dd id="statUnknown">${st.unknown.toLocaleString("en-US")}</dd></div>
+        </dl>
+        ${calendarHtml()}
+      </aside>
     </div>`;
+  bindCalendar();
   container.querySelectorAll(".td-btn").forEach(b=> b.addEventListener("click", ()=>{
     const k = b.dataset.task;
     if(k === "words") startTodaySession();
@@ -5013,12 +5202,11 @@ function renderTodaySession(container){
   if(nextId === undefined){
     const known = ids.filter(id=>progress[id] === "known").length;
     container.innerHTML = `
-      <div class="td">
-        <section class="td-streak td-finish">
-          <div class="td-fire">🎉</div>
-          <div class="td-streak-main"><div class="td-streak-num">今日單字完成</div>
-            <div class="td-streak-sub">${ids.length} 個字：記得 ${known} 個、還不熟 ${ids.length - known} 個。還不熟的字會明天再出現。</div></div>
-        </section>
+      <div class="td-finish">
+        ${SEAL_SVG}
+        <p class="eyebrow">${ids.length} / ${ids.length}</p>
+        <h2>今日單字完成</h2>
+        <p>${ids.length} 個字：記得 ${known} 個、還不熟 ${ids.length - known} 個。還不熟的字會明天再出現。</p>
         <div class="td-actions">
           <button class="td-btn" id="tsMoreBtn">再學 5 個新字</button>
           <button class="td-btn ghost" id="tsHomeBtn">回到今日</button>
@@ -5034,14 +5222,15 @@ function renderTodaySession(container){
   recordSeenToday(w.id);
   container.innerHTML = `
     <div class="wpg">
-      <div class="ts-head"><button class="icon-btn" id="tsExitBtn" style="padding:6px 12px;font-size:13px;">← 今日</button>
-        <span class="chip ${isNew ? "pos" : "cat"}">${isNew ? "新字" : "複習"}</span><span class="ts-count">${done + 1} / ${ids.length}</span></div>
-      <article class="wpg-card${showZh ? "" : " zh-off"}">${renderWordPage(w, st, ids.length)}</article>
-      <div class="wpg-bar">
+      <div class="ts-head">
+        <div class="ts-row"><button class="ts-exit" id="tsExitBtn" aria-label="返回今日">${uiIcon("back")}今日</button><span class="ts-count"><span class="sr">進度 </span>${done + 1} / ${ids.length}</span></div>
         <div class="progress-bar"><div class="progress-fill" style="width:${(done / ids.length * 100).toFixed(1)}%"></div></div>
+      </div>
+      <article class="wpg-card${showZh ? "" : " zh-off"}">${renderWordPage(w, st, isNew ? "新字" : "複習")}</article>
+      <div class="wpg-bar">
         <div class="wpg-bar-row">
-          <button class="mark-btn unknown" id="tsForgotBtn">❌ 還不熟</button>
-          <button class="mark-btn known active" id="tsKnowBtn">✅ 記得了</button>
+          <button class="mark-btn unknown" id="tsForgotBtn">還不熟</button>
+          <button class="mark-btn known active" id="tsKnowBtn">記得了</button>
         </div>
       </div>
     </div>`;
@@ -5292,7 +5481,7 @@ async function loadP4(){
 
 /* Appearance: "auto" follows the computer's light/dark setting (the default, and why the site turns
    dark on a dark-mode computer); "light"/"dark" force one. Saved per browser. */
-const THEME_LABELS_UI = { auto:"🌓 自動", light:"☀️ 淺色", dark:"🌙 深色" };
+const THEME_LABELS_UI = { auto:"外觀：自動", light:"外觀：淺色", dark:"外觀：深色" };
 function currentThemeChoice(){
   let t = "auto";
   try{ const s = localStorage.getItem("toeic-theme"); if(s === "light" || s === "dark") t = s; }catch(e){}
@@ -5302,14 +5491,14 @@ function applyThemeChoice(t){
   if(t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
   else document.documentElement.removeAttribute("data-theme");
   try{ if(t === "auto") localStorage.removeItem("toeic-theme"); else localStorage.setItem("toeic-theme", t); }catch(e){}
-  const btn = document.getElementById("themeToggle");
-  if(btn) btn.textContent = THEME_LABELS_UI[t];
+  document.getElementById("themeLabel").textContent = THEME_LABELS_UI[t];
 }
 document.getElementById("themeToggle").addEventListener("click", ()=>{
   const next = { auto:"light", light:"dark", dark:"auto" }[currentThemeChoice()];
   applyThemeChoice(next);
 });
 applyThemeChoice(currentThemeChoice());
+renderMastDate();
 
 savedWords = loadJSON("toeic-saved-words");
 initAllProgress();
