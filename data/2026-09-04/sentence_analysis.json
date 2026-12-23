@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "L1",
+  "title_zh": "基本句型",
+  "intro_zh": "先找動詞，再問「誰做的」找主詞，最後看動詞後面有沒有受詞或補語。",
+  "sentences": [
+   {
+    "id": "L1-1",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The company",
+      "note_zh": "動作是誰做的？是公司。"
+     },
+     {
+      "role": "V",
+      "text": "hired",
+      "note_zh": "hire 的過去式，整句唯一的動詞。"
+     },
+     {
+      "role": "O",
+      "text": "ten new employees.",
+      "note_zh": "受詞：錄用了誰。"
+     }
+    ],
+    "zh": "這家公司錄用了十名新員工。",
+    "core_en": "The company hired ten new employees.",
+    "core_zh": "這家公司錄用了十名新員工。"
+   },
+   {
+    "id": "L1-2",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Our sales",
+      "note_zh": "什麼增加了？是我們的銷售額。"
+     },
+     {
+      "role": "V",
+      "text": "increased.",
+      "note_zh": "這裡的 increase 後面不用接受詞，句子到這裡就完整了。"
+     }
+    ],
+    "zh": "我們的銷售額增加了。",
+    "core_en": "Our sales increased.",
+    "core_zh": "我們的銷售額增加了。"
+   },
+   {
+    "id": "L1-3",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The meeting room",
+      "note_zh": "描述的對象是會議室。"
+     },
+     {
+      "role": "V",
+      "text": "is",
+      "note_zh": "be 動詞，後面要接補語。"
+     },
+     {
+      "role": "O",
+      "text": "available.",
+      "note_zh": "補語：形容詞，說明會議室的狀態。"
+     }
+    ],
+    "zh": "會議室可以使用。",
+    "core_en": "The meeting room is available.",
+    "core_zh": "會議室可以使用。"
+   },
+   {
+    "id": "L1-4",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Ms. Chen",
+      "note_zh": "要做審閱這件事的人。"
+     },
+     {
+      "role": "V",
+      "text": "will review",
+      "note_zh": "助動詞 will ＋原形動詞，要看成一整塊。"
+     },
+     {
+      "role": "O",
+      "text": "the contract.",
+      "note_zh": "受詞：審閱什麼。"
+     }
+    ],
+    "zh": "陳女士將審閱合約。",
+    "core_en": "Ms. Chen will review the contract.",
+    "core_zh": "陳女士將審閱合約。"
+   },
+   {
+    "id": "L1-5",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The manager",
+      "note_zh": "給東西的人。"
+     },
+     {
+      "role": "V",
+      "text": "gave",
+      "note_zh": "give 可以接兩個受詞：給誰、給什麼。"
+     },
+     {
+      "role": "O",
+      "text": "us",
+      "note_zh": "第一個受詞：給誰。"
+     },
+     {
+      "role": "O",
+      "text": "a new deadline.",
+      "note_zh": "第二個受詞：給什麼。"
+     }
+    ],
+    "zh": "經理給了我們新的截止日期。",
+    "core_en": "The manager gave us a new deadline.",
+    "core_zh": "經理給了我們新的截止日期。"
+   },
+   {
+    "id": "L1-6",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The board",
+      "note_zh": "做出評價的是董事會。"
+     },
+     {
+      "role": "V",
+      "text": "considers",
+      "note_zh": "consider A B：認為 A 是 B。"
+     },
+     {
+      "role": "O",
+      "text": "the project",
+      "note_zh": "受詞：被評價的對象。"
+     },
+     {
+      "role": "O",
+      "text": "a success.",
+      "note_zh": "補語：說明這個專案是什麼（專案＝成功之作）。"
+     }
+    ],
+    "zh": "董事會認為這個專案很成功。",
+    "core_en": "The board considers the project a success.",
+    "core_zh": "董事會認為這個專案很成功。"
+   },
+   {
+    "id": "L1-7",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The new printer",
+      "note_zh": "描述的對象是新印表機。"
+     },
+     {
+      "role": "V",
+      "text": "seems",
+      "note_zh": "連綴動詞，用法像 be 動詞，後面接補語。"
+     },
+     {
+      "role": "O",
+      "text": "very reliable.",
+      "note_zh": "補語：連綴動詞後面用形容詞，不用副詞 reliably。"
+     }
+    ],
+    "zh": "這台新印表機似乎很可靠。",
+    "core_en": "The new printer seems very reliable.",
+    "core_zh": "這台新印表機似乎很可靠。"
+   },
+   {
+    "id": "L1-8",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The technician",
+      "note_zh": "做維修的人。"
+     },
+     {
+      "role": "V",
+      "text": "has repaired",
+      "note_zh": "完成式 has ＋過去分詞，要看成一整塊。"
+     },
+     {
+      "role": "O",
+      "text": "the elevator.",
+      "note_zh": "受詞：修好了什麼。"
+     }
+    ],
+    "zh": "技術人員已經修好電梯。",
+    "core_en": "The technician has repaired the elevator.",
+    "core_zh": "技術人員已經修好電梯。"
+   }
+  ]
+ },
+ {
+  "id": "L2",
+  "title_zh": "加上地點和時間",
+  "intro_zh": "地點、時間多半放在句尾，也可以放句首。先把它們拿掉，主幹就出來了。",
+  "sentences": [
+   {
+    "id": "L2-1",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The team",
+      "note_zh": "開會的是團隊。"
+     },
+     {
+      "role": "V",
+      "text": "holds",
+      "note_zh": "hold a meeting 是「開會」的固定搭配。"
+     },
+     {
+      "role": "O",
+      "text": "a meeting",
+      "note_zh": "受詞：舉行什麼。"
+     },
+     {
+      "role": "M",
+      "text": "in the conference room",
+      "note_zh": "地點：在哪裡。"
+     },
+     {
+      "role": "M",
+      "text": "every Monday.",
+      "note_zh": "時間：多久一次。"
+     }
+    ],
+    "zh": "團隊每週一在會議室開會。",
+    "core_en": "The team holds a meeting.",
+    "core_zh": "團隊開會。"
+   },
+   {
+    "id": "L2-2",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The store",
+      "note_zh": "要打烊的是商店。"
+     },
+     {
+      "role": "V",
+      "text": "will close",
+      "note_zh": "助動詞 will ＋原形動詞。"
+     },
+     {
+      "role": "M",
+      "text": "early",
+      "note_zh": "時間副詞：提早。"
+     },
+     {
+      "role": "M",
+      "text": "on Friday.",
+      "note_zh": "時間：星期幾用 on。"
+     }
+    ],
+    "zh": "這家店週五會提早打烊。",
+    "core_en": "The store will close.",
+    "core_zh": "這家店會打烊。"
+   },
+   {
+    "id": "L2-3",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The shipment",
+      "note_zh": "抵達的是貨物。"
+     },
+     {
+      "role": "V",
+      "text": "arrived",
+      "note_zh": "arrive 不能直接接受詞，地點前面要有介系詞。"
+     },
+     {
+      "role": "M",
+      "text": "at the warehouse",
+      "note_zh": "地點：介系詞 at 開頭，所以不是受詞。"
+     },
+     {
+      "role": "M",
+      "text": "yesterday morning.",
+      "note_zh": "時間。"
+     }
+    ],
+    "zh": "貨物昨天早上送達倉庫。",
+    "core_en": "The shipment arrived.",
+    "core_zh": "貨物送達了。"
+   },
+   {
+    "id": "L2-4",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Mr. Lopez",
+      "note_zh": "簽約的人。"
+     },
+     {
+      "role": "V",
+      "text": "signed",
+      "note_zh": "sign 的過去式。"
+     },
+     {
+      "role": "O",
+      "text": "the agreement",
+      "note_zh": "受詞：簽了什麼。"
+     },
+     {
+      "role": "M",
+      "text": "at the head office",
+      "note_zh": "地點：在總公司。"
+     },
+     {
+      "role": "M",
+      "text": "last week.",
+      "note_zh": "時間。"
+     }
+    ],
+    "zh": "羅培茲先生上週在總公司簽了協議。",
+    "core_en": "Mr. Lopez signed the agreement.",
+    "core_zh": "羅培茲先生簽了協議。"
+   },
+   {
+    "id": "L2-5",
+    "chunks": [
+     {
+      "role": "M",
+      "text": "During the holidays,",
+      "note_zh": "時間放在句首，用逗號隔開，不是主詞。"
+     },
+     {
+      "role": "S",
+      "text": "the restaurant",
+      "note_zh": "逗號後面的名詞才是主詞。"
+     },
+     {
+      "role": "V",
+      "text": "serves",
+      "note_zh": "主詞是單數，所以動詞加 s。"
+     },
+     {
+      "role": "O",
+      "text": "breakfast",
+      "note_zh": "受詞：供應什麼。"
+     },
+     {
+      "role": "M",
+      "text": "until noon.",
+      "note_zh": "時間：到什麼時候為止。"
+     }
+    ],
+    "zh": "假期期間，這家餐廳供應早餐到中午。",
+    "core_en": "The restaurant serves breakfast.",
+    "core_zh": "這家餐廳供應早餐。"
+   },
+   {
+    "id": "L2-6",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Passengers",
+      "note_zh": "要出示車票的人。"
+     },
+     {
+      "role": "V",
+      "text": "must show",
+      "note_zh": "助動詞 must ＋原形動詞。"
+     },
+     {
+      "role": "O",
+      "text": "their tickets",
+      "note_zh": "受詞：出示什麼。"
+     },
+     {
+      "role": "M",
+      "text": "at the gate",
+      "note_zh": "地點：在登機門（或閘門）。"
+     },
+     {
+      "role": "M",
+      "text": "before boarding.",
+      "note_zh": "時間：before 後面接 V-ing。"
+     }
+    ],
+    "zh": "乘客登機前必須在登機門出示機票。",
+    "core_en": "Passengers must show their tickets.",
+    "core_zh": "乘客必須出示機票。"
+   },
+   {
+    "id": "L2-7",
+    "chunks": [
+     {
+      "role": "M",
+      "text": "In the lobby,",
+      "note_zh": "地點放在句首，介系詞開頭的不會是主詞。"
+     },
+     {
+      "role": "S",
+      "text": "visitors",
+      "note_zh": "逗號後面的名詞才是主詞。"
+     },
+     {
+      "role": "V",
+      "text": "can pick up",
+      "note_zh": "助動詞 can ＋片語動詞 pick up，要看成一整塊。"
+     },
+     {
+      "role": "O",
+      "text": "a free map",
+      "note_zh": "受詞：拿取什麼。"
+     },
+     {
+      "role": "M",
+      "text": "at any time.",
+      "note_zh": "時間：隨時。"
+     }
+    ],
+    "zh": "訪客隨時可以在大廳索取免費地圖。",
+    "core_en": "Visitors can pick up a free map.",
+    "core_zh": "訪客可以索取免費地圖。"
+   },
+   {
+    "id": "L2-8",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The company",
+      "note_zh": "開分店的是公司。"
+     },
+     {
+      "role": "V",
+      "text": "has opened",
+      "note_zh": "完成式，常和 since 一起出現。"
+     },
+     {
+      "role": "O",
+      "text": "three branches",
+      "note_zh": "受詞：開了什麼。"
+     },
+     {
+      "role": "M",
+      "text": "in Asia",
+      "note_zh": "地點。"
+     },
+     {
+      "role": "M",
+      "text": "since last year.",
+      "note_zh": "時間：since（自從）是完成式的線索。"
+     }
+    ],
+    "zh": "這家公司從去年到現在，已在亞洲開了三間分店。",
+    "core_en": "The company has opened three branches.",
+    "core_zh": "這家公司已開了三間分店。"
+   }
+  ]
+ },
+ {
+  "id": "L3",
+  "title_zh": "名詞後面的修飾語",
+  "intro_zh": "名詞後面的介系詞片語、分詞、to ＋動詞，常常只是在補充那個名詞。別把它們當成主詞或主要動詞。",
+  "sentences": [
+   {
+    "id": "L3-1",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The employees",
+      "note_zh": "真正的主詞，複數。"
+     },
+     {
+      "role": "M",
+      "text": "in the sales department",
+      "note_zh": "修飾 employees：哪個部門的員工。"
+     },
+     {
+      "role": "V",
+      "text": "received",
+      "note_zh": "receive 的過去式。"
+     },
+     {
+      "role": "O",
+      "text": "a bonus.",
+      "note_zh": "受詞：收到什麼。"
+     }
+    ],
+    "zh": "業務部的員工收到了獎金。",
+    "core_en": "The employees received a bonus.",
+    "core_zh": "員工收到了獎金。"
+   },
+   {
+    "id": "L3-2",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The deadline",
+      "note_zh": "真正的主詞，單數。"
+     },
+     {
+      "role": "M",
+      "text": "for the application",
+      "note_zh": "修飾 deadline：什麼的截止日。"
+     },
+     {
+      "role": "V",
+      "text": "is",
+      "note_zh": "跟著 deadline 用單數。"
+     },
+     {
+      "role": "O",
+      "text": "next Friday.",
+      "note_zh": "補語：截止日＝下週五。"
+     }
+    ],
+    "zh": "申請的截止日是下週五。",
+    "core_en": "The deadline is next Friday.",
+    "core_zh": "截止日是下週五。"
+   },
+   {
+    "id": "L3-3",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The report",
+      "note_zh": "真正的主詞，單數。"
+     },
+     {
+      "role": "M",
+      "text": "on customer satisfaction",
+      "note_zh": "修飾 report：on 在這裡是「關於」。"
+     },
+     {
+      "role": "V",
+      "text": "contains",
+      "note_zh": "跟著 report 用單數，不是跟著 satisfaction。"
+     },
+     {
+      "role": "O",
+      "text": "several errors.",
+      "note_zh": "受詞：包含什麼。"
+     }
+    ],
+    "zh": "這份關於顧客滿意度的報告有幾處錯誤。",
+    "core_en": "The report contains several errors.",
+    "core_zh": "這份報告有幾處錯誤。"
+   },
+   {
+    "id": "L3-4",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The documents",
+      "note_zh": "真正的主詞，複數。"
+     },
+     {
+      "role": "M",
+      "text": "attached to this e-mail",
+      "note_zh": "過去分詞片語，修飾 documents（被附加的），不是主要動詞。"
+     },
+     {
+      "role": "V",
+      "text": "require",
+      "note_zh": "跟著 documents 用複數，所以不加 s。"
+     },
+     {
+      "role": "O",
+      "text": "your signature.",
+      "note_zh": "受詞：需要什麼。"
+     }
+    ],
+    "zh": "附在這封電子郵件中的文件需要您簽名。",
+    "core_en": "The documents require your signature.",
+    "core_zh": "這些文件需要您簽名。"
+   },
+   {
+    "id": "L3-5",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The woman",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "standing near the entrance",
+      "note_zh": "現在分詞片語，修飾 woman（正站著的），不是主要動詞。"
+     },
+     {
+      "role": "V",
+      "text": "is",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "our new director.",
+      "note_zh": "補語：那位女士＝新主管。"
+     }
+    ],
+    "zh": "站在入口附近的那位女士是我們的新主管。",
+    "core_en": "The woman is our new director.",
+    "core_zh": "那位女士是我們的新主管。"
+   },
+   {
+    "id": "L3-6",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The prices",
+      "note_zh": "真正的主詞，複數。"
+     },
+     {
+      "role": "M",
+      "text": "of all items",
+      "note_zh": "修飾 prices：什麼的價格。"
+     },
+     {
+      "role": "M",
+      "text": "on this page",
+      "note_zh": "修飾 items：哪裡的商品。"
+     },
+     {
+      "role": "V",
+      "text": "include",
+      "note_zh": "跟著 prices 用複數；前面的 page 是單數，別被騙。"
+     },
+     {
+      "role": "O",
+      "text": "tax.",
+      "note_zh": "受詞：包含什麼。"
+     }
+    ],
+    "zh": "本頁所有商品的價格都含稅。",
+    "core_en": "The prices include tax.",
+    "core_zh": "價格含稅。"
+   },
+   {
+    "id": "L3-7",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The company",
+      "note_zh": "宣布的是公司。"
+     },
+     {
+      "role": "V",
+      "text": "announced",
+      "note_zh": "announce 的過去式。"
+     },
+     {
+      "role": "O",
+      "text": "a plan",
+      "note_zh": "受詞：宣布什麼。"
+     },
+     {
+      "role": "M",
+      "text": "to expand its overseas business.",
+      "note_zh": "to ＋動詞，修飾 plan：什麼樣的計畫。"
+     }
+    ],
+    "zh": "這家公司宣布了一項擴展海外業務的計畫。",
+    "core_en": "The company announced a plan.",
+    "core_zh": "這家公司宣布了一項計畫。"
+   },
+   {
+    "id": "L3-8",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The results",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "of the survey",
+      "note_zh": "修飾 results：什麼的結果。"
+     },
+     {
+      "role": "M",
+      "text": "conducted last month",
+      "note_zh": "過去分詞片語，修飾 survey（被進行的），不是主要動詞。"
+     },
+     {
+      "role": "V",
+      "text": "surprised",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "the marketing team.",
+      "note_zh": "受詞：讓誰驚訝。"
+     }
+    ],
+    "zh": "上個月進行的調查，結果讓行銷團隊很驚訝。",
+    "core_en": "The results surprised the marketing team.",
+    "core_zh": "結果讓行銷團隊很驚訝。"
+   }
+  ]
+ },
+ {
+  "id": "L4",
+  "title_zh": "關係子句",
+  "intro_zh": "名詞後面由 who、which、that、where、whose 開頭的整段，都在修飾那個名詞。裡面也有動詞，但不是整句的主要動詞。",
+  "sentences": [
+   {
+    "id": "L4-1",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The manager",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "who joined last month",
+      "note_zh": "關係子句，修飾 manager；joined 不是主要動詞。"
+     },
+     {
+      "role": "V",
+      "text": "approved",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "the budget",
+      "note_zh": "受詞：核准什麼。"
+     },
+     {
+      "role": "M",
+      "text": "for the new project",
+      "note_zh": "修飾 budget：什麼的預算。"
+     },
+     {
+      "role": "M",
+      "text": "on Friday.",
+      "note_zh": "時間：什麼時候核准的。"
+     }
+    ],
+    "zh": "上個月到職的那位經理，週五核准了新專案的預算。",
+    "core_en": "The manager approved the budget.",
+    "core_zh": "經理核准了預算。"
+   },
+   {
+    "id": "L4-2",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The laptop",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "that I ordered online",
+      "note_zh": "關係子句，修飾 laptop；I ordered 是子句裡的主詞和動詞。"
+     },
+     {
+      "role": "V",
+      "text": "has not arrived",
+      "note_zh": "完成式的否定，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "yet.",
+      "note_zh": "副詞：還（沒），常和完成式否定一起用。"
+     }
+    ],
+    "zh": "我在網路上訂的筆電還沒送到。",
+    "core_en": "The laptop has not arrived.",
+    "core_zh": "筆電沒有送到。"
+   },
+   {
+    "id": "L4-3",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Customers",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "who spend over $50",
+      "note_zh": "關係子句，修飾 customers：哪些顧客。"
+     },
+     {
+      "role": "V",
+      "text": "will receive",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "a free gift.",
+      "note_zh": "受詞：得到什麼。"
+     }
+    ],
+    "zh": "消費超過 50 美元的顧客會獲得一份免費贈品。",
+    "core_en": "Customers will receive a free gift.",
+    "core_zh": "顧客會獲得一份免費贈品。"
+   },
+   {
+    "id": "L4-4",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The hotel",
+      "note_zh": "真正的主詞，單數。"
+     },
+     {
+      "role": "M",
+      "text": "where we stayed",
+      "note_zh": "關係子句，用 where 修飾地點：我們住過的。"
+     },
+     {
+      "role": "V",
+      "text": "offers",
+      "note_zh": "跟著 hotel 用單數，所以加 s。"
+     },
+     {
+      "role": "O",
+      "text": "free shuttle service",
+      "note_zh": "受詞：提供什麼。"
+     },
+     {
+      "role": "M",
+      "text": "to the airport.",
+      "note_zh": "修飾 service：開往哪裡的接駁。"
+     }
+    ],
+    "zh": "我們住的那家飯店提供免費的機場接駁服務。",
+    "core_en": "The hotel offers free shuttle service.",
+    "core_zh": "飯店提供免費接駁服務。"
+   },
+   {
+    "id": "L4-5",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The consultant",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "whose report we read",
+      "note_zh": "關係子句，whose 表示「他的」：我們讀過他報告的那位。"
+     },
+     {
+      "role": "V",
+      "text": "will visit",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "our office",
+      "note_zh": "受詞：visit 直接接地點，不用介系詞。"
+     },
+     {
+      "role": "M",
+      "text": "tomorrow.",
+      "note_zh": "時間。"
+     }
+    ],
+    "zh": "我們讀過其報告的那位顧問，明天會來拜訪我們辦公室。",
+    "core_en": "The consultant will visit our office.",
+    "core_zh": "顧問會來拜訪我們辦公室。"
+   },
+   {
+    "id": "L4-6",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "Employees",
+      "note_zh": "真正的主詞。"
+     },
+     {
+      "role": "M",
+      "text": "who work overtime",
+      "note_zh": "關係子句，修飾 employees：哪些員工。"
+     },
+     {
+      "role": "V",
+      "text": "must submit",
+      "note_zh": "整句的主要動詞。"
+     },
+     {
+      "role": "O",
+      "text": "a form",
+      "note_zh": "受詞：繳交什麼。"
+     },
+     {
+      "role": "M",
+      "text": "that their supervisor has signed.",
+      "note_zh": "關係子句，修飾 form：什麼樣的表格。"
+     }
+    ],
+    "zh": "加班的員工必須繳交一份主管已簽名的表格。",
+    "core_en": "Employees must submit a form.",
+    "core_zh": "員工必須繳交一份表格。"
+   },
+   {
+    "id": "L4-7",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The software,",
+      "note_zh": "真正的主詞，後面的逗號表示要插入補充說明。"
+     },
+     {
+      "role": "M",
+      "text": "which was updated last night,",
+      "note_zh": "兩個逗號夾住的關係子句，只是補充，可以整段拿掉。"
+     },
+     {
+      "role": "V",
+      "text": "supports",
+      "note_zh": "跟著 software 用單數，所以加 s。"
+     },
+     {
+      "role": "O",
+      "text": "ten languages.",
+      "note_zh": "受詞：支援什麼。"
+     }
+    ],
+    "zh": "這套軟體昨晚更新過，支援十種語言。",
+    "core_en": "The software supports ten languages.",
+    "core_zh": "這套軟體支援十種語言。"
+   },
+   {
+    "id": "L4-8",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The training session",
+      "note_zh": "真正的主詞，單數。"
+     },
+     {
+      "role": "M",
+      "text": "that you registered for",
+      "note_zh": "關係子句，修飾 session；for 的受詞就是前面的 session。"
+     },
+     {
+      "role": "V",
+      "text": "has been moved",
+      "note_zh": "完成式＋被動：已經被移動，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "to Room 305.",
+      "note_zh": "地點：移到哪裡。"
+     }
+    ],
+    "zh": "您報名的那場培訓課程已改到 305 室。",
+    "core_en": "The training session has been moved.",
+    "core_zh": "培訓課程已經改地點了。"
+   }
+  ]
+ },
+ {
+  "id": "L5",
+  "title_zh": "連接詞長句和被動句",
+  "intro_zh": "看到連接詞，就把句子切成兩半，各自找主詞和動詞。被動句的 be ＋過去分詞要看成一整塊。",
+  "sentences": [
+   {
+    "id": "L5-1",
+    "chunks": [
+     {
+      "role": "J",
+      "text": "Although",
+      "note_zh": "連接詞「雖然」，帶出第一個子句。"
+     },
+     {
+      "role": "S",
+      "text": "the price",
+      "note_zh": "第一個子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "increased,",
+      "note_zh": "第一個子句的動詞，逗號後面換下一個子句。"
+     },
+     {
+      "role": "S",
+      "text": "sales",
+      "note_zh": "主要子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "remained",
+      "note_zh": "主要子句的動詞；連綴動詞「維持」。"
+     },
+     {
+      "role": "O",
+      "text": "strong.",
+      "note_zh": "補語：形容詞，說明銷售的狀態。"
+     }
+    ],
+    "zh": "雖然價格上漲，銷售仍然強勁。",
+    "core_en": "Although the price increased, sales remained strong.",
+    "core_zh": "雖然價格上漲，銷售仍然強勁。"
+   },
+   {
+    "id": "L5-2",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The flight",
+      "note_zh": "被延誤的對象當主詞。"
+     },
+     {
+      "role": "V",
+      "text": "was delayed",
+      "note_zh": "被動：be ＋過去分詞，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "because of heavy rain.",
+      "note_zh": "原因：because of 後面接名詞，不是另一個子句。"
+     }
+    ],
+    "zh": "班機因大雨而延誤。",
+    "core_en": "The flight was delayed.",
+    "core_zh": "班機延誤了。"
+   },
+   {
+    "id": "L5-3",
+    "chunks": [
+     {
+      "role": "J",
+      "text": "If",
+      "note_zh": "連接詞「如果」，帶出條件子句。"
+     },
+     {
+      "role": "S",
+      "text": "you",
+      "note_zh": "條件子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "have",
+      "note_zh": "條件子句的動詞。"
+     },
+     {
+      "role": "O",
+      "text": "any questions",
+      "note_zh": "條件子句的受詞。"
+     },
+     {
+      "role": "M",
+      "text": "about your order,",
+      "note_zh": "修飾 questions：關於什麼的問題。"
+     },
+     {
+      "role": "S",
+      "text": "you",
+      "note_zh": "主要子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "can contact",
+      "note_zh": "主要子句的動詞。"
+     },
+     {
+      "role": "O",
+      "text": "our support team",
+      "note_zh": "主要子句的受詞；contact 直接接對象，不用介系詞。"
+     },
+     {
+      "role": "M",
+      "text": "at any time.",
+      "note_zh": "時間：隨時。"
+     }
+    ],
+    "zh": "如果您對訂單有任何問題，可以隨時聯絡我們的客服團隊。",
+    "core_en": "If you have any questions, you can contact our support team.",
+    "core_zh": "如果您有任何問題，可以聯絡我們的客服團隊。"
+   },
+   {
+    "id": "L5-4",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The new policy",
+      "note_zh": "被核准的對象當主詞。"
+     },
+     {
+      "role": "V",
+      "text": "was approved",
+      "note_zh": "被動：be ＋過去分詞，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "by the board",
+      "note_zh": "by 後面才是真正做動作的人，拿掉句子仍完整。"
+     },
+     {
+      "role": "M",
+      "text": "last Tuesday.",
+      "note_zh": "時間。"
+     }
+    ],
+    "zh": "新政策上週二獲董事會核准。",
+    "core_en": "The new policy was approved.",
+    "core_zh": "新政策獲核准。"
+   },
+   {
+    "id": "L5-5",
+    "chunks": [
+     {
+      "role": "J",
+      "text": "Because",
+      "note_zh": "連接詞「因為」，後面接完整子句。"
+     },
+     {
+      "role": "S",
+      "text": "the supplier",
+      "note_zh": "原因子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "raised",
+      "note_zh": "原因子句的動詞；raise 後面要接受詞，rise 不能接受詞。"
+     },
+     {
+      "role": "O",
+      "text": "its prices,",
+      "note_zh": "原因子句的受詞。"
+     },
+     {
+      "role": "S",
+      "text": "we",
+      "note_zh": "主要子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "are looking for",
+      "note_zh": "進行式＋片語動詞 look for（尋找），要看成一整塊。"
+     },
+     {
+      "role": "O",
+      "text": "a new partner.",
+      "note_zh": "主要子句的受詞。"
+     }
+    ],
+    "zh": "因為供應商漲價，我們正在尋找新的合作夥伴。",
+    "core_en": "Because the supplier raised its prices, we are looking for a new partner.",
+    "core_zh": "因為供應商漲價，我們正在尋找新的合作夥伴。"
+   },
+   {
+    "id": "L5-6",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The store",
+      "note_zh": "第一個子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "was renovated,",
+      "note_zh": "被動：被整修。"
+     },
+     {
+      "role": "J",
+      "text": "and",
+      "note_zh": "連接詞，連接兩個地位相同的子句。"
+     },
+     {
+      "role": "S",
+      "text": "it",
+      "note_zh": "第二個子句的主詞，指前面的 store。"
+     },
+     {
+      "role": "V",
+      "text": "will reopen",
+      "note_zh": "第二個子句的動詞。"
+     },
+     {
+      "role": "M",
+      "text": "next month.",
+      "note_zh": "時間。"
+     }
+    ],
+    "zh": "這家店整修過了，下個月會重新開幕。",
+    "core_en": "The store was renovated, and it will reopen.",
+    "core_zh": "這家店整修過了，而且會重新開幕。"
+   },
+   {
+    "id": "L5-7",
+    "chunks": [
+     {
+      "role": "J",
+      "text": "When",
+      "note_zh": "連接詞「當…時」，帶出時間子句。"
+     },
+     {
+      "role": "S",
+      "text": "the construction",
+      "note_zh": "時間子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "is completed,",
+      "note_zh": "被動；時間子句用現在式表示未來。"
+     },
+     {
+      "role": "S",
+      "text": "the parking lot",
+      "note_zh": "主要子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "will be expanded",
+      "note_zh": "未來式＋被動，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "to hold 200 cars.",
+      "note_zh": "目的：to ＋動詞，擴建是為了什麼。"
+     }
+    ],
+    "zh": "工程完成後，停車場將擴建到可容納 200 輛車。",
+    "core_en": "When the construction is completed, the parking lot will be expanded.",
+    "core_zh": "工程完成後，停車場將擴建。"
+   },
+   {
+    "id": "L5-8",
+    "chunks": [
+     {
+      "role": "S",
+      "text": "The manager",
+      "note_zh": "說話的人，主要子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "said",
+      "note_zh": "主要子句的動詞；後面 that 整段是 said 的受詞。"
+     },
+     {
+      "role": "J",
+      "text": "that",
+      "note_zh": "這個 that 接在動詞 said 後面，不是修飾名詞的關係子句，而是帶出「說了什麼」；口語常省略。"
+     },
+     {
+      "role": "S",
+      "text": "all requests",
+      "note_zh": "that 子句的主詞。"
+     },
+     {
+      "role": "V",
+      "text": "must be submitted",
+      "note_zh": "助動詞＋被動，要看成一整塊。"
+     },
+     {
+      "role": "M",
+      "text": "in writing",
+      "note_zh": "方式：以書面。"
+     },
+     {
+      "role": "M",
+      "text": "before the end of the month.",
+      "note_zh": "時間：期限。"
+     }
+    ],
+    "zh": "經理說所有申請都必須在月底前以書面提出。",
+    "core_en": "The manager said that all requests must be submitted.",
+    "core_zh": "經理說所有申請都必須提出。"
+   }
+  ]
+ }
+]

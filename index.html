@@ -364,6 +364,36 @@
   mark.hl.good{ background:color-mix(in srgb, var(--success) 24%, transparent); color:var(--success); box-shadow:none; }
   .lesson-trap{ border-left:3px solid var(--danger); background:var(--danger-soft); border-radius:6px; padding:10px 12px; margin-bottom:8px; font-size:14px; line-height:1.65; }
   .lesson-tip{ background:var(--accent-soft); border-radius:10px; padding:12px 14px; font-size:14.5px; line-height:1.7; }
+  /* 句子分析：--rc is the role colour, set by .r-<role> */
+  .sent-live{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  .sent-wrap{ max-width:720px; margin:0 auto; }
+  .r-S{ --rc:var(--blue); } .r-V{ --rc:var(--danger); } .r-O{ --rc:var(--success); } .r-J{ --rc:var(--gold); } .r-M, .r-none{ --rc:var(--text-muted); }
+  .sent-bar{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  .sent-toggle{ display:flex; gap:4px; padding:4px; background:var(--surface-2); border:1px solid var(--border); border-radius:12px; }
+  .sent-toggle button{ min-height:36px; padding:6px 16px; border:0; border-radius:9px; background:transparent; color:var(--text-muted); font-size:14px; font-weight:600; cursor:pointer; }
+  .sent-toggle button[aria-pressed="true"]{ background:var(--accent); color:var(--accent-contrast); }
+  .sent-count{ font-size:13px; color:var(--text-muted); }
+  .sent-row{ display:flex; flex-wrap:wrap; gap:8px; }
+  .sent-chunk{ display:flex; flex-direction:column; gap:3px; text-align:left; font-family:inherit; color:var(--text); background:color-mix(in srgb, var(--rc) 13%, var(--surface)); border:1.5px solid var(--rc); border-radius:10px; padding:8px 12px; }
+  .sent-chunk.r-M{ border-style:dashed; background:transparent; }
+  .sent-chunk.r-none{ background:var(--surface-2); border-color:var(--border); cursor:pointer; }
+  .sent-chunk.r-none:hover{ border-color:var(--accent); }
+  .sent-chunk[aria-pressed="true"]{ border-color:var(--accent); background:var(--accent-soft); }
+  .sent-role{ font-size:12px; font-weight:600; }
+  .sent-en, .sent-core{ font-size:18px; line-height:1.5; }
+  .sent-core{ font-size:22px; font-weight:600; }
+  .sent-zh{ margin:14px 0 0; font-size:15px; line-height:1.7; color:var(--text-muted); }
+  .sent-ask{ margin:16px 0 8px; font-size:14.5px; }
+  .sent-roles, .sent-actions{ display:flex; flex-wrap:wrap; gap:8px; }
+  .sent-pick{ min-height:44px; padding:8px 16px; font-size:14.5px; font-weight:600; color:var(--text); background:color-mix(in srgb, var(--rc) 13%, var(--surface)); border:1.5px solid var(--rc); border-radius:10px; cursor:pointer; }
+  .sent-pick:disabled{ opacity:.45; cursor:not-allowed; }
+  .sent-msg{ font-size:14.5px; line-height:1.65; border-radius:10px; }
+  .sent-msg.good, .sent-msg.bad{ margin-top:14px; padding:10px 12px; }
+  .sent-msg.good{ background:var(--success-soft); } .sent-msg.bad{ background:var(--gold-soft); }
+  .sent-actions{ margin-top:16px; }
+  .sent-notes{ list-style:none; margin:0; padding:0; }
+  .sent-notes li{ display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:12px; padding:9px 0; border-bottom:1px solid var(--border); font-size:14px; line-height:1.6; }
+  .sent-notes b{ text-decoration:underline; text-decoration-color:var(--rc); text-decoration-thickness:3px; text-underline-offset:4px; }
   .p5-filter-banner{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; background:var(--accent-soft); border-radius:10px; padding:8px 12px; margin-bottom:12px; font-size:13.5px; }
   .p5-filter-banner span{ margin-right:auto; font-weight:600; }
 
@@ -778,6 +808,7 @@ try{ var t = localStorage.getItem("toeic-theme"); if(t === "light" || t === "dar
     </div>
   </div>
   <div class="toast" id="toast" role="status"></div>
+  <div class="sent-live" id="sentLive" role="status"></div>
 
   <div class="subtabs" id="categoryTabs" role="tablist" style="margin-bottom:10px;">
     <button class="subtab" data-cat="today" role="tab" aria-selected="true">今日</button>
@@ -810,6 +841,7 @@ try{ var t = localStorage.getItem("toeic-theme"); if(t === "light" || t === "dar
   <div class="tabs" role="tablist" data-cat-group="teach" style="display:none;">
     <button class="tab" data-mode="gdaily" role="tab" aria-selected="false">✏️ 每日文法</button>
     <button class="tab" data-mode="lesson" role="tab" aria-selected="false">📘 文法課程</button>
+    <button class="tab" data-mode="sentence" role="tab" aria-selected="false">🧩 句子分析</button>
   </div>
 
   <div class="controls" id="vocabControls">
@@ -1079,6 +1111,17 @@ let grammarLessons = [];
 let lessonStage = "picker"; // "picker" | "lesson"
 let currentLessonCat = null;
 let lessonAnswers = {}; // quick-check answers for this visit only, keyed "<category>:<index>"
+
+/* 句子分析：把句子拆成主詞、動詞、受詞／補語、修飾語、連接詞。sentTry 只記目前這一句的作答。 */
+let sentLevels = [];
+let sentLevelId = null;      // null = level list
+let sentIdx = 0;
+let sentView = "show";       // "show" 看拆解 | "try" 自己拆
+let sentCore = false;        // 只看主幹
+let sentSel = null;          // chunk picked in 自己拆, waiting for a role
+let sentTry = {};            // {chunkIdx: {wrong, done}}
+let sentMsg = null;          // {ok, text}
+let sentProgress = {};       // {sentenceId: "correct"|"done"}, this browser only
 const LESSON_ORDER = ["noun_form","adjective_adverb","verb_form","subject_verb_agreement","pronoun",
   "preposition","conjunction_connector","relative_clause","comparison","word_choice"];
 let p6Order = []; let p6Idx = 0; let p6Selected = {}; let p6Checked = false;
@@ -1911,6 +1954,7 @@ document.querySelectorAll(".tab").forEach(btn=>{
     if(mode === "theme") themeStage = "picker";
     if(mode === "phrase") phraseStage = "picker";
     if(mode === "lesson") lessonStage = "picker";
+    if(mode === "sentence"){ sentLevelId = null; sentTry = {}; sentSel = null; sentMsg = null; }
     if(mode === "gdaily") gdStage = "home";
     if(mode === "speak") speakStage = "picker";
     if(mode === "spelling") rebuildSpellingOrder();
@@ -1930,7 +1974,7 @@ const MODE_TO_CATEGORY = {
   card:"vocab", list:"vocab", theme:"vocab", phrase:"vocab", spelling:"vocab", saved:"vocab",
   quiz:"toeic", toeic_hub:"toeic", listening:"toeic", grammar:"toeic", reading:"toeic",
   daily:"reading", story:"reading",
-  lesson:"teach", gdaily:"teach", today:"today", tsession:"today", speak:"vocab"
+  lesson:"teach", gdaily:"teach", sentence:"teach", today:"today", tsession:"today", speak:"vocab"
 };
 function showCategory(cat){
   document.querySelectorAll(".tabs[data-cat-group]").forEach(el=>{
@@ -3661,6 +3705,7 @@ function renderStage(){
   else if(mode === "theme") renderThemeMode(container);
   else if(mode === "phrase") renderPhraseMode(container);
   else if(mode === "lesson") renderLessonMode(container);
+  else if(mode === "sentence") renderSentenceMode(container);
   else if(mode === "gdaily") renderGdailyMode(container);
   else if(mode === "today") renderTodayMode(container);
   else if(mode === "speak") renderSpeakMode(container);
@@ -4282,6 +4327,160 @@ function renderLessonMode(container){
   document.getElementById("lessonPracticeBtn")?.addEventListener("click", ()=> practiceGrammarCategory(l.category));
   document.getElementById("lessonPrevBtn")?.addEventListener("click", ()=>{ if(prevCat){ goToLesson(prevCat); window.scrollTo(0,0); } });
   document.getElementById("lessonNextBtn")?.addEventListener("click", ()=>{ if(nextCat){ goToLesson(nextCat); window.scrollTo(0,0); } });
+}
+
+/* ---------- 句子分析: level list -> one sentence at a time, either 看拆解 (chunks already coloured by role)
+   or 自己拆 (the learner labels each chunk). Data: sentence_analysis.json ---------- */
+const SENT_ROLES = {
+  S:{ zh:"主詞", hint:"主詞是動詞在說的那個人或事物，而且不會用介系詞開頭。" },
+  V:{ zh:"動詞", hint:"動詞說明主詞做了什麼或是什麼。修飾名詞的 who / that 子句、或名詞後面的 -ing / -ed 片語，裡面的動詞不算主要動詞。" },
+  O:{ zh:"受詞／補語", hint:"受詞／補語接在動詞後面，回答「什麼、誰」或說明主詞的狀態。介系詞開頭的通常不是。" },
+  M:{ zh:"修飾語", hint:"修飾語拿掉後，句子仍然完整，例如地點、時間、關係子句。這塊拿掉後還完整嗎？" },
+  J:{ zh:"連接詞", hint:"連接詞負責把兩個子句接起來，例如 although、if、and。" }
+};
+function goSentence(idx){
+  if(canSpeak) speechSynthesis.cancel();
+  sentIdx = idx; sentSel = null; sentMsg = null; sentTry = {}; sentCore = false;
+  document.getElementById("sentLive").textContent = "";
+  const was = document.activeElement, view = was?.dataset?.view;
+  const again = view ? `[data-view="${view}"]` : was?.id?.startsWith("sent") ? "#" + was.id : null;
+  renderStage();                                  // rebuilds the buttons, so put keyboard focus back
+  const stage = document.getElementById("stage");
+  ((again && stage.querySelector(again + ":not(:disabled)")) || stage.querySelector("button"))?.focus({preventScroll:true});
+}
+function sentChunkHtml(c, i, trying){
+  const known = !trying || sentTry[i]?.done;
+  if(!trying) return `<div class="sent-chunk r-${c.role}"><span class="sent-role">${SENT_ROLES[c.role].zh}</span><span class="sent-en">${wrapWords(escHtml(c.text))}</span></div>`;
+  return `<button class="sent-chunk ${known ? "r-"+c.role : "r-none"}" data-chunk="${i}" aria-pressed="${sentSel===i}" ${known?"disabled":""}>
+    <span class="sent-role">${known ? SENT_ROLES[c.role].zh : "？"}</span><span class="sent-en">${escHtml(c.text)}</span></button>`;
+}
+function sentNotesHtml(chunks){
+  return `<ul class="sent-notes">${chunks.map(c=>`<li class="r-${c.role}"><b>${escHtml(c.text)}</b><span>${SENT_ROLES[c.role].zh}：${escHtml(c.note_zh)}</span></li>`).join("")}</ul>`;
+}
+function sentAnswer(s, role){
+  if(sentSel === null) return;
+  const i = sentSel, c = s.chunks[i], t = sentTry[i] || (sentTry[i] = { wrong:0, done:false });
+  if(role === c.role){
+    t.done = true; sentSel = null;
+    sentMsg = { ok:true, text:`「${c.text}」是${SENT_ROLES[c.role].zh}。${c.note_zh}` };
+  }else if(++t.wrong >= 2){
+    t.done = true; sentSel = null;
+    sentMsg = { ok:false, text:`「${c.text}」是${SENT_ROLES[c.role].zh}。${c.note_zh}` };
+  }else{
+    sentMsg = { ok:false, text:`「${c.text}」不是${SENT_ROLES[role].zh}，再試一次。${SENT_ROLES[role].hint}` };
+  }
+  if(s.chunks.every((_,k)=>sentTry[k]?.done)){
+    const clean = s.chunks.every((_,k)=>!sentTry[k].wrong);
+    if(sentProgress[s.id] !== "correct") sentProgress[s.id] = clean ? "correct" : "done";
+    saveJSON("toeic-sentence-analysis", sentProgress);
+    markActive();
+  }
+  renderStage();
+}
+function renderSentenceMode(container){
+  if(sentLevels.length === 0){
+    container.innerHTML = `<div class="empty-state">句子分析載入中。如果一直沒出現，請重新整理頁面。</div>`;
+    return;
+  }
+  const level = sentLevels.find(l=>l.id === sentLevelId);
+  if(!level){
+    container.innerHTML = `
+      <div class="hub-intro">長句看不懂，多半是找不到主詞和動詞。從短句開始，練習把句子拆開</div>
+      <div class="hub-list">${sentLevels.map((l,i)=>{
+        const done = l.sentences.filter(s=>sentProgress[s.id]).length;
+        return `<button class="hub-card" data-level="${l.id}">
+          <div class="hub-card-title">第 ${i+1} 關　${l.title_zh}</div>
+          <div class="hub-card-sub">${l.intro_zh}</div>
+          <div class="hub-card-sub" style="margin-top:6px;">自己拆：已完成 ${done} / ${l.sentences.length}</div>
+          <div class="hub-card-bar"><div class="hub-card-bar-fill" style="width:${done/l.sentences.length*100}%"></div></div>
+        </button>`;
+      }).join("")}</div>`;
+    container.querySelectorAll("[data-level]").forEach(b=> b.addEventListener("click", ()=>{
+      sentLevelId = b.dataset.level;
+      const next = sentLevels.find(l=>l.id === sentLevelId).sentences.findIndex(s=>!sentProgress[s.id]);
+      goSentence(Math.max(next, 0));
+      window.scrollTo(0,0);
+    }));
+    return;
+  }
+
+  const levelNo = sentLevels.indexOf(level) + 1;
+  const s = level.sentences[sentIdx], trying = sentView === "try";
+  const full = s.chunks.map(c=>c.text).join(" ");
+  const finished = trying && s.chunks.every((_,i)=>sentTry[i]?.done);
+  const clean = finished && s.chunks.every((_,i)=>!sentTry[i].wrong);
+  const spoken = !trying && sentCore ? s.core_en : full;
+  const isLast = sentIdx === level.sentences.length - 1;
+
+  let body;
+  if(!trying){
+    body = sentCore
+      ? `<div class="sent-core">${wrapWords(escHtml(s.core_en))}</div><p class="sent-zh">${s.core_zh}</p>`
+      : `<div class="sent-row">${s.chunks.map((c,i)=>sentChunkHtml(c,i,false)).join("")}</div><p class="sent-zh">${s.zh}</p>`;
+  }else{
+    const roles = Object.keys(SENT_ROLES).filter(r=> r !== "J" || level.sentences.some(x=>x.chunks.some(c=>c.role === "J")));
+    body = `<div class="sent-row">${s.chunks.map((c,i)=>sentChunkHtml(c,i,true)).join("")}</div>
+      ${finished ? `<p class="sent-zh">${s.zh}</p>` : `
+      <p class="sent-ask">${sentSel === null ? "先找動詞，再找主詞。點一塊開始：" : `「${escHtml(s.chunks[sentSel].text)}」是什麼？`}</p>
+      <div class="sent-roles">${roles.map(r=>`<button class="sent-pick r-${r}" data-role="${r}" ${sentSel===null?"disabled":""}>${SENT_ROLES[r].zh}</button>`).join("")}</div>`}`;
+  }
+  const msg = finished ? { ok:clean, text: clean ? "全部一次答對！" : "拆完了。剛才答錯的，看看下面的說明。" } : sentMsg;
+
+  container.innerHTML = `
+    <div class="sent-wrap">
+      <button class="icon-btn" id="sentBackBtn" style="margin-bottom:14px;">◀ 返回關卡列表</button>
+      <div class="lesson-title"><div class="lesson-title-zh">第 ${levelNo} 關　${level.title_zh}</div></div>
+      <p class="lesson-summary">${level.intro_zh}</p>
+      <div class="sent-bar">
+        <div class="sent-toggle">
+          <button data-view="show" aria-pressed="${!trying}">看拆解</button>
+          <button data-view="try" aria-pressed="${trying}">自己拆</button>
+        </div>
+        <span class="sent-count">${sentIdx+1} / ${level.sentences.length}${sentProgress[s.id] ? "　✅ 練過" : ""}</span>
+      </div>
+      <div class="lesson-sec">
+        ${body}
+        <div class="sent-msg ${msg ? (msg.ok ? "good" : "bad") : ""}">${trying && msg ? (msg.ok ? "✅ " : "💡 ") + escHtml(msg.text) : ""}</div>
+        <div class="sent-actions">
+          ${trying ? "" : `<button class="icon-btn" id="sentCoreBtn">${sentCore ? "看完整句子" : "只看主幹"}</button>`}
+          <button class="icon-btn" id="sentSpeakBtn" ${canSpeak?"":"disabled"}>🔊 念句子</button>
+          <button class="icon-btn" id="sentSlowBtn" ${canSpeak?"":"disabled"}>🐢 慢慢念</button>
+          ${finished ? `<button class="icon-btn" id="sentRetryBtn">再拆一次</button>` : ""}
+        </div>
+      </div>
+      ${!trying || finished ? `<div class="lesson-label">為什麼這樣拆</div>${sentNotesHtml(s.chunks)}` : ""}
+      <div class="card-nav-row">
+        <button class="icon-btn" id="sentPrevBtn" ${sentIdx===0?"disabled":""}>◀ 上一句</button>
+        <button class="icon-btn" id="sentNextBtn">${isLast ? "完成，回關卡列表" : "下一句 ▶"}</button>
+      </div>
+    </div>`;
+
+  document.getElementById("sentLive").textContent = trying && msg ? msg.text : "";   // stays in the page, so screen readers announce it
+
+  const toList = ()=>{ sentLevelId = null; goSentence(0); window.scrollTo(0,0); };
+  const on = (id, fn)=> document.getElementById(id)?.addEventListener("click", fn);
+  on("sentBackBtn", toList);
+  on("sentCoreBtn", ()=>{ sentCore = !sentCore; renderStage(); document.getElementById("sentCoreBtn").focus(); });
+  on("sentSpeakBtn", ()=> speak(spoken));
+  on("sentSlowBtn", ()=> speak(spoken, 0.55));
+  on("sentRetryBtn", ()=> goSentence(sentIdx));
+  on("sentPrevBtn", ()=> goSentence(sentIdx-1));
+  on("sentNextBtn", ()=> isLast ? toList() : goSentence(sentIdx+1));
+  container.querySelectorAll("[data-view]").forEach(b=> b.addEventListener("click", ()=>{
+    if(sentView === b.dataset.view) return;
+    sentView = b.dataset.view;
+    goSentence(sentIdx);
+  }));
+  container.querySelectorAll("[data-chunk]").forEach(b=> b.addEventListener("click", ()=>{
+    sentSel = Number(b.dataset.chunk); sentMsg = null;
+    renderStage();
+    container.querySelector(".sent-pick").focus({preventScroll:true});   // keyboard users go straight on to the roles
+  }));
+  container.querySelectorAll("[data-role]").forEach(b=> b.addEventListener("click", ()=>{
+    sentAnswer(s, b.dataset.role);
+    (container.querySelector(sentSel === null ? "[data-chunk]:not(:disabled)" : `[data-role="${b.dataset.role}"]`)
+      || document.getElementById("sentNextBtn")).focus({preventScroll:true});
+  }));
 }
 
 /* ---------- TOEIC hub: generations -> parts -> existing practice UI ---------- */
@@ -5052,6 +5251,11 @@ async function loadGrammarLessons(){
   grammarLessons = await loadJSONData("grammar_lessons.json", []);
   if(mode === "lesson") renderStage();
 }
+async function loadSentenceAnalysis(){
+  sentProgress = loadJSON("toeic-sentence-analysis");
+  sentLevels = await loadJSONData("sentence_analysis.json", []);
+  if(mode === "sentence") renderStage();
+}
 async function loadDailyReading(){
   /* Articles are written ahead of time with their release date; the site only reveals the ones whose
      date has arrived. That makes "one new article a day" happen on its own at the viewer's local
@@ -5120,6 +5324,7 @@ loadP4();
 loadThemeVocab();
 loadPhraseBank();
 loadGrammarLessons();
+loadSentenceAnalysis();
 loadGrammarDaily();
 loadSpeakSentences();
 loadWordDetails();
