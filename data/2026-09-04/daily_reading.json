@@ -7280,5 +7280,3666 @@
         "explanation_zh": "員工欄位顯示物品已找到並存放在 C 門服務處，領取須出示附照片的身分證件，而他希望親自領取，因此答案是 (D)。"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Delay in Glaze Shipment to Kilnworks Studio",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Priya Natarajan <pnatarajan@ambercrestceramics.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Owen Larkby <owen@kilnworksstudio.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "November 29"
+          },
+          {
+            "label": "Subject:",
+            "value": "Order #CS-4471"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Larkby,",
+          "Thank you for your recent order of twelve jars of Ocean Mist glaze and four bags of white stoneware clay. I am writing to let you know that the glaze portion of your order will be delayed. Our supplier of a key mineral used in the Ocean Mist color has had production problems, and we do not expect to receive new materials until December 10. The clay is in stock and was shipped this morning; it should reach your studio by Wednesday.",
+          "I understand that you planned to use the glaze for your holiday pottery classes. If you cannot wait, we can offer you Harbor Blue, a very similar glaze that is available now. It costs $2 less per jar, and we would refund the difference to your credit card. Alternatively, you may cancel the glaze portion of the order at no charge.",
+          "Please reply to this e-mail by Tuesday to tell me which option you prefer. If I do not hear from you, we will send the Ocean Mist glaze as soon as it arrives.",
+          "Sincerely,",
+          "Priya Natarajan, Customer Accounts, Amber Crest Ceramic Supply"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why was the e-mail written?",
+        "question_zh": "這封電子郵件的目的是什麼？",
+        "options": [
+          "To confirm a payment",
+          "To announce a new product line",
+          "To report a delay in an order",
+          "To schedule a pottery class"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "Natarajan 女士來信告知 Larkby 先生訂購的釉料因原料供應問題而延後出貨，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about the clay?",
+        "question_zh": "關於黏土，文中提到什麼？",
+        "options": [
+          "It has already been sent.",
+          "It is currently out of stock.",
+          "It costs more than expected.",
+          "It will arrive on December 10."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信中提到黏土有現貨，且已於當天早上寄出，週三前會送達，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is suggested about Harbor Blue glaze?",
+        "question_zh": "關於 Harbor Blue 釉料，文中暗示什麼？",
+        "options": [
+          "It must be ordered in large amounts.",
+          "It will be available in December.",
+          "It is popular with beginners.",
+          "It is less expensive than Ocean Mist."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "信中說 Harbor Blue 每罐便宜 2 美元，並會退還差額，表示它比 Ocean Mist 便宜，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will happen if Mr. Larkby does not respond by Tuesday?",
+        "question_zh": "如果 Larkby 先生在週二前沒有回覆，會發生什麼事？",
+        "options": [
+          "His entire order will be canceled.",
+          "The original glaze will be shipped when available.",
+          "He will receive Harbor Blue glaze instead.",
+          "He will be charged a cancellation fee."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "信末說明若沒有收到回覆，Ocean Mist 釉料一到貨就會寄出，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Harmonia Piano Care – Winter Tuning Special",
+        "meta": [],
+        "paragraphs": [
+          "Has your piano started to sound a little off? Changes in temperature and humidity during the colder months can cause even a well-made instrument to go out of tune. Let the certified technicians at Harmonia Piano Care bring it back to its best sound before your holiday gatherings.",
+          "From December 1 to January 15, a standard tuning is just $95, a savings of $30 off our regular price. Every visit includes a free inspection of the keys, hammers, and pedals, along with a written report describing any repairs your piano may need. Customers who book a tuning during the promotion will also receive 15 percent off any repair work completed before the end of February.",
+          "We serve homes, schools, churches, and concert halls throughout the Linfield and Ross Valley areas. Appointments are available Monday through Saturday, and evening visits can be arranged for an additional $20.",
+          "To book, call 555-0187 or visit www.harmoniapianocare.com. Customers booking online must provide the brand and approximate age of their piano. Founded in 1998, Harmonia Piano Care has looked after more than 12,000 pianos."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "這則廣告在宣傳什麼？",
+        "options": [
+          "A music school",
+          "A discounted piano service",
+          "A sale on new pianos",
+          "A holiday concert"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告宣傳 Harmonia Piano Care 冬季期間的鋼琴調音優惠，因此答案是 (B)。"
+      },
+      {
+        "question_en": "According to the advertisement, why might a piano need tuning in winter?",
+        "question_zh": "根據廣告，為什麼鋼琴在冬天可能需要調音？",
+        "options": [
+          "It is played more often during the holidays.",
+          "Its pedals wear out quickly.",
+          "It is often moved to a new room.",
+          "It is affected by changes in temperature and humidity."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "廣告開頭提到較冷月份的溫度與濕度變化會讓鋼琴走音，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is offered to customers who book during the promotion?",
+        "question_zh": "在優惠期間預約的顧客可獲得什麼？",
+        "options": [
+          "A free piano bench",
+          "Free evening appointments",
+          "A discount on repairs",
+          "A one-year warranty"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告說明優惠期間預約調音的顧客，在二月底前完成的維修可享 85 折，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What must customers who book online provide?",
+        "question_zh": "線上預約的顧客必須提供什麼？",
+        "options": [
+          "The brand and age of their piano",
+          "A photo of their piano",
+          "A deposit of $20",
+          "The name of a preferred technician"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告最後提到線上預約必須提供鋼琴的品牌與大約年份，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Tenants: Elevator Modernization at Brindle Tower",
+        "meta": [],
+        "paragraphs": [
+          "Beginning Monday, December 7, Brindle Tower will start a project to modernize its four passenger elevators. The work, which will be carried out by Vertex Lift Systems, will replace the motors, control panels, and door equipment that have been in use since the building opened in 1994. The upgraded elevators will be faster, quieter, and more energy efficient.",
+          "The elevators will be upgraded one at a time, so three elevators will remain in service throughout the project. Each elevator is expected to be out of service for about three weeks, and the entire project should be completed by the end of March. During this period, tenants may experience longer waiting times, particularly between 8:30 and 9:30 A.M.",
+          "To reduce crowding, we encourage tenants on the second and third floors to use the stairs whenever possible. The freight elevator at the rear of the building will remain available for deliveries, but it must be reserved at least 24 hours in advance through the management office.",
+          "We apologize for any inconvenience. Questions may be directed to Dana Whitfield, Building Manager, at extension 210."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the notice?",
+        "question_zh": "這則公告的目的是什麼？",
+        "options": [
+          "To introduce a new building manager",
+          "To announce a change in office hours",
+          "To inform tenants about elevator upgrades",
+          "To request help with a building survey"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "公告通知租戶 Brindle Tower 將從 12 月 7 日起進行客梯現代化工程，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about Brindle Tower?",
+        "question_zh": "關於 Brindle Tower，文中提到什麼？",
+        "options": [
+          "It opened in 1994.",
+          "It has five passenger elevators.",
+          "It will close in March.",
+          "It was built by Vertex Lift Systems."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "公告提到電梯設備自 1994 年大樓啟用以來一直使用至今，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How long will the entire project most likely take?",
+        "question_zh": "整個工程最可能需要多久？",
+        "options": [
+          "About one week",
+          "About three weeks",
+          "About two months",
+          "About four months"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "工程從 12 月 7 日開始，預計 3 月底完成，約需四個月；三週是每部電梯停用的時間，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What are some tenants asked to do?",
+        "question_zh": "部分租戶被要求做什麼？",
+        "options": [
+          "Reserve the freight elevator every day",
+          "Use the stairs when possible",
+          "Arrive at work before 8:30 A.M.",
+          "Call the management office each morning"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告鼓勵二樓與三樓的租戶盡量走樓梯以減少擁擠，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "double",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Thornbury Dive Center – Open Water Course Enrollment Form",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "November 30"
+          }
+        ],
+        "paragraphs": [
+          "Name: Marisol Ventura. Phone: 555-0163. E-mail: mventura@lumenpost.com",
+          "Course selected: Open Water Diver Certification (4 classroom sessions, 3 pool sessions, 2 ocean dives). Fee: $420, which includes equipment rental and course materials.",
+          "Preferred schedule: Weekend Group (Saturdays, December 12 – January 9). I am unable to attend weekday classes because of my work schedule.",
+          "Swimming experience: I swim at my local gym about twice a week. I have gone snorkeling several times but have never used scuba equipment.",
+          "Health statement: I have no medical conditions that would prevent me from diving. I understand that a doctor's signature is required if I answer \"yes\" to any question on the attached medical questionnaire.",
+          "Payment: A deposit of $100 is due at registration. Deposit paid by credit card."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Your Open Water Course Enrollment",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Gareth Pryce <gpryce@thornburydive.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Marisol Ventura <mventura@lumenpost.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 2"
+          },
+          {
+            "label": "Subject:",
+            "value": "Course enrollment"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Ventura,",
+          "Thank you for enrolling in our Open Water Diver course. Unfortunately, the weekend group you selected filled up shortly before your form arrived. However, we have just added a second weekend group that will meet on Sundays from December 13 to January 10. The instructor, Leah Comstock, has more than fifteen years of teaching experience.",
+          "If the Sunday group suits you, no further action is needed; your deposit will be applied to that course. If you would prefer a full refund instead, please let me know by December 6.",
+          "Also, please remember to bring a swimsuit, a towel, and a copy of your completed medical questionnaire to the first pool session. Our classroom is on the second floor, above our retail shop on Wharf Street.",
+          "Best regards,",
+          "Gareth Pryce, Course Coordinator, Thornbury Dive Center"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What does Ms. Ventura indicate on the form?",
+        "question_zh": "Ventura 女士在表單上表示了什麼？",
+        "options": [
+          "She has used scuba equipment before.",
+          "She cannot attend classes on weekdays.",
+          "She works at a gym.",
+          "She has a medical condition."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "她在偏好時段欄位寫明因工作關係無法參加平日課程，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is included in the course fee?",
+        "question_zh": "課程費用包含什麼？",
+        "options": [
+          "A swimsuit and a towel",
+          "A medical examination",
+          "Equipment rental",
+          "A boat trip after the course"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表單寫明 420 美元的費用包含裝備租借與課程教材，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much did Ms. Ventura pay when she registered?",
+        "question_zh": "Ventura 女士報名時支付了多少錢？",
+        "options": [
+          "$100",
+          "$320",
+          "$420",
+          "$520"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表單付款欄說明報名時須付 100 美元訂金，且她已用信用卡支付，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why did Mr. Pryce write to Ms. Ventura?",
+        "question_zh": "Pryce 先生為什麼寫信給 Ventura 女士？",
+        "options": [
+          "To request her medical records",
+          "To announce a price increase",
+          "To introduce a new store location",
+          "To explain that her chosen group is full"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Pryce 先生在信中說明她選擇的週末班在表單送達前就已額滿，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about the new group?",
+        "question_zh": "關於新增的班級，文中暗示什麼？",
+        "options": [
+          "It meets on a different day from the one Ms. Ventura requested.",
+          "It costs more than the original group.",
+          "It begins in January.",
+          "It is taught by Mr. Pryce."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她在表單上選的是週六班，而新開的班是在週日上課，兩者日子不同，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What should Ms. Ventura bring to the first pool session?",
+        "question_zh": "Ventura 女士第一次泳池課應攜帶什麼？",
+        "options": [
+          "Her credit card",
+          "A copy of the enrollment form",
+          "A completed medical questionnaire",
+          "Her own diving equipment"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "信中提醒她第一堂泳池課要帶泳衣、毛巾和填好的健康問卷影本，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Sorrel Ridge Winery – Wholesale Account Application",
+        "meta": [
+          {
+            "label": "Application Date:",
+            "value": "December 3"
+          },
+          {
+            "label": "Account Type:",
+            "value": "Restaurant"
+          }
+        ],
+        "paragraphs": [
+          "Business name: The Copper Lantern Bistro. Contact person: Hugo Delacroix, General Manager. Address: 48 Market Lane, Elmsford. Phone: 555-0129.",
+          "Business license number: EL-77304. (A copy of the license must be attached to this application. Applications without a license copy cannot be processed.)",
+          "Estimated monthly order: 10–15 cases. Wines of interest: Sorrel Ridge Reserve Red, Valley Sparkling, and the seasonal dessert wine.",
+          "Delivery preference: Weekly delivery on Thursday mornings before 11:00 A.M., as our kitchen staff begin preparing for dinner service at noon.",
+          "Additional comments: We are opening a second location in Brayton in February and would like to know whether your delivery area includes that town. We would also be interested in arranging a wine-tasting training session for our servers.",
+          "Wholesale accounts receive a 20 percent discount on listed prices. Orders of 20 cases or more per month qualify for free delivery. A sales representative will contact you within five business days of receiving your application."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Who most likely is Mr. Delacroix?",
+        "question_zh": "Delacroix 先生最可能是誰？",
+        "options": [
+          "A winemaker",
+          "A restaurant manager",
+          "A delivery driver",
+          "A sales representative"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "表單上的聯絡人是 The Copper Lantern Bistro 的總經理 Hugo Delacroix，帳戶類型為餐廳，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What must be submitted with the application?",
+        "question_zh": "申請時必須附上什麼？",
+        "options": [
+          "A copy of a business license",
+          "A list of menu items",
+          "A signed contract",
+          "A payment deposit"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表單註明必須附上營業執照影本，否則無法受理，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Mr. Delacroix request morning deliveries?",
+        "question_zh": "Delacroix 先生為什麼要求早上送貨？",
+        "options": [
+          "The restaurant closes in the afternoon.",
+          "Traffic is lighter in the morning.",
+          "His kitchen staff start preparing meals at noon.",
+          "He is available only on Thursdays."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "他說明廚房員工中午就開始準備晚餐，所以希望週四上午 11 點前送達，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is suggested about The Copper Lantern Bistro's orders?",
+        "question_zh": "關於 The Copper Lantern Bistro 的訂單，文中暗示什麼？",
+        "options": [
+          "They will include only red wine.",
+          "They will be delivered to Brayton.",
+          "They will begin in February.",
+          "They are below the amount needed for free delivery."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "餐廳預估每月訂購 10 到 15 箱，而每月 20 箱以上才享免運，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Velvetine Upholstery – Give Your Furniture a Second Life",
+        "meta": [],
+        "paragraphs": [
+          "Why replace a favorite sofa or armchair when you can make it look brand-new? At Velvetine Upholstery, our skilled craftspeople repair worn frames, replace tired cushions, and cover your furniture in the fabric of your choice. We work with homes, offices, hotels, and restaurants.",
+          "Choose from more than 400 fabrics, including stain-resistant materials that are ideal for families with children or pets. Not sure what will match your room? Our design consultant will visit your home free of charge with fabric samples and help you make the right choice.",
+          "This month only, customers who reupholster two or more pieces will receive free pickup and delivery, normally a $75 value. Most projects are completed within three weeks.",
+          "Visit our showroom at 212 Calder Street, open Tuesday through Saturday, 10:00 A.M. to 6:00 P.M., or call 555-0194 to request a free estimate. Please note that estimates for antique furniture require an in-person inspection at our workshop."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What service does Velvetine Upholstery provide?",
+        "question_zh": "Velvetine Upholstery 提供什麼服務？",
+        "options": [
+          "Interior painting",
+          "Carpet cleaning",
+          "Furniture rental",
+          "Restoring and re-covering furniture"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "廣告說明他們修理框架、更換坐墊，並以顧客選擇的布料重新包覆家具，因此答案是 (D)。"
+      },
+      {
+        "question_en": "According to the advertisement, why might customers choose stain-resistant fabric?",
+        "question_zh": "根據廣告，顧客為什麼可能選擇防污布料？",
+        "options": [
+          "It is cheaper than other fabrics.",
+          "It suits households with pets or children.",
+          "It is available in more colors.",
+          "It can be delivered faster."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告提到防污布料很適合有小孩或寵物的家庭，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is offered free for a limited time?",
+        "question_zh": "限時免費提供的是什麼？",
+        "options": [
+          "Pickup and delivery for orders of two or more pieces",
+          "Fabric samples sent by mail",
+          "An extra cushion",
+          "Repairs to antique furniture"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告說本月重新包覆兩件以上家具的顧客可享免費收送，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is required for an estimate on antique furniture?",
+        "question_zh": "古董家具估價需要什麼？",
+        "options": [
+          "A $75 fee",
+          "An appointment on a Saturday",
+          "An inspection at the workshop",
+          "A photograph sent by e-mail"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告最後註明古董家具的估價必須到工作室親自檢查，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Mural Grant Award from the Eastmoor Arts Council",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 5"
+          },
+          {
+            "label": "To:",
+            "value": "Ms. Tova Lindqvist, Lindqvist Studio, 17 Ferris Road, Eastmoor"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Lindqvist,",
+          "On behalf of the Eastmoor Arts Council, I am pleased to inform you that your proposal for a mural on the north wall of the Eastmoor Bus Terminal has been selected for this year's Public Art Grant. The selection committee was particularly impressed by your design, which celebrates the town's history as a center of wool production, and by your plan to invite local high school students to help paint part of the mural.",
+          "The grant totals $18,000. Half of this amount will be paid when you sign the enclosed agreement, and the remainder will be paid once the mural is completed and approved by the council. Please note that all paint and materials must be chosen from the approved list attached to the agreement, as the mural will be exposed to strong sunlight and harsh winter weather.",
+          "Please sign and return the agreement by December 18. Work may begin as early as April 1, and the mural must be finished by the end of August.",
+          "Congratulations once again. We look forward to working with you.",
+          "Sincerely,",
+          "Raymond Okafor, Director, Eastmoor Arts Council"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why was the letter written?",
+        "question_zh": "這封信的目的是什麼？",
+        "options": [
+          "To request a design proposal",
+          "To announce that a proposal was accepted",
+          "To invite an artist to an exhibition",
+          "To report damage to a mural"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Okafor 先生通知 Lindqvist 女士，她的壁畫提案獲選為今年的公共藝術補助，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does the mural design feature?",
+        "question_zh": "壁畫的設計以什麼為主題？",
+        "options": [
+          "The town's past as a wool-producing center",
+          "Portraits of local students",
+          "The history of the bus terminal",
+          "Scenes of winter weather"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信中提到她的設計頌揚該鎮作為羊毛生產中心的歷史，因此答案是 (A)。"
+      },
+      {
+        "question_en": "When will Ms. Lindqvist receive the second half of the grant?",
+        "question_zh": "Lindqvist 女士何時會收到另一半的補助款？",
+        "options": [
+          "When she signs the agreement",
+          "On April 1",
+          "By December 18",
+          "After the completed mural is approved"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "信中說明一半款項在簽約時支付，其餘在壁畫完成並經議會核准後支付，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why must materials be chosen from an approved list?",
+        "question_zh": "為什麼材料必須從核准清單中挑選？",
+        "options": [
+          "To keep costs low",
+          "To support local businesses",
+          "Because the mural will face harsh weather conditions",
+          "Because students will use them"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "信中解釋壁畫會暴露在強烈日照與嚴寒的冬季天候中，所以材料必須來自核准清單，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Orchard Lane Bakery – Order Your New Year Gift Boxes",
+        "meta": [],
+        "paragraphs": [
+          "Ring in the new year with something sweet. Orchard Lane Bakery is now taking orders for its limited New Year Gift Boxes, each packed by hand with almond cookies, dried fig bread, and our popular honey walnut cake.",
+          "Choose the Classic Box ($28) or the Family Box ($45), which adds a jar of homemade apple butter. Every box comes with a blank card so that you can write a personal message.",
+          "Orders must be placed by December 28. Boxes may be picked up at our shop on Linden Street from December 30, or delivered anywhere within the city for a $6 fee. Delivery is free for orders of five or more boxes.",
+          "All of our treats are baked fresh each morning using eggs and honey from farms in the region. Because no preservatives are added, we suggest enjoying the cakes within a week of receiving them. A list of ingredients, including nuts and other common allergens, is printed on the bottom of every box, and our staff will be glad to answer questions at the counter.",
+          "Businesses ordering twenty or more boxes may have their company logo printed on the ribbon at no extra cost. Please allow two additional days for this service. To order, visit our shop or call 555-0162."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "廣告宣傳的是什麼？",
+        "options": [
+          "A catering service for parties",
+          "Holiday gift boxes of baked goods",
+          "A baking class for families",
+          "The opening of a new bakery"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告第一段說麵包店正在接受限量新年禮盒的訂單，內含手工裝盒的糕點，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does the Family Box include that the Classic Box does not?",
+        "question_zh": "Family Box 比 Classic Box 多了什麼？",
+        "options": [
+          "A honey walnut cake",
+          "A bag of almond cookies",
+          "A greeting card",
+          "A jar of apple butter"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段說明 Family Box 另外附上一罐自製蘋果奶油，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How can a customer get free delivery?",
+        "question_zh": "顧客如何享有免費配送？",
+        "options": [
+          "By living on Linden Street",
+          "By ordering at least five boxes",
+          "By ordering before December 25",
+          "By ordering by telephone"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段指出訂購五盒以上即可免運費，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is suggested about ribbons printed with a company logo?",
+        "question_zh": "關於印有公司標誌的緞帶，文中暗示什麼？",
+        "options": [
+          "They cost an extra $6.",
+          "Orders with them take longer to prepare.",
+          "They must be picked up at the shop.",
+          "They are available only for the Classic Box."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一段請客戶為此服務多預留兩天，可見這類訂單需要較長的準備時間，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Year-End Inventory Count at Greyfield Hardware",
+        "meta": [],
+        "paragraphs": [
+          "Greyfield Hardware will carry out its annual inventory count on Tuesday, December 29. To allow our staff to complete the work accurately, the store will close to the public at 1:00 P.M. that day.",
+          "Online orders placed on December 29 will still be accepted, but they will not be processed until the following morning. Customers who have items waiting at the pickup counter are asked to collect them before noon on the 29th or wait until December 30.",
+          "The key-cutting and paint-mixing counters will close one hour earlier than the rest of the store. The equipment rental desk will not be open at all on the day of the count; rentals due on that date may be returned on the 30th without a late charge.",
+          "During the count, please do not be surprised to find some aisles temporarily blocked by ladders and carts. If you need help locating an item in the days before December 29, ask any employee wearing a green apron. Special orders that arrive during the week will be held for fourteen days, and we will notify you by text message when they are ready.",
+          "Regular business hours, 8:00 A.M. to 7:00 P.M., will resume on Wednesday, December 30. We apologize for any inconvenience and thank you for your continued business."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why will the store close early on December 29?",
+        "question_zh": "商店為什麼在 12 月 29 日提早打烊？",
+        "options": [
+          "To move to a new location",
+          "To repair its equipment",
+          "To hold a staff party",
+          "To count its merchandise"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段說明當天要進行年度盤點，員工需要時間正確完成，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will happen to online orders placed on December 29?",
+        "question_zh": "12 月 29 日下的線上訂單會如何處理？",
+        "options": [
+          "They will be ready by noon.",
+          "They will be processed the next morning.",
+          "They will be delivered free of charge.",
+          "They will be canceled automatically."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段指出線上訂單照常受理，但要到隔天早上才處理，因此答案是 (B)。"
+      },
+      {
+        "question_en": "At what time will the paint-mixing counter close on December 29?",
+        "question_zh": "12 月 29 日調漆櫃台幾點關閉？",
+        "options": [
+          "12:00 P.M.",
+          "1:00 P.M.",
+          "7:00 P.M.",
+          "8:00 A.M."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段說配鑰匙與調漆櫃台比全店提早一小時關閉，而全店下午一點關門，也就是中午十二點，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is indicated about equipment rentals due on December 29?",
+        "question_zh": "關於 12 月 29 日到期的租用設備，公告指出什麼？",
+        "options": [
+          "They must be returned before 1:00 P.M.",
+          "They will be charged a small fee.",
+          "They can be returned a day later without a penalty.",
+          "They should be left at the pickup counter."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段說當天到期的租賃品可於 30 日歸還且不收逾期費，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "double",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Missing Items from Banquet Linen Order",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Nadia Ferrante, Events Manager, Rosemont Inn"
+          },
+          {
+            "label": "To:",
+            "value": "orders@claraweave.com"
+          },
+          {
+            "label": "Date:",
+            "value": "December 27"
+          }
+        ],
+        "paragraphs": [
+          "Dear ClaraWeave Customer Service,",
+          "We received our linen order, number CW-5832, yesterday afternoon. The ivory tablecloths arrived in good condition, but the box contained only 40 of the 100 napkins we ordered. In addition, the napkins are light gray rather than the deep green shown on our order form.",
+          "We need the correct napkins for a New Year's Eve dinner on December 31. Could you send the full quantity in green by December 30? If green is not available in time, please let me know today so that I can choose another color.",
+          "Our dinner is fully booked, with 92 guests expected, and the dining room must be set by the afternoon of the 31st. We have ordered from your company several times and have always been pleased, so I am sure this can be resolved quickly. I have kept the packing slip in case you need it.",
+          "Thank you,\nNadia Ferrante"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Re: Missing Items from Banquet Linen Order",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Owen Tadlock, ClaraWeave"
+          },
+          {
+            "label": "To:",
+            "value": "Nadia Ferrante"
+          },
+          {
+            "label": "Date:",
+            "value": "December 27"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Ferrante,",
+          "I am very sorry for the mistake. Your order was packed at the same time as a similar one, and part of each was placed in the wrong box.",
+          "I have checked our stock, and we have all 100 green napkins. They will leave our warehouse tomorrow morning by express courier and should reach you on December 29. You do not need to return the gray napkins before then; simply give them to the courier who delivers your next order, which I see is scheduled for January 12.",
+          "To make up for the trouble, we will refund the delivery charge for this order.",
+          "I have also added a note to your account so that a second staff member will check future orders before they are sealed. If anything else is missing or incorrect when the box arrives, please call me directly at extension 214 rather than using the general e-mail address.",
+          "Sincerely,\nOwen Tadlock"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why did Ms. Ferrante send the first e-mail?",
+        "question_zh": "Ferrante 女士為什麼寄第一封郵件？",
+        "options": [
+          "To report problems with a delivery",
+          "To place a new order for tablecloths",
+          "To ask about the price of napkins",
+          "To change the date of a dinner"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她在信中說明餐巾數量短少且顏色錯誤，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How many napkins were missing from the box?",
+        "question_zh": "箱子裡少了幾條餐巾？",
+        "options": [
+          "100",
+          "60",
+          "31",
+          "40"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "訂購 100 條但只收到 40 條，短少 60 條，因此答案是 (B)。"
+      },
+      {
+        "question_en": "According to Mr. Tadlock, what caused the error?",
+        "question_zh": "據 Tadlock 先生所說，錯誤的原因是什麼？",
+        "options": [
+          "The courier delivered to the wrong address.",
+          "The order form was filled out incorrectly.",
+          "Two similar orders were mixed up during packing.",
+          "The green napkins were out of stock."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "回信第一段說她的訂單與另一筆類似訂單同時包裝，部分物品裝錯箱，因此答案是 (C)。"
+      },
+      {
+        "question_en": "When are the green napkins expected to arrive?",
+        "question_zh": "綠色餐巾預計何時送達？",
+        "options": [
+          "On January 12",
+          "One day before the date Ms. Ferrante requested",
+          "On the day of the New Year's Eve dinner",
+          "On the day the e-mails were written"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Ferrante 女士要求 12 月 30 日前送到，Tadlock 先生表示 12 月 29 日可到，早了一天，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is Ms. Ferrante asked to do with the gray napkins?",
+        "question_zh": "Ferrante 女士被要求如何處理灰色餐巾？",
+        "options": [
+          "Hand them to a courier on a later delivery",
+          "Keep them as a free gift",
+          "Mail them back before December 29",
+          "Use them at the dinner"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "Tadlock 先生請她在下次配送時交給送貨員即可，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What will ClaraWeave do to make up for the mistake?",
+        "question_zh": "ClaraWeave 會如何補償？",
+        "options": [
+          "Cancel the charge for the napkins",
+          "Return the delivery fee",
+          "Send extra tablecloths",
+          "Offer a discount on the next order"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "回信最後表示會退還這筆訂單的運費，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Ashcombe Community College – Parking Permit Renewal Form",
+        "meta": [
+          {
+            "label": "Name:",
+            "value": "Mr. Kwame Asante"
+          },
+          {
+            "label": "Position:",
+            "value": "Part-time instructor, Business Department"
+          },
+          {
+            "label": "Vehicle:",
+            "value": "Gray hatchback, plate BRT-4417"
+          },
+          {
+            "label": "Permit type:",
+            "value": "Evening (valid after 4:00 P.M.)"
+          },
+          {
+            "label": "Period:",
+            "value": "January 4 – June 25"
+          },
+          {
+            "label": "Fee:",
+            "value": "$90 (to be deducted from January paycheck)"
+          },
+          {
+            "label": "Preferred lot:",
+            "value": "Lot D, next to the library"
+          },
+          {
+            "label": "Submitted:",
+            "value": "December 28"
+          }
+        ],
+        "paragraphs": [
+          "Please complete one form for each vehicle. Evening permit holders may park in Lots B, C, or D on a first-come, first-served basis; a preferred lot is recorded for planning purposes only and is not guaranteed.",
+          "New permit stickers can be collected from the Campus Safety Office in Room 110 beginning January 4. Old stickers must be removed before the new one is attached. Staff who submit this form after December 31 should expect a delay of up to two weeks and may request a temporary paper permit in the meantime.",
+          "Permits are not transferable between employees. A vehicle displaying an expired sticker after January 15 may receive a warning, and repeated violations will result in a $25 fine. Employees who no longer need a permit partway through the period may return the sticker for a partial refund, calculated by the number of full months remaining.",
+          "Instructor's note: I will be teaching on Tuesday and Thursday evenings. I may also bring my wife's car occasionally, so I will send a separate form for it next week."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the form?",
+        "question_zh": "這份表格的用途是什麼？",
+        "options": [
+          "To report a damaged vehicle",
+          "To register for an evening course",
+          "To renew permission to park on campus",
+          "To apply for a teaching position"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表格標題為停車證更新申請表，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How will Mr. Asante pay the fee?",
+        "question_zh": "Asante 先生將如何付費？",
+        "options": [
+          "He will pay in cash in Room 110.",
+          "He will pay online on January 4.",
+          "The Business Department will pay it.",
+          "It will be taken from his salary."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Fee 欄註明將自一月薪資扣款，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is indicated about Lot D?",
+        "question_zh": "關於 D 停車場，表格指出什麼？",
+        "options": [
+          "A space there cannot be guaranteed.",
+          "It is located behind Room 110.",
+          "It is reserved for full-time staff.",
+          "It opens only after January 4."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "說明段落指出偏好停車場僅供規劃參考，不保證有位，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does Mr. Asante plan to do next week?",
+        "question_zh": "Asante 先生下週打算做什麼？",
+        "options": [
+          "Remove his old parking sticker",
+          "Change his teaching schedule",
+          "Submit a form for a second vehicle",
+          "Collect a temporary permit"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "備註中他表示偶爾會開太太的車，下週會另外送一份表格，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Brisbeck Coworking Desks – Start Your Year Focused",
+        "meta": [],
+        "paragraphs": [
+          "Tired of working at the kitchen table? Brisbeck offers bright, quiet workspaces just a two-minute walk from Fairmont Station.",
+          "Our Flex Pass ($120 per month) gives you any open desk on weekdays. The Resident Plan ($230 per month) provides your own desk, a locking cabinet, and access seven days a week. All members enjoy fast internet, unlimited coffee and tea, and twenty pages of free printing each month.",
+          "Meeting rooms can be booked through our mobile app. Residents receive five free hours per month; Flex Pass holders pay $12 per hour.",
+          "Our space was designed with concentration in mind. Phone calls are taken in soundproof booths, and the open area is kept quiet throughout the day. Each desk has an adjustable chair, a large monitor, and plenty of power outlets. On Friday afternoons, members are welcome to join an informal gathering in the kitchen to share ideas and meet people in other fields.",
+          "Join between January 2 and January 16 and your first month is half price. No long-term contract is required, and you may cancel with fifteen days' notice. Curious? Stop by any weekday to try a desk for one day at no charge."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Who is the advertisement most likely intended for?",
+        "question_zh": "這則廣告最可能以誰為對象？",
+        "options": [
+          "Students looking for housing",
+          "People who currently work from home",
+          "Companies that sell office furniture",
+          "Travelers passing through Fairmont Station"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "開頭問讀者是否厭倦在餐桌上工作，可見對象是在家工作者，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is available only to Resident Plan members at no extra cost?",
+        "question_zh": "哪一項只有 Resident Plan 會員可免費享有？",
+        "options": [
+          "Some printing",
+          "High-speed internet",
+          "Meeting room time",
+          "Coffee and tea"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段說 Resident 會員每月有五小時免費會議室，Flex Pass 持有者須付費，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How can new members receive a discount?",
+        "question_zh": "新會員如何獲得折扣？",
+        "options": [
+          "By signing a one-year contract",
+          "By joining during the first half of January",
+          "By bringing a coworker",
+          "By booking through the mobile app"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一段說明 1 月 2 日至 16 日加入，首月半價，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What are interested people invited to do?",
+        "question_zh": "有興趣的人受邀做什麼？",
+        "options": [
+          "Call for a price list",
+          "Submit a fifteen-day request",
+          "Attend an opening party",
+          "Use a desk free for a day"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一句邀請大家平日前來免費試用座位一天，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Visitors: Temporary Entrance at Pellham Botanical Garden",
+        "meta": [],
+        "paragraphs": [
+          "Beginning January 4, the Main Gate on Carver Road will be closed for approximately six weeks while workers replace the stone walkway and install a new ticket booth.",
+          "During this period, all visitors should enter through the East Gate on Mill Street. Please note that the East Gate has no parking lot. Visitors arriving by car are encouraged to use the public garage on Holloway Avenue, and those who show their garage receipt at the East Gate will receive $3 off admission.",
+          "The garden café, which normally opens onto the Main Gate plaza, will remain open and can be reached from the rose walk. The gift shop will move temporarily into the lobby of the greenhouse.",
+          "Garden hours will not change, and guided tours will continue to be offered at 11:00 A.M. on weekends, departing from the rose walk instead of the Main Gate. Visitors using wheelchairs or strollers will find that the path from the East Gate is level and freshly paved. Please watch for temporary signs and follow the directions of our volunteers.",
+          "Annual members do not need new cards. However, members who usually pick up printed event calendars at the Main Gate will find them at the greenhouse instead. We expect the work to be finished before the spring flower festival in March."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the main reason for the notice?",
+        "question_zh": "這則公告的主要目的是什麼？",
+        "options": [
+          "To announce higher ticket prices",
+          "To explain a temporary change of entrance",
+          "To recruit workers for a construction project",
+          "To invite visitors to a flower festival"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告說明正門因施工關閉，期間改由東門進出，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How can drivers get a discount on admission?",
+        "question_zh": "開車的遊客如何獲得門票折扣？",
+        "options": [
+          "By showing a receipt from a public garage",
+          "By becoming an annual member",
+          "By arriving before noon",
+          "By parking on Mill Street"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段說在東門出示停車場收據可折抵 3 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Where will the gift shop be located during the work?",
+        "question_zh": "施工期間禮品店位於何處？",
+        "options": [
+          "Inside the café",
+          "On the Main Gate plaza",
+          "In the greenhouse lobby",
+          "Next to the East Gate"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段指出禮品店暫時搬到溫室大廳，因此答案是 (C)。"
+      },
+      {
+        "question_en": "When is the construction expected to be completed?",
+        "question_zh": "工程預計何時完工？",
+        "options": [
+          "By January 4",
+          "Before an event in March",
+          "At the end of the year",
+          "After the summer season"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一句表示預計在三月春季花卉節之前完工，六週的工期也與此相符，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "double",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Bramwell Catering – Event Order Confirmation",
+        "meta": [
+          {
+            "label": "Order No.:",
+            "value": "BC-7740"
+          },
+          {
+            "label": "Client:",
+            "value": "Ms. Irene Volkov, Tessera Design Studio"
+          },
+          {
+            "label": "Event:",
+            "value": "Company kickoff luncheon"
+          },
+          {
+            "label": "Date and time:",
+            "value": "January 8, 12:00 noon"
+          },
+          {
+            "label": "Location:",
+            "value": "Studio, 3rd floor, 52 Quarry Street"
+          },
+          {
+            "label": "Guests:",
+            "value": "36"
+          },
+          {
+            "label": "Menu:",
+            "value": "Sandwich and salad buffet, including 8 vegetarian servings"
+          },
+          {
+            "label": "Total:",
+            "value": "$684 (deposit of $200 received December 30)"
+          }
+        ],
+        "paragraphs": [
+          "The balance is due on the day of the event. Changes to the number of guests may be made until January 5; after that date, the number cannot be reduced. Our staff will arrive 45 minutes before the start time to set up. Please arrange for someone to let them into the building, and reserve the freight elevator if one is required.",
+          "If you have guests with food allergies, please tell us at least three days before the event so that our kitchen can label the dishes clearly. Any food remaining after the event may be kept by the client; we will provide containers on request.",
+          "Plates and cutlery are included. Tables are not included but may be rented for $10 each."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Changes to Order BC-7740",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Irene Volkov"
+          },
+          {
+            "label": "To:",
+            "value": "Bramwell Catering"
+          },
+          {
+            "label": "Date:",
+            "value": "January 3"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I have two updates to our order. Four colleagues from our overseas office will now join us, so please increase the guest count. Two of them do not eat meat, so kindly add that number to the vegetarian servings.",
+          "Also, our building's freight elevator will be under repair on January 8. Your staff can use the passenger elevator, but the building manager asks that they sign in at the front desk first. I will be there at 11:00 to meet them.",
+          "We also find that we will need three tables. Please add them to the bill.",
+          "We are all looking forward to the lunch, as it is the first time our two offices will be together. Please send a revised confirmation when you have a moment so that I can forward it to our accounting department.",
+          "Thank you,\nIrene"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What kind of event is Ms. Volkov planning?",
+        "question_zh": "Volkov 女士籌劃的是什麼活動？",
+        "options": [
+          "A lunch to begin the company's year",
+          "A design exhibition",
+          "A dinner for overseas clients",
+          "A retirement party"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表格 Event 欄註明為公司開工午餐會，因此答案是 (A)。"
+      },
+      {
+        "question_en": "According to the form, what is true about the number of guests?",
+        "question_zh": "根據表格，關於用餐人數何者正確？",
+        "options": [
+          "It may be reduced on the day of the event.",
+          "It must be at least 36 on January 8.",
+          "It cannot be lowered after January 5.",
+          "It cannot be changed once a deposit is paid."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表格說明 1 月 5 日後人數不得減少，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How many vegetarian servings will be needed after the change?",
+        "question_zh": "變更後需要幾份素食？",
+        "options": [
+          "10",
+          "40",
+          "12",
+          "8"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "原訂 8 份素食，郵件中新增的兩位不吃肉，合計 10 份，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why should the staff use the passenger elevator?",
+        "question_zh": "員工為什麼應使用客用電梯？",
+        "options": [
+          "The passenger elevator is closer to the kitchen.",
+          "The freight elevator will be out of service.",
+          "The studio has moved to a new floor.",
+          "The building manager requires it for all visitors."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "郵件說 1 月 8 日貨梯維修中，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What time will the catering staff most likely arrive?",
+        "question_zh": "外燴人員最可能幾點抵達？",
+        "options": [
+          "12:45",
+          "12:00",
+          "11:15",
+          "10:00"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表格說員工會在開始前 45 分鐘抵達，午餐 12 點開始，故為 11:15，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much extra will Ms. Volkov pay for tables?",
+        "question_zh": "Volkov 女士需為桌子多付多少錢？",
+        "options": [
+          "$200",
+          "$10",
+          "$40",
+          "$30"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "桌子每張 10 美元，郵件表示需要三張，共 30 美元，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "memo",
+        "title": "Memo: Updated Procedure for Booking Company Vehicles",
+        "meta": [
+          {
+            "label": "To:",
+            "value": "All Sales and Field Service Staff"
+          },
+          {
+            "label": "From:",
+            "value": "Leonard Achebe, Operations Supervisor"
+          },
+          {
+            "label": "Date:",
+            "value": "January 1"
+          }
+        ],
+        "paragraphs": [
+          "Starting January 11, all company vehicles must be booked through the shared online calendar. The paper sign-out sheet at the reception desk will be removed on that date.",
+          "To reserve a vehicle, choose a time slot and enter your destination. Reservations may be made up to two weeks in advance. If your plans change, please cancel as soon as possible so that a colleague can use the car.",
+          "Keys will continue to be kept in the locked cabinet beside the reception desk. When you return a vehicle, record the mileage in the calendar and make sure the fuel tank is at least half full. Receipts for fuel should be submitted to the Accounting Department within five business days.",
+          "Anyone who has not used the shared calendar before is invited to a fifteen-minute demonstration in Meeting Room 2 on January 7 at 9:00 A.M.",
+          "The new system will help us see at a glance which cars are free and will reduce the double bookings that caused problems last autumn. Please remember that personal use of company vehicles is not permitted. Drivers are also responsible for reporting any scratches or mechanical problems to me on the same day they are noticed.",
+          "Sales staff who have already written their names on the paper sheet for dates after January 11 should re-enter those bookings online."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the memo mainly about?",
+        "question_zh": "這份備忘錄主要是關於什麼？",
+        "options": [
+          "A new policy on travel expenses",
+          "A new way to reserve company cars",
+          "A change in fuel suppliers",
+          "The purchase of additional vehicles"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一段說明 1 月 11 日起公務車必須透過線上行事曆預約，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Where are the vehicle keys kept?",
+        "question_zh": "車鑰匙放在哪裡？",
+        "options": [
+          "In Meeting Room 2",
+          "With the Operations Supervisor",
+          "In a cabinet near the reception desk",
+          "In the Accounting Department"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段指出鑰匙仍放在接待櫃台旁上鎖的櫃子，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What must employees do when returning a vehicle?",
+        "question_zh": "員工還車時必須做什麼？",
+        "options": [
+          "Give the keys to a colleague",
+          "Sign the paper sheet",
+          "Fill the fuel tank completely",
+          "Record the distance driven in the calendar"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段要求還車時在行事曆記錄里程，油量至少半滿即可，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What should some sales staff do?",
+        "question_zh": "部分業務人員應該做什麼？",
+        "options": [
+          "Submit fuel receipts to reception",
+          "Attend a demonstration on January 11",
+          "Cancel all reservations made for January",
+          "Enter their existing future bookings again online"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一段請已在紙本登記 1 月 11 日後日期的人重新在線上輸入，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "triple",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Halcyon Ridge Retreat Center – Winter Team Workshops",
+        "meta": [],
+        "paragraphs": [
+          "Give your team room to think. Halcyon Ridge Retreat Center, ninety minutes north of the city, offers winter workshop packages from January through March.",
+          "The Day Package ($65 per person) includes a private meeting room, lunch, and afternoon refreshments. The Overnight Package ($180 per person) adds dinner, breakfast, and a single room in our lakeside lodge. Both packages require a minimum of twelve participants.",
+          "Each meeting room is equipped with a projector, a whiteboard, and wireless internet. For an extra fee, our staff can lead a guided forest walk or a cooking session.",
+          "Our chefs prepare seasonal menus with produce from nearby farms, and vegetarian choices are offered at every meal. Cancellations made at least two weeks before the event will receive a full refund of the deposit.",
+          "Groups that reserve a weekday date in January receive one free place for every fifteen people booked. A shuttle from Oakridge Station is available on request."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Workshop Inquiry",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Priyanka Rao, Lumenfield Analytics"
+          },
+          {
+            "label": "To:",
+            "value": "bookings@halcyonridge.com"
+          },
+          {
+            "label": "Date:",
+            "value": "January 2"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I would like to book the Overnight Package for 30 of our staff on Wednesday, January 20. Most of us will travel by train, so we would appreciate the shuttle.",
+          "I have a question about meals: several team members cannot eat dairy products. Can your kitchen prepare suitable dishes? Also, we hope to add a cooking session on the second morning if one is available.",
+          "Last year our team held a similar event in the city, and many people said they would prefer somewhere quieter. Your center was recommended to me by a former colleague.",
+          "Regards,\nPriyanka Rao"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Re: Workshop Inquiry",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Declan Moss, Halcyon Ridge"
+          },
+          {
+            "label": "To:",
+            "value": "Priyanka Rao"
+          },
+          {
+            "label": "Date:",
+            "value": "January 3"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Rao,",
+          "January 20 is available. Our kitchen can certainly provide dairy-free meals; please send us the number needed by January 13.",
+          "Unfortunately, our cooking instructor is away on the morning of January 21. We could offer a guided forest walk at that time instead, or hold the cooking session on the afternoon of the 20th.",
+          "The shuttle will meet your group at Oakridge Station. Just let us know which train you will take.",
+          "I will send an invoice for the deposit once you confirm which activity you prefer. Our lodge rooms can be used from 3:00 P.M., but luggage may be left with us from the morning.",
+          "Best wishes,\nDeclan Moss"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the minimum number of people for either package?",
+        "question_zh": "兩種方案最少需要幾人？",
+        "options": [
+          "15",
+          "30",
+          "12",
+          "65"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告第二段說兩種方案皆須至少 12 人，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is included in the Overnight Package but not in the Day Package?",
+        "question_zh": "哪一項只有過夜方案包含？",
+        "options": [
+          "A private meeting room",
+          "Breakfast",
+          "A projector",
+          "Lunch"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段指出過夜方案另加晚餐、早餐與湖畔小屋單人房，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How many free places will Ms. Rao's group most likely receive?",
+        "question_zh": "Rao 女士的團體最可能得到幾個免費名額？",
+        "options": [
+          "15",
+          "1",
+          "2",
+          "3"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "她訂的是一月的週三且有 30 人，依廣告每預訂 15 人贈 1 名額，故為 2 名，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What does Ms. Rao ask about?",
+        "question_zh": "Rao 女士詢問什麼？",
+        "options": [
+          "How much the shuttle costs",
+          "Whether the lake is open for swimming",
+          "Whether rooms have internet access",
+          "Whether special meals can be prepared"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "她詢問廚房能否為不能吃乳製品的同事準備餐點，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does Mr. Moss ask Ms. Rao to send by January 13?",
+        "question_zh": "Moss 先生請 Rao 女士在 1 月 13 日前提供什麼？",
+        "options": [
+          "The train schedule",
+          "A list of all participants' names",
+          "A deposit for the cooking session",
+          "The number of dairy-free meals required"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "回信第一段請她在 1 月 13 日前告知所需無乳製品餐的份數，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why can a cooking session not be held on January 21 in the morning?",
+        "question_zh": "1 月 21 日上午為何無法舉行烹飪課？",
+        "options": [
+          "Another group has reserved it.",
+          "The group will already have left.",
+          "The instructor will not be there.",
+          "The kitchen will be closed for repairs."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "回信說烹飪老師當天上午不在，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What will Ms. Rao most likely do next regarding the shuttle?",
+        "question_zh": "關於接駁車，Rao 女士接下來最可能做什麼？",
+        "options": [
+          "Ask staff to drive to Oakridge instead",
+          "Cancel the request for transportation",
+          "Tell the center which train her group will take",
+          "Arrange a bus with another company"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "Moss 先生請她告知搭乘的班次，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Annual Fire Alarm Testing at Corbel Business Park",
+        "meta": [],
+        "paragraphs": [
+          "Tenants of Buildings A through D are advised that the annual test of the fire alarm system will take place on Saturday, January 9, between 8:00 A.M. and 2:00 P.M.",
+          "Alarms will sound briefly and repeatedly during this period. You do not need to leave the building when you hear them. However, if an alarm continues for more than two minutes, treat it as a real emergency and exit by the nearest stairway.",
+          "Technicians from Vigilant Fire Services will need to enter every office suite to check smoke detectors. Tenants who will not be present should leave their keys with the security desk in Building A by 5:00 P.M. on Friday, January 8. Sensitive documents should be stored out of sight.",
+          "We recommend that tenants inform visitors and clients about the test in advance, particularly those with appointments that morning. Cleaning crews and weekend staff should also be told. A written summary of the results, including any detectors that need to be replaced, will be sent to all tenants by the end of the following week.",
+          "Elevators in each building will be taken out of service for about twenty minutes while the technicians test them. Anyone with mobility needs who plans to work that day should inform the property office at extension 40."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "When will the testing take place?",
+        "question_zh": "測試何時進行？",
+        "options": [
+          "Overnight on January 8",
+          "During regular weekday hours",
+          "On Friday afternoon",
+          "On a Saturday"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段指出測試在 1 月 9 日星期六，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What should tenants do if an alarm sounds for three minutes?",
+        "question_zh": "若警報響了三分鐘，租戶應怎麼做？",
+        "options": [
+          "Leave the building by the stairs",
+          "Call extension 40 and wait",
+          "Go to the security desk in Building A",
+          "Continue working as usual"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段說警報持續超過兩分鐘應視為真實緊急狀況，走最近的樓梯離開，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why are some tenants asked to leave their keys?",
+        "question_zh": "為什麼部分租戶被要求留下鑰匙？",
+        "options": [
+          "So documents can be collected",
+          "So elevators can be operated",
+          "So the locks can be replaced",
+          "So technicians can get into their offices"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段說技師需進入每間辦公室檢查偵煙器，不在場者需寄放鑰匙，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Who is asked to contact the property office?",
+        "question_zh": "誰需要聯絡物業辦公室？",
+        "options": [
+          "Tenants who will be away on Friday",
+          "Anyone storing sensitive documents",
+          "People with mobility needs who will be working that day",
+          "Technicians from Vigilant Fire Services"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "最後一段請當天要上班且行動不便的人撥打分機 40，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Meridale Hotel – Guest Feedback Form",
+        "meta": [
+          {
+            "label": "Guest name:",
+            "value": "Mr. Tobias Ferreira"
+          },
+          {
+            "label": "Stay:",
+            "value": "December 30 – January 2 (3 nights)"
+          },
+          {
+            "label": "Room:",
+            "value": "614, harbor view"
+          },
+          {
+            "label": "Purpose of visit:",
+            "value": "Business and leisure"
+          },
+          {
+            "label": "Cleanliness:",
+            "value": "Excellent"
+          },
+          {
+            "label": "Staff service:",
+            "value": "Excellent"
+          },
+          {
+            "label": "Breakfast:",
+            "value": "Fair"
+          },
+          {
+            "label": "Would you stay again?:",
+            "value": "Yes"
+          }
+        ],
+        "paragraphs": [
+          "Comments: The front desk staff were wonderful. When my flight was delayed and I arrived after midnight, the clerk had kept my room ready and even offered me a bowl of soup from the kitchen. The room was spotless and the view was worth the extra cost.",
+          "My only disappointment was breakfast. By 9:00 A.M. on New Year's Day, the hot dishes had run out and were not refilled for nearly half an hour. I would suggest adding staff on holidays.",
+          "I was in town to attend a two-day advertising forum and stayed an extra night to see the old harbor district. The concierge recommended a seafood restaurant within walking distance, which turned out to be one of the highlights of my trip. The fitness room was small but well maintained.",
+          "I would also like to mention that I may have left a brown leather notebook in the desk drawer. It contains notes for a client meeting. Please contact me at tferreira@coastline-adv.com if it has been found. I will be in your city again on January 18 and could pick it up then."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What does Mr. Ferreira praise?",
+        "question_zh": "Ferreira 先生稱讚了什麼？",
+        "options": [
+          "The variety of hot breakfast dishes",
+          "The low price of his room",
+          "The help he received when arriving late",
+          "The speed of airport transportation"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "意見欄提到他班機延誤、深夜抵達時，櫃台保留房間並提供熱湯，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What problem did Mr. Ferreira experience?",
+        "question_zh": "Ferreira 先生遇到什麼問題？",
+        "options": [
+          "The view was blocked by construction.",
+          "His room was not cleaned.",
+          "His reservation was canceled.",
+          "Some food was unavailable for a while."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "他表示元旦早上熱食供應完畢，近半小時未補，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does he suggest?",
+        "question_zh": "他建議什麼？",
+        "options": [
+          "Having more employees on holidays",
+          "Serving breakfast later",
+          "Lowering the cost of harbor-view rooms",
+          "Providing notebooks in every room"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "意見欄建議假日增加人手，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Mr. Ferreira mention January 18?",
+        "question_zh": "Ferreira 先生為何提到 1 月 18 日？",
+        "options": [
+          "He can collect a lost item then.",
+          "He wants to reserve a room for a meeting.",
+          "His flight was rescheduled to that date.",
+          "He plans to complain to the manager in person."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "他說 1 月 18 日會再到該城市，可以順便領回筆記本，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-05",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Change to Your Waste Recycling Contract",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "January 5"
+          },
+          {
+            "label": "To:",
+            "value": "Ms. Bettina Cruz, Cruz Flower Market, 88 Tanner Row"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Cruz,",
+          "Thank you for being a customer of Verdant Loop Recycling for the past three years. We are writing to tell you about two changes that will take effect on March 1.",
+          "First, we will begin collecting food and plant waste as a separate category. Because your business produces a large amount of stems and leaves, we believe this service will reduce what you currently pay to have general waste removed. A green bin will be delivered to you in late February at no charge.",
+          "Second, our collection day for your street will move from Monday to Wednesday. Please set your bins outside by 7:00 A.M.",
+          "Your monthly rate will remain $74 through the end of the year. If you do not wish to receive the green bin, simply reply to this letter or call us by February 12.",
+          "Separating food and plant waste is also better for the environment, since the material we collect is turned into compost that local farms use on their fields. Enclosed you will find a short guide showing what may and may not be placed in the green bin. Please note that plastic wrapping, rubber bands, and wire must be removed from stems.",
+          "Sincerely,\nHenrik Olsen\nAccount Manager, Verdant Loop Recycling"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why did Mr. Olsen write to Ms. Cruz?",
+        "question_zh": "Olsen 先生為何寫信給 Cruz 女士？",
+        "options": [
+          "To apologize for a missed collection",
+          "To request an overdue payment",
+          "To ask her to renew a contract",
+          "To inform her of upcoming changes in service"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段說明寫信是為了告知 3 月 1 日起的兩項變更，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about Cruz Flower Market?",
+        "question_zh": "關於 Cruz 花店，可推知什麼？",
+        "options": [
+          "It currently uses a green bin.",
+          "It could save money by separating plant waste.",
+          "It pays for collection once a year.",
+          "It has recently opened for business."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段認為這項服務能降低她目前清運一般垃圾的費用，因此答案是 (B)。"
+      },
+      {
+        "question_en": "On what day will waste be collected after March 1?",
+        "question_zh": "3 月 1 日後哪一天收垃圾？",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Wednesday",
+          "Monday"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段說收運日由星期一改為星期三，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What should Ms. Cruz do if she does not want the new bin?",
+        "question_zh": "若不想要新的回收桶，Cruz 女士應怎麼做？",
+        "options": [
+          "Contact the company by February 12",
+          "Return the bin after March 1",
+          "Visit the office in late February",
+          "Pay an additional monthly fee"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信末請她於 2 月 12 日前回信或來電，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "type": "triple",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Kettering Motion Physiotherapy – Now Open Evenings",
+        "meta": [],
+        "paragraphs": [
+          "Long hours at a desk can leave you with a stiff neck and sore back. Kettering Motion Physiotherapy, on the second floor of the Ashby Building, is now open until 8:30 P.M. on Mondays and Wednesdays so that you can visit after work.",
+          "Our licensed therapists begin with a 45-minute assessment and then design a plan that fits your daily routine. Most major insurance providers are accepted.",
+          "Companies may also invite us to their offices for a one-hour posture workshop. Workshops are free for businesses with more than fifty employees.",
+          "The clinic is equipped with private treatment rooms and a small exercise area where you can practice movements under supervision. You will also receive illustrated instructions to follow at home.",
+          "Free parking is available behind the Ashby Building after 6:00 P.M.",
+          "New patients who book in January pay $40 for the first assessment instead of the usual $75."
+        ],
+        "table": null
+      },
+      {
+        "kind": "webpage",
+        "title": "Web page: Online Booking – Frequently Asked Questions",
+        "meta": [],
+        "paragraphs": [
+          "Appointments can be booked online up to thirty days in advance. To cancel without a fee, please notify us at least 24 hours before your appointment; otherwise, a $20 charge applies.",
+          "A reminder message is sent by e-mail two days before each visit.",
+          "You can view, change, or cancel upcoming visits at any time by signing in to your account. If you are using insurance, please upload a photo of your card before your first visit so that we can confirm your coverage in advance.",
+          "Please arrive ten minutes early for your first visit to complete a health history form, and wear loose, comfortable clothing."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Appointment and Workshop",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Gareth Lim, Harbrook Insurance"
+          },
+          {
+            "label": "To:",
+            "value": "Kettering Motion"
+          },
+          {
+            "label": "Date:",
+            "value": "January 6"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I booked an assessment for Monday, January 11, at 7:00 P.M., but a client dinner has just been scheduled for that evening. Could I move it to Wednesday at the same time?",
+          "Also, our office has 120 employees, and several have complained of back pain. We would like to arrange one of your posture workshops in February.",
+          "I was referred to you by a coworker who said the assessment was very thorough. Please let me know what information you need for the workshop.",
+          "Thanks,\nGareth Lim"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is one reason the clinic mentions its new hours?",
+        "question_zh": "診所提到新營業時間的原因之一是什麼？",
+        "options": [
+          "To reduce waiting times on weekends",
+          "To announce a new location",
+          "To let working people visit after their jobs",
+          "To introduce newly hired therapists"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告第一段說晚間營業讓客人下班後可以前來，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much will Mr. Lim most likely pay for his assessment?",
+        "question_zh": "Lim 先生的評估最可能要付多少錢？",
+        "options": [
+          "$75",
+          "$20",
+          "Nothing",
+          "$40"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "他在一月預約首次評估，廣告指出一月新患者只需 40 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does the web page ask first-time patients to do?",
+        "question_zh": "網頁要求初診者做什麼？",
+        "options": [
+          "Arrive early to fill out a form",
+          "Bring an insurance letter from their employer",
+          "Book at least thirty days ahead",
+          "Pay in advance by credit card"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "常見問題請初診者提早十分鐘到場填寫健康病史表，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Mr. Lim want to change his appointment?",
+        "question_zh": "Lim 先生為何要改期？",
+        "options": [
+          "The clinic is closed on Monday.",
+          "He has a medical emergency.",
+          "His insurance has not been approved.",
+          "He has to attend a work dinner."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "郵件中說當晚臨時安排了客戶晚宴，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about Mr. Lim's request to move the appointment?",
+        "question_zh": "關於他改期的要求，可推知什麼？",
+        "options": [
+          "It cannot be done online because it is in January.",
+          "The requested time falls within the clinic's evening hours.",
+          "It will cost him $20 no matter when it is made.",
+          "The clinic closes before 7:00 P.M. on Wednesdays."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告說週一和週三營業到晚上 8 點半，他要改到週三晚上 7 點，仍在營業時間內，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is indicated about the online booking system?",
+        "question_zh": "關於線上預約系統，資料指出什麼？",
+        "options": [
+          "Visits can be scheduled up to thirty days ahead.",
+          "It charges $20 for each booking.",
+          "Appointments cannot be changed through it.",
+          "It accepts only new patients."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "網頁說明最多可提前三十天線上預約，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is true about the workshop for Harbrook Insurance?",
+        "question_zh": "關於 Harbrook Insurance 的工作坊，何者正確？",
+        "options": [
+          "It must be held at the Ashby Building.",
+          "It is limited to fifty employees.",
+          "It will last two days.",
+          "It will be provided without charge."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "廣告指出員工超過 50 人的公司可免費舉辦，該公司有 120 人，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-07",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Customers: Changes at the Elmsworth Post Counter",
+        "meta": [],
+        "paragraphs": [
+          "From February 1, the Elmsworth postal counter inside Danforth's Stationery will operate with new hours: 9:00 A.M. to 6:00 P.M. Monday to Friday, and 9:00 A.M. to 1:00 P.M. on Saturday. The counter will no longer open on Sunday.",
+          "At the same time, a self-service kiosk will be installed beside the store entrance. The kiosk can weigh packages, print shipping labels, and accept card payments. It will be available whenever the stationery store is open, including Sundays. Cash and international shipments must still be handled at the counter.",
+          "Packages left in the kiosk's drop box before 3:00 P.M. on weekdays will be collected the same day. Those deposited later, or on weekends, will be collected on the next business day.",
+          "Customers who rent post office boxes at the counter will be able to reach them during all store hours, and their rental fees will not change. Stamps will continue to be sold both at the counter and at the stationery registers. Comments about the new arrangement may be left in the box beside the greeting card display.",
+          "Store employees will be happy to show customers how to use the kiosk during its first two weeks."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What will change about the postal counter?",
+        "question_zh": "郵政櫃台將有什麼改變？",
+        "options": [
+          "It will be closed on Sundays.",
+          "It will open earlier on weekdays.",
+          "It will stop accepting cash.",
+          "It will move out of the stationery store."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第一段指出櫃台週日不再營業，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What can the kiosk NOT be used for?",
+        "question_zh": "自助機不能用來做什麼？",
+        "options": [
+          "Printing a label",
+          "Weighing a package",
+          "Sending items abroad",
+          "Paying by card"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段說現金與國際寄送仍須到櫃台辦理，因此答案是 (C)。"
+      },
+      {
+        "question_en": "When will a package dropped off at 4:00 P.M. on Friday be collected?",
+        "question_zh": "週五下午四點投遞的包裹何時收件？",
+        "options": [
+          "On Saturday morning",
+          "On Monday",
+          "On Sunday",
+          "On Friday evening"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段說下午三點後或週末投遞者於下一個營業日收件，一般下一營業日為星期一，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What will employees do for a limited time?",
+        "question_zh": "員工在限定期間內會做什麼？",
+        "options": [
+          "Keep the store open longer",
+          "Deliver labels to customers",
+          "Demonstrate how to operate the machine",
+          "Ship packages free of charge"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "最後一段說前兩週店員樂意示範使用方式，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Osgood Science Center – School Group Visit Request",
+        "meta": [
+          {
+            "label": "School:",
+            "value": "Larkfield Middle School"
+          },
+          {
+            "label": "Teacher:",
+            "value": "Mr. Daniel Oyelaran"
+          },
+          {
+            "label": "Grade and students:",
+            "value": "Grade 8, 54 students"
+          },
+          {
+            "label": "Adults accompanying:",
+            "value": "6"
+          },
+          {
+            "label": "First-choice date:",
+            "value": "Thursday, February 11"
+          },
+          {
+            "label": "Second-choice date:",
+            "value": "Thursday, February 18"
+          },
+          {
+            "label": "Program:",
+            "value": "\"Energy Around Us\" workshop (60 minutes)"
+          },
+          {
+            "label": "Lunch:",
+            "value": "Students will bring their own"
+          },
+          {
+            "label": "Submitted:",
+            "value": "January 8"
+          }
+        ],
+        "paragraphs": [
+          "Admission is $7 per student. One adult is admitted free for every ten students; additional adults pay $9 each. Workshops are limited to 30 students per session, so larger groups will be divided into two sessions held one after the other.",
+          "Lunch space must be requested in advance. Requests are confirmed by e-mail within five business days. Payment is due two weeks before the visit date.",
+          "Teacher's note: Two students use wheelchairs. Please let us know which entrance we should use. We must leave the center by 2:00 P.M. to return before school ends.",
+          "Our class has been studying renewable energy since October, and several students are preparing projects on wind and solar power. If the center has any printed materials that we could use in class beforehand, we would be very grateful to receive them. Please send the confirmation to my school e-mail address. We plan to travel by chartered bus and expect to arrive at about 9:45 in the morning, so a session starting at 10:00 or later would suit us best. This will be the first visit to the center for most of the students."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is Mr. Oyelaran requesting?",
+        "question_zh": "Oyelaran 先生申請什麼？",
+        "options": [
+          "A visit for his class to a science center",
+          "A job as a workshop instructor",
+          "A donation of science equipment",
+          "A scientist to speak at his school"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表格標題為學校團體參訪申請表，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How many adults will most likely need to pay admission?",
+        "question_zh": "最可能有幾位大人需要付費？",
+        "options": [
+          "1",
+          "6",
+          "0",
+          "5"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "54 名學生每 10 名可有 1 位大人免費，即 5 位免費，6 位大人中需付費 1 位，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is suggested about the workshop on the day of the visit?",
+        "question_zh": "關於參訪當天的工作坊，可推知什麼？",
+        "options": [
+          "It requires students to bring materials.",
+          "It will last only 30 minutes.",
+          "It will be offered twice.",
+          "It will be held after 2:00 P.M."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "每場上限 30 人，54 人需分成兩場接續進行，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What information does Mr. Oyelaran ask for?",
+        "question_zh": "Oyelaran 先生詢問什麼資訊？",
+        "options": [
+          "How long the workshop lasts",
+          "Where students can buy lunch",
+          "Which entrance the group should use",
+          "When payment is due"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "備註中他說有兩位學生坐輪椅，請告知應使用哪個入口，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-09",
+    "type": "double",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Invitation to Exhibit at the Northvale Home and Garden Fair",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "January 9"
+          },
+          {
+            "label": "To:",
+            "value": "Ms. Rosalind Achterberg, Achterberg Clay Pots"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Achterberg,",
+          "We are pleased to invite you to exhibit at the Northvale Home and Garden Fair, to be held at the Riverbend Exhibition Hall on April 17 and 18. Last year the fair welcomed more than 9,000 visitors.",
+          "A standard booth is 3 by 3 meters and costs $260 for both days. Corner booths, which are visible from two aisles, cost $340. Each booth includes one table, two chairs, and an electrical outlet. Exhibitors who register and pay by February 15 will receive a 15 percent discount.",
+          "I have enclosed a registration form and a floor plan.",
+          "The fair brings together growers, landscape designers, and makers of garden goods from across the region. This year we are adding a demonstration stage, where exhibitors may volunteer to give short talks about their craft. Local newspapers and radio stations will publicize the event beginning in March, and each exhibitor will be listed in the printed visitor guide. Booths are assigned in the order in which payments are received, so we encourage early registration.",
+          "Yours sincerely,\nMartin Delgado, Fair Coordinator"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Booth Registration",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Rosalind Achterberg"
+          },
+          {
+            "label": "To:",
+            "value": "Martin Delgado"
+          },
+          {
+            "label": "Date:",
+            "value": "January 14"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Delgado,",
+          "Thank you for the invitation. I would like to reserve a corner booth and have sent payment today. Because my pots are heavy, may I unload my van on the evening of April 16? I would also need a second table, if one can be provided.",
+          "This will be my first time at your fair, although I have sold my work at weekend markets for several years. I would also be happy to give a short talk about choosing pots for winter. Please let me know the length of each time slot.",
+          "Kind regards,\nRosalind Achterberg"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the letter?",
+        "question_zh": "這封信的目的是什麼？",
+        "options": [
+          "To announce the cancellation of a fair",
+          "To sell tickets to visitors",
+          "To order garden pots",
+          "To invite a business to take part in an event"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "信中第一段邀請 Achterberg 女士參展，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is indicated about corner booths?",
+        "question_zh": "關於角落攤位，信中指出什麼？",
+        "options": [
+          "They are available for one day only.",
+          "They can be seen from two walkways.",
+          "They are larger than 3 by 3 meters.",
+          "They include two tables."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段說角落攤位可從兩條走道看到，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is included with every booth?",
+        "question_zh": "每個攤位都附有什麼？",
+        "options": [
+          "A parking pass",
+          "A floor plan sign",
+          "A display shelf",
+          "An electrical outlet"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段列出每個攤位含一張桌子、兩把椅子和一個插座，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How much did Ms. Achterberg most likely pay?",
+        "question_zh": "Achterberg 女士最可能付了多少錢？",
+        "options": [
+          "$260",
+          "$340",
+          "$221",
+          "$289"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "她訂角落攤位 340 美元，且於 2 月 15 日前付款可享 85 折，340 乘以 0.85 為 289 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does Ms. Achterberg ask permission to do?",
+        "question_zh": "Achterberg 女士請求什麼許可？",
+        "options": [
+          "Unload her goods the evening before the fair",
+          "Pay the fee after April 17",
+          "Park her van inside the hall for two days",
+          "Share a booth with another potter"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "郵件中她詢問能否在 4 月 16 日傍晚卸貨，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What can be inferred about Ms. Achterberg's booth?",
+        "question_zh": "關於她的攤位，可推知什麼？",
+        "options": [
+          "She has requested a booth without electricity.",
+          "She will exhibit on April 18 only.",
+          "She wants more table space than the standard package offers.",
+          "She exhibited in the same booth last year."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "攤位僅附一張桌子，而她還需要第二張，可見需要更多桌面空間，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-10",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Fennimore Meal Kits – Dinner in Thirty Minutes",
+        "meta": [],
+        "paragraphs": [
+          "Busy week ahead? Fennimore delivers fresh, measured ingredients and easy recipe cards to your door every Sunday or Wednesday.",
+          "Choose from twelve new recipes each week, including at least four without meat. Every dish can be prepared in thirty minutes or less with one pan and one pot. Plans start at three meals a week for two people ($54), with larger family plans available.",
+          "Our vegetables come from farms within 150 kilometers of our packing center, and we collect empty boxes and ice packs at your next delivery so they can be used again.",
+          "Each recipe card includes clear photographs, estimated calories, and suggestions for using any leftover ingredients. Meat and fish arrive in separate insulated bags to keep them cold until you get home, even if your box waits on the doorstep for several hours. Members can rate every dish, and we use those ratings when planning future menus.",
+          "You may skip any week or cancel at any time through your online account, as long as you do so by the previous Friday. Use the code NEWSTART before January 31 to receive $20 off each of your first two boxes."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is suggested about Fennimore's recipes?",
+        "question_zh": "關於 Fennimore 的食譜，可推知什麼？",
+        "options": [
+          "They are the same every week.",
+          "They are intended for professional cooks.",
+          "They require very little cookware.",
+          "None of them include meat."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段說每道菜只需一個平底鍋和一個湯鍋，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much is the smallest weekly plan without a discount?",
+        "question_zh": "最小方案未折扣時每週多少錢？",
+        "options": [
+          "$54",
+          "$150",
+          "$34",
+          "$20"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段指出兩人每週三餐方案起價 54 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does Fennimore do with empty boxes?",
+        "question_zh": "Fennimore 如何處理空箱？",
+        "options": [
+          "Asks customers to mail them back",
+          "Sends them to local farms as waste",
+          "Charges customers to remove them",
+          "Picks them up to be reused"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段說下次配送時回收空箱與保冷袋再利用，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What must customers do to skip a week?",
+        "question_zh": "顧客若要暫停某一週，必須做什麼？",
+        "options": [
+          "Cancel their account completely",
+          "Enter the code NEWSTART",
+          "Make the change online by the Friday before",
+          "Call the packing center on Sunday"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "最後一段說須在前一個星期五前透過線上帳戶操作，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-11",
+    "type": "triple",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Office Relocation of Stanwick Legal Aid Clinic",
+        "meta": [],
+        "paragraphs": [
+          "Please be advised that Stanwick Legal Aid Clinic will move from 14 Brewer Street to the third floor of the Fulton Civic Building, 200 Grant Avenue, on the weekend of February 6 and 7. The clinic will be closed on Friday, February 5, for packing and will reopen at the new address on Monday, February 8.",
+          "Clients with documents held at our current office do not need to collect them; all files will be moved securely by a licensed company.",
+          "We are grateful to the many volunteers who have supported us on Brewer Street for the past twelve years. An open house will be held at the new office in early March, and all clients and neighbors are welcome to attend.",
+          "Our telephone number and e-mail addresses will not change. Free consultations will continue to be offered on Tuesday evenings, by appointment only. The new building has an elevator, and the number 12 bus stops directly in front of it."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Appointment on February 9",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Yusuf Demir"
+          },
+          {
+            "label": "To:",
+            "value": "Stanwick Legal Aid Clinic"
+          },
+          {
+            "label": "Date:",
+            "value": "January 11"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I have a Tuesday evening consultation on February 9 about a dispute with my landlord. I saw your moving notice and want to make sure the appointment is still on. I use a walking frame, so could you tell me whether there is a step at the entrance? I usually take the number 30 bus.",
+          "The matter is becoming urgent, as my landlord has asked for a reply by the end of February. I will bring a copy of my rental agreement and the letters I have received.",
+          "Thank you,\nYusuf Demir"
+        ],
+        "table": null
+      },
+      {
+        "kind": "webpage",
+        "title": "Web page: Visiting the Fulton Civic Building",
+        "meta": [],
+        "paragraphs": [
+          "The main entrance on Grant Avenue has five steps. A step-free entrance with automatic doors is located on Cole Street, at the side of the building. Number 30 buses stop on Cole Street. The building is open to the public until 9:00 P.M. on weekdays; visitors arriving after 6:00 P.M. must give their names to the guard.",
+          "Restrooms and a drinking fountain are available on every floor. Parking behind the building is limited to two hours.",
+          "A café on the ground floor serves light meals until 5:00 P.M. Free wireless internet is offered in the lobby, where printed maps of the building are also available."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why will the clinic be closed on February 5?",
+        "question_zh": "診所 2 月 5 日為何休息？",
+        "options": [
+          "To observe a public holiday",
+          "To train new lawyers",
+          "To repair its telephone system",
+          "To prepare for a move"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "公告第一段說當天休診打包，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will remain the same after the move?",
+        "question_zh": "搬遷後什麼保持不變？",
+        "options": [
+          "The street address",
+          "The floor the clinic is on",
+          "The telephone number",
+          "The bus routes"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "公告指出電話與電子郵件不變，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is the main purpose of Mr. Demir's e-mail?",
+        "question_zh": "Demir 先生郵件的主要目的是什麼？",
+        "options": [
+          "To complain about the new location",
+          "To confirm an appointment and ask about access",
+          "To cancel a consultation",
+          "To report a problem with a bus"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "他想確認預約仍然有效，並詢問入口是否有台階，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Which entrance should Mr. Demir most likely use?",
+        "question_zh": "Demir 先生最可能應使用哪個入口？",
+        "options": [
+          "The one on Cole Street",
+          "The one on Grant Avenue",
+          "A rear entrance for staff only",
+          "The one on Brewer Street"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "他使用助行架且搭 30 路公車，網頁指出 Cole Street 側門無台階且 30 路在該街停靠，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is indicated about the number 12 bus?",
+        "question_zh": "關於 12 路公車，資料指出什麼？",
+        "options": [
+          "It does not go to Grant Avenue.",
+          "It runs only on Tuesdays.",
+          "It stops in front of the new building.",
+          "It is the one Mr. Demir usually takes."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "公告說 12 路公車就停在大樓正前方，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What will Mr. Demir most likely have to do if he arrives at 6:30 P.M.?",
+        "question_zh": "若 Demir 先生 6 點半抵達，最可能需要做什麼？",
+        "options": [
+          "Pay a visitor fee",
+          "Wait until the next morning",
+          "Use the stairs to the third floor",
+          "Tell a guard his name"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "網頁說晚上六點後到訪者須向警衛報上姓名，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about Mr. Demir's appointment?",
+        "question_zh": "關於 Demir 先生的預約，可推知什麼？",
+        "options": [
+          "It will be held on a Saturday.",
+          "It will require a consultation fee.",
+          "It will take place at the clinic's new address.",
+          "It will be moved to Brewer Street."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "預約日 2 月 9 日在診所 2 月 8 日於新址重新開放之後，且公告說晚間諮詢照常，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-12",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Trellis Office Supply – Product Return Form",
+        "meta": [
+          {
+            "label": "Customer:",
+            "value": "Ms. Hana Kobayashi, Northpoint Accounting"
+          },
+          {
+            "label": "Order number:",
+            "value": "TOS-30918"
+          },
+          {
+            "label": "Delivery date:",
+            "value": "January 6"
+          },
+          {
+            "label": "Item:",
+            "value": "Adjustable office chair, black"
+          },
+          {
+            "label": "Quantity returned:",
+            "value": "2 of 8"
+          },
+          {
+            "label": "Reason:",
+            "value": "Height control does not work"
+          },
+          {
+            "label": "Requested action:",
+            "value": "Replacement"
+          },
+          {
+            "label": "Date of request:",
+            "value": "January 12"
+          }
+        ],
+        "paragraphs": [
+          "Returns are accepted within 14 days of delivery. Items with a manufacturing defect are replaced or refunded at no cost to the customer. For items returned because of a change of mind, a 10 percent handling fee applies.",
+          "Please pack each item securely; original boxes are preferred but not required. Our driver will collect the items on the next scheduled delivery day for your area, which is Friday. Replacements are sent after the returned items have been inspected, usually within three business days of collection.",
+          "Customer's note: We are expecting two new employees on January 25. It would be very helpful to have the replacement chairs before then. The other six chairs are working well.",
+          "Our office has been using Trellis for supplies for about two years. When the delivery arrived, we assembled all eight chairs the same afternoon and noticed the problem within a few days. We tried following the instructions in the manual, but both seats remain at their lowest position. We have kept one of the original boxes and can wrap the other chair in protective plastic. Our office is open from 8:30 to 5:30, and the driver should ask for me at reception. Please send written confirmation of the pickup so that I can inform our building staff. If the same model is no longer in stock, I would like to discuss other options before anything is sent."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is wrong with the returned chairs?",
+        "question_zh": "退回的椅子有什麼問題？",
+        "options": [
+          "They are the wrong color.",
+          "Their height cannot be adjusted.",
+          "Their wheels are missing.",
+          "They arrived scratched."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Reason 欄寫明高度調整裝置故障，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Will Ms. Kobayashi most likely be charged a fee?",
+        "question_zh": "Kobayashi 女士最可能需要付費嗎？",
+        "options": [
+          "No, because the items are defective.",
+          "Yes, because the boxes are not included.",
+          "Yes, 10 percent of the price.",
+          "No, because she ordered eight chairs."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "高度裝置故障屬瑕疵品，表格說明瑕疵品更換不收費，因此答案是 (A)。"
+      },
+      {
+        "question_en": "When will the driver most likely pick up the chairs?",
+        "question_zh": "司機最可能何時來取件？",
+        "options": [
+          "On the day the form was sent",
+          "On a Friday",
+          "On January 25",
+          "Three days after inspection"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "表格指出取件日為該區固定配送日星期五，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Why does Ms. Kobayashi mention January 25?",
+        "question_zh": "Kobayashi 女士為何提到 1 月 25 日？",
+        "options": [
+          "New staff members will need chairs then.",
+          "She will be away on vacation.",
+          "Her office will be moving.",
+          "The return period ends that day."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "備註說 1 月 25 日有兩位新員工到職，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-13",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Your Request to Attend the Data Skills Conference",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Sabine Keller, Human Resources"
+          },
+          {
+            "label": "To:",
+            "value": "Ravi Menon"
+          },
+          {
+            "label": "Date:",
+            "value": "January 13"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ravi,",
+          "I am happy to let you know that your request to attend the Data Skills Conference in Halifax on March 4 and 5 has been approved.",
+          "The company will cover the $420 registration fee, two nights at a hotel, and economy airfare. Please register before January 31 to receive the early rate; the figure above is based on that price. Book your flights through our travel portal so that the invoice comes directly to us. Meals will be reimbursed up to $55 per day, and you should keep all receipts.",
+          "In return, we ask that you give a short presentation to your team about what you learned within two weeks of your return. If any conference materials can be shared, please upload them to the department folder.",
+          "Let me know if you have questions.",
+          "Your manager and I both agree that the sessions on data visualization would be especially useful for the reporting project planned for this spring. Please check the conference program and tell us if any workshops require an additional charge, as these need separate approval. If you are unable to attend for any reason, notify me immediately so that the registration can be transferred to a colleague.",
+          "Best regards,\nSabine"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the e-mail?",
+        "question_zh": "這封郵件的目的是什麼？",
+        "options": [
+          "To invite Mr. Menon to speak in Halifax",
+          "To approve an employee's request",
+          "To announce a change of conference dates",
+          "To ask for a hotel recommendation"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第一段告知他參加研討會的申請已核准，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What should Mr. Menon do before January 31?",
+        "question_zh": "Menon 先生應在 1 月 31 日前做什麼？",
+        "options": [
+          "Submit his meal receipts",
+          "Sign up for the conference",
+          "Pay for his hotel",
+          "Give a presentation"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段請他在 1 月 31 日前報名以享早鳥價，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Why should flights be booked through the travel portal?",
+        "question_zh": "為何應透過公司差旅系統訂機票？",
+        "options": [
+          "So the flight can be canceled free",
+          "So meals are included",
+          "So he can choose business class",
+          "So the company is billed directly"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段說這樣帳單會直接寄給公司，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is Mr. Menon expected to do after the conference?",
+        "question_zh": "研討會後 Menon 先生需要做什麼？",
+        "options": [
+          "Train the Human Resources staff",
+          "Share what he learned with his team",
+          "Write an article for a journal",
+          "Return the registration fee"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段要求回來兩週內向團隊簡報，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-14",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Copperfield Window Cleaning – Clear Views for Your Business",
+        "meta": [],
+        "paragraphs": [
+          "First impressions matter. Copperfield Window Cleaning has served shops, restaurants, and offices in the Weston area for eleven years.",
+          "Our crews use a pure-water system that leaves no streaks and requires no harsh chemicals, making it safe for sidewalk cafés and nearby plants. We clean windows up to five floors high from the ground using extension poles, so there is no need for ladders against your walls.",
+          "Choose weekly, biweekly, or monthly service. Early-morning visits, before 8:00 A.M., are available at no extra cost, so your customers are never disturbed. Signs and awnings can be cleaned for an additional charge.",
+          "All of our cleaners are fully insured and receive safety training twice a year. We understand that each property is different, so a supervisor will visit before the first cleaning to note any areas that need special care. If you are not satisfied with the results, contact us within 48 hours and we will return to clean the area again without charge.",
+          "Sign a six-month agreement before February 28 and your first cleaning is free. Request an estimate at www.copperfieldclean.com. We reply within one business day, and our estimates never cost anything."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is mentioned as a benefit of the pure-water system?",
+        "question_zh": "廣告提到純水清洗系統有什麼好處？",
+        "options": [
+          "It avoids the use of strong chemicals.",
+          "It can be used in freezing weather.",
+          "It works faster than any other method.",
+          "It removes paint from walls."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段說純水系統不需刺激性化學藥劑且不留水痕，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is indicated about the company's cleaning method?",
+        "question_zh": "關於清洗方式，廣告指出什麼？",
+        "options": [
+          "Only ground-floor windows can be cleaned.",
+          "Ladders are placed against the walls.",
+          "Workers clean from inside the building.",
+          "Upper windows are cleaned from ground level."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段說使用伸縮桿在地面清洗最高五層樓，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Which service requires an extra payment?",
+        "question_zh": "哪項服務需另外付費？",
+        "options": [
+          "Visiting before 8:00 A.M.",
+          "Weekly scheduling",
+          "Cleaning signs",
+          "Providing an estimate"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第三段指出招牌與遮雨棚清潔需加收費用，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How can a customer get a free cleaning?",
+        "question_zh": "顧客如何獲得一次免費清潔？",
+        "options": [
+          "By signing a six-month contract before the end of February",
+          "By recommending the company to a neighbor",
+          "By requesting an estimate online",
+          "By choosing early-morning visits"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段說 2 月 28 日前簽六個月合約首次免費，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-15",
+    "type": "double",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Sundial Theater – Group Ticket Order Form",
+        "meta": [
+          {
+            "label": "Organizer:",
+            "value": "Ms. Claudia Moreno, Fernwick Seniors Club"
+          },
+          {
+            "label": "Production:",
+            "value": "\"The Lighthouse Keeper's Daughter\""
+          },
+          {
+            "label": "Performance:",
+            "value": "Sunday, February 21, 2:00 P.M. matinee"
+          },
+          {
+            "label": "Number of tickets:",
+            "value": "24"
+          },
+          {
+            "label": "Seating section:",
+            "value": "Orchestra"
+          },
+          {
+            "label": "Wheelchair spaces:",
+            "value": "2"
+          },
+          {
+            "label": "Order date:",
+            "value": "January 15"
+          }
+        ],
+        "paragraphs": [
+          "Regular price: Orchestra $38, Balcony $26. Groups of 20 or more receive 20 percent off. Full payment is due 14 days before the performance. Tickets are not refundable but may be exchanged for another performance up to one week in advance, subject to availability.",
+          "Please write the name of one contact person on each order. Tickets for groups are held at the box office and may be collected any time after payment has been received.",
+          "A free backstage tour is offered to groups of 20 or more after Sunday matinees; reserve it at least ten days ahead."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Your Group Order",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Box Office, Sundial Theater"
+          },
+          {
+            "label": "To:",
+            "value": "Claudia Moreno"
+          },
+          {
+            "label": "Date:",
+            "value": "January 16"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Moreno,",
+          "Thank you for your order. We have reserved 24 seats in the orchestra section, including two wheelchair spaces in row C. Your discounted total is shown on the attached invoice.",
+          "You mentioned on the telephone that some members would like to see the set up close. To join the backstage tour, simply reply to this message. The tour lasts about thirty minutes and involves one short flight of stairs; members who cannot use stairs may wait in the lounge, where refreshments will be served.",
+          "The theater opens one hour before the performance. Our parking lot fills quickly on Sunday afternoons, so if you are arriving by bus, please let the driver know that the drop-off area is on Alder Street. We hope your members enjoy the show and look forward to welcoming them.",
+          "Sincerely,\nThe Box Office"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is Ms. Moreno organizing?",
+        "question_zh": "Moreno 女士在籌辦什麼？",
+        "options": [
+          "A concert at a seniors' center",
+          "A fundraising auction",
+          "A group outing to a play",
+          "A tour of a lighthouse"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "表格為團體購票單，訂購 24 張戲劇票，因此答案是 (C)。"
+      },
+      {
+        "question_en": "By what date must payment be made?",
+        "question_zh": "最晚何時必須付款？",
+        "options": [
+          "February 7",
+          "February 14",
+          "February 11",
+          "January 30"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "演出日為 2 月 21 日，付款須於演出 14 天前，即 2 月 7 日，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is the discounted price of one ticket in Ms. Moreno's order?",
+        "question_zh": "她訂單中每張票的折扣價是多少？",
+        "options": [
+          "$30.40",
+          "$26.00",
+          "$20.80",
+          "$38.00"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "樂池區原價 38 美元，20 人以上打八折，為 30.40 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does the form indicate about tickets?",
+        "question_zh": "表格對門票有何說明？",
+        "options": [
+          "They cannot be changed in any way.",
+          "They can be exchanged but not refunded.",
+          "They can be refunded up to one week ahead.",
+          "They must be picked up on January 16."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "表格指出不可退款，但可在一週前換場次，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What should Ms. Moreno do to join the backstage tour?",
+        "question_zh": "要參加後台導覽，Moreno 女士應做什麼？",
+        "options": [
+          "Reply to the e-mail",
+          "Visit the box office in person",
+          "Call ten days after the show",
+          "Pay an extra fee"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "郵件說回覆此信即可參加，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is suggested about some members of the club?",
+        "question_zh": "關於部分會員，可推知什麼？",
+        "options": [
+          "They prefer balcony seats.",
+          "They will arrive after the performance.",
+          "They have seen the play before.",
+          "They may not be able to take part in the whole tour."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "訂單含兩個輪椅席，而導覽需走一段樓梯，無法走樓梯者改在休息室等候，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-16",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Staff: Cafeteria Trial of Reusable Containers",
+        "meta": [],
+        "paragraphs": [
+          "From Monday, January 25, to Friday, March 19, the staff cafeteria at Wrenfield Laboratories will try a new system for take-out meals. Single-use boxes will no longer be provided.",
+          "Employees who wish to eat at their desks may borrow a reusable container by scanning their ID badge at the register. There is no charge. Containers should be returned within three days to any of the collection shelves on floors one through four. You do not need to wash them; the cafeteria staff will do that.",
+          "A $5 fee will be deducted from the salary of anyone who fails to return a container within ten days. Employees may also bring their own containers, and those who do will receive a 30-cent discount on each meal.",
+          "The change is part of the company's effort to cut the amount of waste it produces, which last year included more than 40,000 disposable boxes from the cafeteria alone. The reusable containers are safe to heat in a microwave oven and have tight lids that prevent spills. Questions may be directed to the Facilities Office on the ground floor.",
+          "At the end of the trial, we will send out a short survey. The results will determine whether the system becomes permanent."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the trial?",
+        "question_zh": "這項試辦的用意最可能是什麼？",
+        "options": [
+          "To stop employees from eating at their desks",
+          "To hire more cafeteria workers",
+          "To replace disposable take-out boxes with reusable ones",
+          "To raise the price of cafeteria meals"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第一段說試辦新的外帶方式，不再提供一次性餐盒，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How can employees borrow a container?",
+        "question_zh": "員工如何借用餐盒？",
+        "options": [
+          "By scanning an identification badge",
+          "By signing a form on any floor",
+          "By paying a five-dollar deposit",
+          "By completing a survey"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第二段說在收銀台掃描員工證即可借用，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What will happen if a container is not returned within ten days?",
+        "question_zh": "若十天內未歸還會如何？",
+        "options": [
+          "A 30-cent charge will be added daily.",
+          "The employee cannot use the cafeteria.",
+          "The trial will end early.",
+          "Money will be taken from the employee's pay."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第三段說會從薪資扣 5 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about the system after March 19?",
+        "question_zh": "關於 3 月 19 日之後，可推知什麼？",
+        "options": [
+          "It will definitely continue.",
+          "It will be expanded to other companies.",
+          "It will require employees to wash containers.",
+          "Its future depends on employee opinions."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "最後一段說將依問卷結果決定是否長期實施，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-17",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Follow-Up on Your Dining Table Order",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Anton Reyer, Reyer Woodworks"
+          },
+          {
+            "label": "To:",
+            "value": "Mrs. Linnea Sorensen"
+          },
+          {
+            "label": "Date:",
+            "value": "January 17"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mrs. Sorensen,",
+          "I want to give you an update on the oak dining table you ordered in November. The top and legs have been cut and joined, and the piece is now ready for finishing.",
+          "Before I apply the oil, I need your decision on the color. The sample you chose, called Autumn Honey, looks noticeably darker on this particular wood than on the sample board. I have attached two photographs taken in natural light. If you prefer a lighter result, I can use a clear oil instead at the same price.",
+          "Please let me know by January 22. Each coat needs several days to dry, and I would like to deliver the table on February 5, as we agreed. The remaining balance of $640 is payable on delivery, by check or bank transfer.",
+          "I have been working with this particular batch of oak for several weeks, and it has a beautiful, open grain. Each board comes from a single supplier in the north who dries the wood slowly to reduce the chance of cracking. While the table is here, you are welcome to visit the workshop and look at test pieces finished with both oils. I am usually in from nine until five on weekdays. If you decide to order the matching bench we discussed, I could begin it in March.",
+          "Warm regards,\nAnton"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the current status of the table?",
+        "question_zh": "桌子目前的狀態如何？",
+        "options": [
+          "It is assembled and waiting to be finished.",
+          "It has already been delivered.",
+          "The wood has not yet arrived.",
+          "It is being repaired after damage."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第一段說桌面與桌腳已裁切組裝完成，準備上漆，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Mr. Reyer attach photographs?",
+        "question_zh": "Reyer 先生為何附上照片？",
+        "options": [
+          "To prove that the table was delivered",
+          "To advertise other furniture",
+          "To show damage to a sample board",
+          "To show how a color looks on the wood"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段說明所選顏色在這塊木頭上偏深，附上自然光照片，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What does Mr. Reyer offer to do?",
+        "question_zh": "Reyer 先生提議什麼？",
+        "options": [
+          "Replace the oak with another wood",
+          "Use a different oil without charging more",
+          "Reduce the price by $640",
+          "Deliver the table before January 22"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段表示可改用透明油，價格相同，因此答案是 (B)。"
+      },
+      {
+        "question_en": "When is the balance to be paid?",
+        "question_zh": "尾款何時支付？",
+        "options": [
+          "Before the oil is applied",
+          "When the table is delivered",
+          "One week after February 5",
+          "By January 22"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段說餘款於交貨時支付，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Bellamy Language Exchange – Lunchtime Spanish for Professionals",
+        "meta": [],
+        "paragraphs": [
+          "Learn Spanish without giving up your evenings. Bellamy's lunchtime classes meet in the Ketterman Tower, Room 8, from 12:15 to 1:00 P.M. twice a week.",
+          "Each course lasts eight weeks and is limited to eight learners, so everyone has a chance to speak. Lessons focus on workplace situations such as greeting visitors, arranging meetings, and writing short e-mails. Our teachers are native speakers with at least five years of classroom experience.",
+          "The beginner course starts February 1 and meets Mondays and Wednesdays. The intermediate course starts February 2 and meets Tuesdays and Thursdays. The fee of $240 includes all materials and access to online listening exercises.",
+          "Classes are practical and relaxed. Instead of memorizing long lists of words, learners practice short conversations in pairs and receive feedback immediately. Anyone who misses a class may watch a short video summary online. At the end of the course, each participant gives a two-minute presentation and receives a certificate of completion.",
+          "Not sure of your level? Take our free ten-minute test at www.bellamyexchange.org. Three or more employees from the same company who enroll together each receive $30 off."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is a feature of the classes?",
+        "question_zh": "課程有什麼特色？",
+        "options": [
+          "Evening schedules",
+          "Lessons about travel and cooking",
+          "Small group size",
+          "Free textbooks for life"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段說每班限 8 人，讓每個人都有開口機會，因此答案是 (C)。"
+      },
+      {
+        "question_en": "On what days does the beginner course meet?",
+        "question_zh": "初級班在星期幾上課？",
+        "options": [
+          "Mondays and Wednesdays",
+          "Mondays and Thursdays",
+          "Wednesdays and Fridays",
+          "Tuesdays and Thursdays"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段指出初級班週一和週三上課，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is included in the fee?",
+        "question_zh": "費用包含什麼？",
+        "options": [
+          "Online listening practice",
+          "Private tutoring",
+          "A certificate examination",
+          "Lunch during each class"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "第三段說費用含教材與線上聽力練習，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How much would each of four coworkers pay if they enrolled together?",
+        "question_zh": "四位同事一起報名，每人付多少？",
+        "options": [
+          "$270",
+          "$210",
+          "$120",
+          "$240"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "同公司三人以上每人減 30 美元，240 減 30 為 210 美元，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-19",
+    "type": "triple",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Cormorant Freight – Damaged Goods Claim Form",
+        "meta": [
+          {
+            "label": "Claim No.:",
+            "value": "CF-4471"
+          },
+          {
+            "label": "Claimant:",
+            "value": "Mr. Felix Amador, Amador Ceramics Imports"
+          },
+          {
+            "label": "Shipment No.:",
+            "value": "SH-90277"
+          },
+          {
+            "label": "Delivery date:",
+            "value": "January 14"
+          },
+          {
+            "label": "Damaged items:",
+            "value": "18 glazed serving bowls (of 120 shipped)"
+          },
+          {
+            "label": "Declared value per bowl:",
+            "value": "$22"
+          },
+          {
+            "label": "Date filed:",
+            "value": "January 19"
+          }
+        ],
+        "paragraphs": [
+          "Claims must be filed within seven days of delivery. Attach photographs of the damaged items and their packaging, and keep all packaging until the claim is closed. Insured shipments are compensated at the declared value; uninsured shipments at no more than $100 per shipment. An inspector may visit within five business days.",
+          "Payment for approved claims is made by bank transfer within ten business days of the final decision. Incomplete forms will be returned to the claimant.",
+          "Claimants will be notified of each decision in writing."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Claim CF-4471",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Noor Haddad, Claims Department"
+          },
+          {
+            "label": "To:",
+            "value": "Felix Amador"
+          },
+          {
+            "label": "Date:",
+            "value": "January 21"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Amador,",
+          "We have received your claim and photographs. Our records show that you purchased insurance for this shipment.",
+          "The photographs show the bowls clearly, but they do not show the outer crate. Could you send one or two pictures of it? Our inspector, Mr. Bassett, would like to visit your warehouse on Monday, January 25, at 10:00 A.M. Please confirm that this time is convenient.",
+          "While your claim is under review, the damaged bowls should not be thrown away or repaired. If any further damage is discovered in other crates, please list it on a separate page and refer to the same claim number. Once the inspector has completed his report, you will normally hear from us within a week.",
+          "Sincerely,\nNoor Haddad"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Re: Claim CF-4471",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Felix Amador"
+          },
+          {
+            "label": "To:",
+            "value": "Noor Haddad"
+          },
+          {
+            "label": "Date:",
+            "value": "January 21"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Haddad,",
+          "I have attached two photographs of the crate. You can see that one corner is crushed. Monday at 10:00 will not work, as I will be at a trade show until noon. Could Mr. Bassett come at 2:00 P.M. instead? We have kept all the packing material.",
+          "The bowls were intended for a restaurant customer who expects them in early February, so I hope the matter can be settled soon. I have already ordered replacements from the maker. Please also tell me whether the inspector will need to see the undamaged pieces from the same shipment.",
+          "Thank you,\nFelix Amador"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What happened to some of Mr. Amador's goods?",
+        "question_zh": "Amador 先生的部分貨物發生什麼事？",
+        "options": [
+          "They were damaged during shipping.",
+          "They arrived a week late.",
+          "They were delivered to another company.",
+          "They were held at customs."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表格為貨損理賠申請，列出 18 個受損的上釉碗，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How much is Mr. Amador most likely to receive if the claim is approved?",
+        "question_zh": "若理賠核准，Amador 先生最可能獲賠多少？",
+        "options": [
+          "$100",
+          "$2,640",
+          "$396",
+          "$220"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "郵件確認有投保，按申報價值理賠，18 個乘以 22 美元為 396 美元，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What can be concluded about the date the claim was filed?",
+        "question_zh": "關於提出理賠的日期，可得出什麼結論？",
+        "options": [
+          "It was after the inspector's visit.",
+          "It was within the required period.",
+          "It was one day too late.",
+          "It was before the delivery."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "1 月 14 日送達，1 月 19 日提出，在七天期限內，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What additional item does Ms. Haddad request?",
+        "question_zh": "Haddad 女士要求補充什麼？",
+        "options": [
+          "A list of undamaged bowls",
+          "The original order form",
+          "A receipt for the insurance",
+          "Pictures of the shipping crate"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "她說照片未拍到外箱，請補寄，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why does Mr. Amador ask to change the time of the visit?",
+        "question_zh": "Amador 先生為何要求改時間？",
+        "options": [
+          "He will be attending a trade show.",
+          "Mr. Bassett is unavailable in the morning.",
+          "His warehouse is closed on Mondays.",
+          "He has discarded the packaging."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "回信說他中午前都在商展，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What did Mr. Amador attach to his e-mail?",
+        "question_zh": "Amador 先生的郵件附了什麼？",
+        "options": [
+          "A copy of the claim form",
+          "A map to his warehouse",
+          "Photographs showing a crushed corner",
+          "An invoice for new bowls"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "回信附了兩張外箱照片，可見一角被壓壞，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is suggested about the inspector's visit?",
+        "question_zh": "關於檢查員的來訪，可推知什麼？",
+        "options": [
+          "Its time still needs to be agreed upon.",
+          "It will take place after the claim is closed.",
+          "It has been canceled.",
+          "It was completed on January 21."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "原訂上午 10 點不方便，Amador 先生提議下午 2 點，尚待對方確認，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Parking Payment System Upgrade at Ivybridge Shopping Arcade",
+        "meta": [],
+        "paragraphs": [
+          "Beginning Monday, February 1, the Ivybridge Shopping Arcade parking garage will use cameras that read license plates. Paper tickets will no longer be issued.",
+          "Drivers will pay at machines located beside the elevators on each level, or through the Ivybridge app, by entering their plate number. Payment may be made at any time before leaving. The barrier will then open automatically as the car approaches.",
+          "The first hour will continue to be free. After that, the rate remains $2 per hour, with a daily maximum of $14. Shoppers who spend $50 or more at any arcade store may have an additional two hours free; simply ask the cashier to enter your plate number.",
+          "The new system is expected to shorten lines at the exit, especially on weekends and during holiday sales. Images of license plates are used only for calculating parking fees and are deleted after thirty days. Drivers whose plates are covered by mud or snow may be asked to enter their details by hand. Staff in yellow vests will be on hand to assist during the first week of February.",
+          "Monthly pass holders should register their plate numbers at the management office on Level 1 by January 29. Passes that are not linked to a plate will not work after the upgrade."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What will change on February 1?",
+        "question_zh": "2 月 1 日起有什麼改變？",
+        "options": [
+          "Parking rates will increase.",
+          "The first hour will no longer be free.",
+          "The garage will close for repairs.",
+          "Tickets will be replaced by plate recognition."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段說改用車牌辨識攝影機，不再發紙本票券，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Where are the payment machines?",
+        "question_zh": "繳費機在哪裡？",
+        "options": [
+          "Inside each store",
+          "Next to the elevators",
+          "In the management office",
+          "At the exit barrier"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段指出繳費機位於每層電梯旁，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How long can a shopper who spends $60 park without paying?",
+        "question_zh": "消費 60 美元的顧客可免費停車多久？",
+        "options": [
+          "A full day",
+          "Two hours",
+          "One hour",
+          "Three hours"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "首小時免費，消費滿 50 美元另享兩小時，共三小時，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What should monthly pass holders do?",
+        "question_zh": "月票持有者應做什麼？",
+        "options": [
+          "Download a discount coupon",
+          "Register their license plates",
+          "Buy a new paper pass",
+          "Pay $14 at Level 1"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一段請他們在 1 月 29 日前到管理處登記車牌，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-21",
+    "type": "double",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Upcoming Expiration of Your Commercial Kitchen Lease",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "January 21"
+          },
+          {
+            "label": "To:",
+            "value": "Mr. Bruno Castellano, Castellano Sauces"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Castellano,",
+          "Your lease for Unit 3 at the Hopewell Shared Kitchen will end on April 30. We would be delighted to have you stay.",
+          "If you renew for twelve months, your monthly rent will be $1,150, an increase of $50. Renewing tenants will also receive one additional shelf in the cold storage room. If you would like to move to a larger space, Unit 7 will become available on May 1 at $1,450 per month.",
+          "Please tell us your decision by February 28. After that date, units may be offered to businesses on our waiting list.",
+          "Over the past year we have made several improvements to the facility, including a new ventilation system and longer access hours on weekends. We are also planning to add a loading ramp near the rear door this summer. We know that moving a food business takes careful planning, so please feel free to stop by my office if you would like to talk through your options.",
+          "Sincerely,\nMarguerite Oduya, Facility Manager"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Regarding My Lease",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Bruno Castellano"
+          },
+          {
+            "label": "To:",
+            "value": "Marguerite Oduya"
+          },
+          {
+            "label": "Date:",
+            "value": "February 3"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Oduya,",
+          "Thank you for your letter. Business has grown considerably since two grocery chains began carrying our tomato sauce, so I am very interested in Unit 7. Before deciding, may I see it? I would especially like to know whether it has its own steam kettle. I am free on weekday afternoons next week.",
+          "I would also like to keep the additional shelf in cold storage, whichever unit I choose, since our orders are largest in the summer months. If Unit 7 is not suitable, I will most likely stay where I am. Could you also send me a copy of the new agreement so that my accountant can review it?",
+          "Best regards,\nBruno Castellano"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why was the letter sent?",
+        "question_zh": "寄出這封信的原因是什麼？",
+        "options": [
+          "A kitchen will be demolished.",
+          "A new food rule was introduced.",
+          "A rent payment is overdue.",
+          "A rental agreement will soon end."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段告知 Unit 3 租約將於 4 月 30 日到期，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How much does Mr. Castellano currently pay per month?",
+        "question_zh": "Castellano 先生目前月租多少？",
+        "options": [
+          "$1,150",
+          "$1,450",
+          "$1,200",
+          "$1,100"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "續約月租 1,150 美元是調漲 50 美元後的金額，故目前為 1,100 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will renewing tenants receive?",
+        "question_zh": "續約租戶會得到什麼？",
+        "options": [
+          "A free month of rent",
+          "Extra cold storage space",
+          "A new steam kettle",
+          "Priority parking"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段說續約者可多得冷藏室一層架子，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What has happened to Mr. Castellano's business?",
+        "question_zh": "Castellano 先生的生意發生什麼變化？",
+        "options": [
+          "Its products are now sold by more retailers.",
+          "It has moved to another city.",
+          "It has opened its own grocery store.",
+          "It has stopped making tomato sauce."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "郵件說兩家連鎖超市開始販售他的番茄醬，生意大幅成長，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does Mr. Castellano ask to do?",
+        "question_zh": "Castellano 先生要求什麼？",
+        "options": [
+          "Pay a lower rent",
+          "Look at a larger unit",
+          "Share Unit 7 with another tenant",
+          "Extend the deadline to May"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "他詢問能否先看 Unit 7，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is suggested about Mr. Castellano's e-mail?",
+        "question_zh": "關於他的郵件，可推知什麼？",
+        "options": [
+          "It was written by someone on the waiting list.",
+          "It was sent before the decision deadline.",
+          "It asks for a visit on a weekend.",
+          "It accepts the renewal of Unit 3."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "郵件日期為 2 月 3 日，早於 2 月 28 日的回覆期限，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Marrowby Mobile Bicycle Repair – We Come to You",
+        "meta": [],
+        "paragraphs": [
+          "Flat tire on the way to work? Squeaky brakes you never have time to fix? Marrowby's repair van comes to your home or office anywhere within the Lakeside district.",
+          "Book online, choose a time, and leave your bicycle where our mechanic can reach it. A basic tune-up is $45 and includes brake and gear adjustment, chain cleaning, and a safety check. Parts such as tires and brake pads are charged separately, and we will always tell you the price before replacing anything.",
+          "Office buildings can arrange a monthly \"repair day.\" When five or more employees book on the same date, each person saves $10.",
+          "Our mechanics have an average of eight years of experience and carry most common parts in the van, so the majority of jobs are finished in a single visit. After each service you will receive a short written report describing what was done and what may need attention in the coming months. All labor is guaranteed for sixty days.",
+          "Appointments are available Tuesday through Saturday from 7:30 A.M. to 6:00 P.M. In case of heavy rain, we will contact you to choose another time at no extra cost."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is special about Marrowby's service?",
+        "question_zh": "Marrowby 的服務有何特別之處？",
+        "options": [
+          "Bicycles are rented for free during repairs.",
+          "All parts are included in the price.",
+          "It operates every day of the week.",
+          "Repairs are done at the customer's location."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第一段說維修車會到府或到公司服務，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is included in a basic tune-up?",
+        "question_zh": "基本保養包含什麼？",
+        "options": [
+          "Replacement brake pads",
+          "A new set of tires",
+          "A bicycle lock",
+          "Cleaning the chain"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "第二段列出煞車與變速調整、鏈條清潔和安全檢查，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What would each of six employees pay for a basic tune-up on a repair day?",
+        "question_zh": "維修日當天六位員工各需付多少基本保養費？",
+        "options": [
+          "$35",
+          "$55",
+          "$45",
+          "$10"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "同日五人以上每人省 10 美元，45 減 10 為 35 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What happens if it rains heavily?",
+        "question_zh": "若下大雨會如何？",
+        "options": [
+          "The appointment is rescheduled for free.",
+          "The booking is canceled with a fee.",
+          "The customer must bring the bicycle to a shop.",
+          "The work is done inside the van at extra cost."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段說大雨時會聯絡改期，不另收費，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-23",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Hartsmere Public Pool – Swimming Lesson Registration",
+        "meta": [
+          {
+            "label": "Participant:",
+            "value": "Sofia Lindgren, age 7"
+          },
+          {
+            "label": "Parent or guardian:",
+            "value": "Mr. Erik Lindgren"
+          },
+          {
+            "label": "Level:",
+            "value": "Level 2 (can float and kick unassisted)"
+          },
+          {
+            "label": "Session:",
+            "value": "Saturdays, 10:00–10:45 A.M., February 13 – April 3"
+          },
+          {
+            "label": "Fee:",
+            "value": "$96 (8 lessons)"
+          },
+          {
+            "label": "Member discount:",
+            "value": "10 percent (family membership no. HP-2208)"
+          },
+          {
+            "label": "Date:",
+            "value": "January 23"
+          }
+        ],
+        "paragraphs": [
+          "Classes with fewer than four participants may be combined or canceled, in which case the full fee is returned. Refunds requested by families are given only before the second lesson, minus a $10 processing charge. Missed lessons cannot be made up.",
+          "Swim caps are required for all participants. Goggles are recommended. Parents of children under eight must remain in the building during lessons and may watch from the upper viewing area.",
+          "Lessons are held in the indoor pool, where the water is kept at 29 degrees. Each group is led by a certified instructor with one assistant in the water. Changing rooms open twenty minutes before class, and lockers require a coin that is returned after use. Instructor assignments are announced one week before the session begins, and requests cannot always be granted. A progress card describing each child's skills will be given to families at the final lesson.",
+          "Parent's note: Sofia completed Level 1 last autumn with Ms. Dana, and she would be happy to have the same instructor if possible. She is a little nervous about deep water."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is Mr. Lindgren doing?",
+        "question_zh": "Lindgren 先生在做什麼？",
+        "options": [
+          "Renewing a family membership",
+          "Asking for a refund",
+          "Applying to teach swimming",
+          "Signing up his child for classes"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "表格為游泳課報名表，參加者為 7 歲的 Sofia，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How much will Mr. Lindgren most likely pay?",
+        "question_zh": "Lindgren 先生最可能付多少錢？",
+        "options": [
+          "$106.00",
+          "$96.00",
+          "$86.40",
+          "$86.00"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "原價 96 美元，家庭會員打九折，為 86.40 美元，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What must Mr. Lindgren do during lessons?",
+        "question_zh": "上課期間 Lindgren 先生必須做什麼？",
+        "options": [
+          "Sit beside the pool",
+          "Stay inside the building",
+          "Buy goggles at the desk",
+          "Swim alongside his daughter"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "表格規定未滿八歲兒童的家長須留在館內，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does Mr. Lindgren say he would like?",
+        "question_zh": "Lindgren 先生表示希望什麼？",
+        "options": [
+          "Permission to make up missed classes",
+          "A class in deeper water",
+          "The same teacher as before",
+          "A lesson on Sundays"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "備註說 Sofia 希望能由上次的 Dana 老師指導，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Members: Annual General Meeting of the Oakhollow Food Cooperative",
+        "meta": [],
+        "paragraphs": [
+          "The Annual General Meeting will be held on Saturday, February 20, at 10:00 A.M. in the community room above our Cedar Lane store.",
+          "The agenda includes a report on last year's sales, a vote on a proposed second store in the Northfield neighborhood, and the election of three board members. Members who wish to run for the board should submit a short statement to the office by February 5. Statements will be posted near the checkout counters the following week.",
+          "Only members whose annual fee is paid may vote. Those unable to attend may name another member to vote for them by completing a proxy form, available at the customer service desk or on our website. Forms must be returned by February 17.",
+          "Last year was a busy one for the cooperative: membership passed 2,000, and we began buying vegetables from six new local growers. Members are encouraged to read the annual report, which will be available online from February 1. Questions for the board may be submitted in advance or raised during the open discussion at the end of the meeting.",
+          "Coffee and pastries from our bakery section will be served from 9:30. Children are welcome, and a supervised play corner will be provided. Please let us know by February 12 if you plan to use it."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What will members vote on?",
+        "question_zh": "會員將對什麼進行投票？",
+        "options": [
+          "Whether to raise employee wages",
+          "Where to hold next year's meeting",
+          "Whether to open another store",
+          "How to price bakery items"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "第二段議程包含是否在 Northfield 開第二家店的表決，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What should a member who wants to join the board do?",
+        "question_zh": "想參選理事的會員應做什麼？",
+        "options": [
+          "Speak to cashiers at the checkout",
+          "Hand in a written statement by February 5",
+          "Complete a proxy form",
+          "Pay an extra fee by February 17"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第二段說有意參選者須於 2 月 5 日前繳交簡短聲明，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How can a member who cannot attend still vote?",
+        "question_zh": "無法出席的會員如何投票？",
+        "options": [
+          "By telephoning the board",
+          "By having another member vote for them",
+          "By voting online after the meeting",
+          "By sending an e-mail on the day"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "第三段說明可填委託書指定其他會員代為投票，因此答案是 (B)。"
+      },
+      {
+        "question_en": "By what date should parents report that they will use the play corner?",
+        "question_zh": "家長若要使用遊戲區，應在何日前告知？",
+        "options": [
+          "February 12",
+          "February 5",
+          "February 20",
+          "February 17"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段請於 2 月 12 日前告知，因此答案是 (A)。"
+      }
+    ]
   }
 ]
