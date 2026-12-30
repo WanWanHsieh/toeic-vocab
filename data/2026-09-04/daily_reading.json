@@ -7869,6 +7869,2017 @@
     ]
   },
   {
+    "date": "2026-12-06",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Quillhaven Ice Rink – Winter Skating Season",
+        "meta": [],
+        "paragraphs": [
+          "Lace up your skates! Quillhaven Ice Rink opens its outdoor rink in Market Square on Friday, December 11, and will welcome skaters every day through February 28.",
+          "Public sessions last 90 minutes and begin at 10:00 A.M., 1:00 P.M., 4:00 P.M., and 7:00 P.M. Admission is $12 for adults and $8 for children under 12. Skate rental is an additional $4 per pair. Visitors who bring their own skates may have them sharpened at our service desk while they wait.",
+          "New to the ice? Our instructors offer free 20-minute beginner lessons before the 10:00 A.M. session every Saturday. Lessons are limited to 15 people, so please sign up at the ticket booth at least half an hour in advance.",
+          "Planning a company outing? Groups of 20 or more receive 15 percent off admission and a complimentary hot chocolate for each guest. Group visits must be booked by e-mail at groups@quillhavenrink.com no later than one week before the event.",
+          "The rink may close without notice in heavy rain or strong wind. Check our Web site for the latest conditions before you leave home. Tickets for canceled sessions can be used on any other day of the season."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is being advertised?",
+        "question_zh": "這則廣告在宣傳什麼？",
+        "options": [
+          "A seasonal outdoor attraction",
+          "A sporting goods store",
+          "A professional ice show",
+          "A winter clothing sale"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告宣傳的是 12 月 11 日到 2 月 28 日開放的戶外溜冰場，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How much would an adult without skates pay for one session?",
+        "question_zh": "沒有自備冰鞋的成人參加一場要付多少錢？",
+        "options": [
+          "$8",
+          "$12",
+          "$16",
+          "$20"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "成人門票 12 美元，租冰鞋另加 4 美元，合計 16 美元，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about the beginner lessons?",
+        "question_zh": "關於初學者課程，文中指出什麼？",
+        "options": [
+          "They cost $4 per person.",
+          "They are offered once a week.",
+          "They last 90 minutes.",
+          "They must be booked by e-mail."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "免費的初學者課程只在每週六上午 10 點場次之前開課，也就是每週一次，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What can customers do if a session is canceled?",
+        "question_zh": "如果場次取消，顧客可以怎麼做？",
+        "options": [
+          "Use their tickets on another day",
+          "Receive a cash refund",
+          "Get a free hot chocolate",
+          "Rent skates at no charge"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段說明取消場次的票可在本季其他任何一天使用，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "memo",
+        "title": "Memo: New Vending Machines at the Ostrander Plant",
+        "meta": [
+          {
+            "label": "To:",
+            "value": "All plant employees"
+          },
+          {
+            "label": "From:",
+            "value": "Imani Fairbanks, Facilities Coordinator"
+          },
+          {
+            "label": "Date:",
+            "value": "December 7"
+          },
+          {
+            "label": "Subject:",
+            "value": "Break room vending machines"
+          }
+        ],
+        "paragraphs": [
+          "Following the results of October's employee survey, the six vending machines in our break rooms will be replaced next week. Many of you asked for healthier choices and a more convenient way to pay, and we have selected a new supplier, Snackwell Junction, that can provide both.",
+          "The old machines will be removed on Monday, December 14, and the new ones will be installed the following day. During this time, no snacks or drinks will be sold in the break rooms. The kitchen on the second floor will remain open, and free coffee and tea will be available there as usual.",
+          "The new machines offer fresh fruit, salads, and sandwiches in addition to snacks and beverages. They accept credit cards and mobile payments but do not take coins or bills. If you have money remaining on a prepaid card for the old machines, please bring the card to my office by December 18, and the balance will be returned to you in cash.",
+          "Should a machine fail to work properly, please do not contact the maintenance team. Instead, call the supplier directly at the number printed on the front of the machine."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why are the vending machines being replaced?",
+        "question_zh": "為什麼要更換販賣機？",
+        "options": [
+          "The old machines were too expensive.",
+          "The break rooms are being moved.",
+          "The supplier went out of business.",
+          "Employees requested improvements."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "備忘錄開頭說明是依據十月員工問卷的結果，許多人希望有更健康的選擇與更方便的付款方式，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What will happen on December 15?",
+        "question_zh": "12 月 15 日會發生什麼事？",
+        "options": [
+          "A survey will be sent out.",
+          "New equipment will be installed.",
+          "The second-floor kitchen will close.",
+          "Prepaid cards will be distributed."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "舊機器於 12 月 14 日移走，新機器隔天安裝，也就是 12 月 15 日，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is true about the new machines?",
+        "question_zh": "關於新機器，何者正確？",
+        "options": [
+          "They provide free coffee.",
+          "They sell only cold drinks.",
+          "They do not accept cash.",
+          "They require a prepaid card."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中說明新機器接受信用卡和行動支付，但不收硬幣或紙鈔，因此答案是 (C)。"
+      },
+      {
+        "question_en": "According to the memo, who should be contacted about a broken machine?",
+        "question_zh": "根據備忘錄，機器故障時應聯絡誰？",
+        "options": [
+          "Snackwell Junction",
+          "The maintenance team",
+          "Ms. Fairbanks",
+          "The kitchen staff"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "最後一段要求員工直接打機器正面的電話聯絡供應商，而供應商就是 Snackwell Junction，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Preventive Pest Treatment at Tilbury Row Shops",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 8"
+          },
+          {
+            "label": "Posted by:",
+            "value": "Tilbury Row Property Management"
+          }
+        ],
+        "paragraphs": [
+          "To all shop owners and managers:",
+          "Our annual preventive pest treatment will take place on the night of Sunday, December 13, between 9:00 P.M. and 3:00 A.M. The work will be carried out by Sentry Oak Pest Services in every ground-floor unit, as well as in the shared storage area and the loading dock.",
+          "Please prepare your unit before closing on Sunday. All food products must be placed in sealed containers or removed from the premises, and items stored on the floor should be moved at least 50 centimeters away from the walls. Technicians cannot treat a unit that has not been properly prepared, and owners will be charged $75 for a return visit.",
+          "A member of the management team will accompany the technicians and unlock each unit with a master key, so your presence is not required. If you have recently changed your locks, please deliver a copy of the new key to our office by noon on Friday, December 11.",
+          "The products used are safe once dry, and shops may open at their normal time on Monday morning. We recommend opening doors and windows for about 15 minutes before customers arrive.",
+          "Questions may be directed to Lionel Abara at 555-0148."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the notice mainly about?",
+        "question_zh": "這則公告主要是關於什麼？",
+        "options": [
+          "A change in shop opening hours",
+          "A yearly maintenance service",
+          "The repair of a loading dock",
+          "New rules for food sales"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告說明的是每年一次的預防性蟲害防治作業，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What are shop owners asked to do before Sunday night?",
+        "question_zh": "店家在週日晚上之前需要做什麼？",
+        "options": [
+          "Pay a $75 fee",
+          "Clean the storage area",
+          "Meet with the technicians",
+          "Move items away from the walls"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "文中要求把放在地上的物品移到離牆至少 50 公分處，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Who must visit the management office by December 11?",
+        "question_zh": "誰必須在 12 月 11 日前到管理辦公室？",
+        "options": [
+          "Owners who have replaced their locks",
+          "Owners who sell food",
+          "Owners who will be absent on Sunday",
+          "Owners who need a later appointment"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "公告要求最近換過鎖的店家在 12 月 11 日中午前送交新鑰匙，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is recommended for Monday morning?",
+        "question_zh": "公告建議週一早上做什麼？",
+        "options": [
+          "Opening later than usual",
+          "Washing the floors",
+          "Letting in fresh air",
+          "Calling Mr. Abara"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "文中建議在顧客到來前開門窗約 15 分鐘，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "double",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Clearmere Optical – Eyeglass Order Form",
+        "meta": [
+          {
+            "label": "Order number:",
+            "value": "CM-3096"
+          },
+          {
+            "label": "Customer:",
+            "value": "Mr. Desmond Vandermolen"
+          },
+          {
+            "label": "Order date:",
+            "value": "December 2"
+          },
+          {
+            "label": "Frame:",
+            "value": "Alden 52, dark green"
+          },
+          {
+            "label": "Lenses:",
+            "value": "Thin plastic, distance vision"
+          },
+          {
+            "label": "Lens coating:",
+            "value": "Anti-reflective"
+          },
+          {
+            "label": "Total:",
+            "value": "$268 (paid in full)"
+          },
+          {
+            "label": "Pickup location:",
+            "value": "Clearmere Optical, Granby Street"
+          }
+        ],
+        "paragraphs": [
+          "Orders are normally ready within seven business days. We will send you a message as soon as your glasses arrive at the store. Please bring this form and photo identification when you collect your order.",
+          "All frames carry a one-year warranty against manufacturing faults. Lenses may be exchanged free of charge within 30 days if you have difficulty adjusting to your new prescription.",
+          "Customer note: I spend most of my day driving between client offices, so reducing glare from headlights is my main concern. I will be traveling abroad from December 19 and need the glasses before I leave."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Your Order CM-3096",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Priscilla Nakagawa <pnakagawa@clearmereoptical.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Desmond Vandermolen <dvandermolen@fairpost.net>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 9"
+          },
+          {
+            "label": "Subject:",
+            "value": "Order CM-3096"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Vandermolen,",
+          "I am writing about the glasses you ordered last week. Your lenses are finished, but the manufacturer has told us that the frame you chose is out of stock in dark green until early January. The same frame is available immediately in black or navy blue.",
+          "If you choose one of these colors, your glasses will be ready on December 15, well before your trip. As an apology for the inconvenience, we would also include a hard travel case, which usually sells for $22, at no cost. Alternatively, we can keep your original order and lend you a temporary pair with your prescription until the green frame arrives.",
+          "Please let me know your decision by Friday, December 11. You may reply to this message or call the store at 555-0119. We are open until 7:00 P.M. on weekdays.",
+          "Kind regards,",
+          "Priscilla Nakagawa, Store Manager, Clearmere Optical"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is indicated on the form about the payment?",
+        "question_zh": "關於付款，表格上說明了什麼？",
+        "options": [
+          "It has already been completed.",
+          "It is due when the glasses are collected.",
+          "It was made by an employer.",
+          "It includes a $22 deposit."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "表格的 Total 欄註明 268 美元已全額付清，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why most likely did Mr. Vandermolen choose the lens coating?",
+        "question_zh": "Vandermolen 先生最可能為什麼選擇該鏡片鍍膜？",
+        "options": [
+          "He uses a computer all day.",
+          "He plays outdoor sports.",
+          "He often drives for work.",
+          "He has broken lenses before."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "他在備註說自己整天開車往返客戶辦公室，最在意減少車燈眩光，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What problem does Ms. Nakagawa mention?",
+        "question_zh": "Nakagawa 女士提到什麼問題？",
+        "options": [
+          "The lenses were made incorrectly.",
+          "An item is not available in a certain color.",
+          "A prescription has expired.",
+          "The store will close for the holidays."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "信中說明他選的深綠色鏡框缺貨到一月初，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does Ms. Nakagawa offer if Mr. Vandermolen selects a different color?",
+        "question_zh": "如果 Vandermolen 先生改選其他顏色，Nakagawa 女士會提供什麼？",
+        "options": [
+          "A longer warranty",
+          "A partial refund",
+          "Home delivery",
+          "A free travel case"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "信中表示若改選黑色或深藍色，會免費附贈硬殼旅行眼鏡盒，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about the black frame?",
+        "question_zh": "關於黑色鏡框，文中暗示什麼？",
+        "options": [
+          "It would be ready before Mr. Vandermolen goes abroad.",
+          "It costs more than the green one.",
+          "It is not covered by the warranty.",
+          "It must be ordered from another store."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信中說改選黑色可於 12 月 15 日完成，而表格註明他 12 月 19 日出國，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What should Mr. Vandermolen do by December 11?",
+        "question_zh": "Vandermolen 先生在 12 月 11 日前應該做什麼？",
+        "options": [
+          "Return a temporary pair",
+          "Inform the store of his choice",
+          "Bring in photo identification",
+          "Schedule an eye examination"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Nakagawa 女士請他在 12 月 11 日星期五前告知決定，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Keystone Lane Self-Storage – Unit Rental Agreement",
+        "meta": [
+          {
+            "label": "Renter:",
+            "value": "Ms. Beatriz Holloway"
+          },
+          {
+            "label": "Unit:",
+            "value": "B-27, ground floor, 3 m x 3 m"
+          },
+          {
+            "label": "Start date:",
+            "value": "December 10"
+          },
+          {
+            "label": "Minimum period:",
+            "value": "3 months"
+          },
+          {
+            "label": "Monthly rent:",
+            "value": "$95, due on the 10th of each month"
+          },
+          {
+            "label": "Security deposit:",
+            "value": "$95"
+          },
+          {
+            "label": "Access:",
+            "value": "Daily, 6:00 A.M. – 10:00 P.M."
+          },
+          {
+            "label": "Items to be stored:",
+            "value": "Office desks, display shelves, archived files"
+          }
+        ],
+        "paragraphs": [
+          "The renter will receive a personal gate code by e-mail on the start date. The renter must supply a lock for the unit; locks are also sold at our front office for $15.",
+          "Payments received more than five days late are subject to a $20 charge. To end the agreement, the renter must give written notice at least 14 days before moving out. The security deposit will be returned within ten days, provided the unit is empty and clean.",
+          "Food, plants, fuel, and other flammable materials may not be stored. The company does not insure the contents of units, and renters are encouraged to arrange their own coverage.",
+          "Renter's comments: Our shop is being remodeled, and we expect to reopen in March. A moving company will deliver our furniture on the morning of December 12. Please let me know whether their truck, which is four meters high, can pass through your main gate."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "How much must Ms. Holloway pay each month?",
+        "question_zh": "Holloway 女士每個月必須付多少錢？",
+        "options": [
+          "$15",
+          "$20",
+          "$190",
+          "$95"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "表格的 Monthly rent 欄註明每月租金為 95 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is the renter required to provide?",
+        "question_zh": "承租人必須自備什麼？",
+        "options": [
+          "A lock",
+          "A gate code",
+          "Storage shelves",
+          "Proof of insurance"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "條款說明承租人必須自備倉庫的鎖，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is a condition for the return of the deposit?",
+        "question_zh": "退還押金的條件是什麼？",
+        "options": [
+          "The rent must be paid in cash.",
+          "The unit must be rented for a year.",
+          "The unit must be left clean.",
+          "The lock must be returned."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "條款指出倉庫必須清空且乾淨，押金才會在十天內退還，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What does Ms. Holloway ask about?",
+        "question_zh": "Holloway 女士詢問什麼？",
+        "options": [
+          "How to extend the rental period",
+          "Whether a vehicle can enter the site",
+          "When the front office opens",
+          "Which moving company to hire"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "她在備註中詢問四公尺高的卡車能否通過大門，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "letter",
+        "title": "Letter: Your Subscription to Trailhead Quarterly",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 11"
+          },
+          {
+            "label": "To:",
+            "value": "Mr. Emrys Holmqvist, 88 Sable Court, Penwick"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Holmqvist,",
+          "Thank you for being a loyal reader of Trailhead Quarterly for the past six years. Our records show that your subscription will end with the winter issue, which will be mailed to you in early January.",
+          "If you renew before December 31, you will pay the current rate of $36 for four issues. Because of the rising cost of paper and postage, the price will increase to $42 on January 1. Readers who renew for two years will also receive our new pocket guide, Fifty Quiet Trails, written by our senior editor, Rosalind Keane.",
+          "Beginning with the spring issue, every print subscription will include access to our digital edition. You will be able to read the magazine on any device, download maps, and search more than 200 past articles. Instructions for creating an account will be printed inside the front cover.",
+          "To renew, simply complete the enclosed card and return it in the prepaid envelope. You may also renew on our Web site using the reader number printed above your address.",
+          "We hope to keep sharing the trail with you.",
+          "Sincerely,",
+          "Cornelius Baptiste, Subscriptions Manager"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the main purpose of the letter?",
+        "question_zh": "這封信的主要目的是什麼？",
+        "options": [
+          "To apologize for a late delivery",
+          "To request an article",
+          "To encourage a reader to renew a subscription",
+          "To confirm a change of address"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "信中告知訂閱即將到期，並說明續訂的優惠與方式，因此答案是 (C)。"
+      },
+      {
+        "question_en": "Why will the price go up?",
+        "question_zh": "為什麼價格會上漲？",
+        "options": [
+          "Production and mailing costs have increased.",
+          "The magazine will have more pages.",
+          "A new editor has been hired.",
+          "More issues will be published each year."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信中說明是因為紙張與郵資成本上升，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How can Mr. Holmqvist receive a copy of Fifty Quiet Trails?",
+        "question_zh": "Holmqvist 先生要如何獲得《Fifty Quiet Trails》？",
+        "options": [
+          "By creating an online account",
+          "By subscribing for two more years",
+          "By returning a survey card",
+          "By contacting Ms. Keane"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "信中提到續訂兩年的讀者可獲得這本新的口袋指南，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What will change with the spring issue?",
+        "question_zh": "從春季號開始會有什麼改變？",
+        "options": [
+          "The magazine will be published monthly.",
+          "Maps will no longer be included.",
+          "Readers will need a new reader number.",
+          "Print subscribers will have digital access."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "信中說明自春季號起，所有紙本訂閱都包含電子版，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Pendleton & Rusk Watch Repair – Expert Care for Every Timepiece",
+        "meta": [],
+        "paragraphs": [
+          "Has your favorite watch stopped keeping time? Bring it to Pendleton & Rusk, a family-owned workshop that has been repairing watches and clocks in Oldgate since 1968.",
+          "Our four certified watchmakers service both modern and antique pieces. Battery replacement takes about ten minutes and costs $14. Straps can be fitted while you wait. For mechanical watches, we recommend a full cleaning every five years; this service starts at $120 and usually takes three weeks.",
+          "Every repair begins with a free inspection. We will explain what is wrong, provide a written estimate, and start work only after you approve the price. All mechanical repairs are guaranteed for 12 months.",
+          "Can't come to the shop? Request a padded shipping box through our Web site, www.pendletonrusk.com, and mail your watch to us. Return shipping is free on repairs over $80.",
+          "This month only: bring in two watches for battery replacement and pay for just one.",
+          "Visit us at 41 Coppergate, next to the Oldgate Post Office, Tuesday through Saturday from 9:30 A.M. to 5:30 P.M. Please note that large clocks are seen by appointment only."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is indicated about Pendleton & Rusk?",
+        "question_zh": "關於 Pendleton & Rusk，文中指出什麼？",
+        "options": [
+          "It sells new watches.",
+          "It has been in business for decades.",
+          "It has several branches.",
+          "It is open every day."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "廣告說明這間家族工坊自 1968 年起就在修理鐘錶，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What happens before a repair begins?",
+        "question_zh": "開始維修之前會做什麼？",
+        "options": [
+          "The customer pays a deposit.",
+          "The watch is shipped to a factory.",
+          "A 12-month contract is signed.",
+          "The customer agrees to a price."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "廣告指出他們提供書面估價，待顧客同意價格後才開始作業，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How can a customer qualify for free return shipping?",
+        "question_zh": "顧客要如何獲得免費寄回服務？",
+        "options": [
+          "By spending more than $80 on a repair",
+          "By bringing in two watches",
+          "By purchasing a shipping box",
+          "By making an appointment"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "文中說明維修金額超過 80 美元即免寄回運費，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What special offer is available this month?",
+        "question_zh": "本月有什麼特別優惠？",
+        "options": [
+          "Free cleaning of antique clocks",
+          "A discount on leather straps",
+          "Two battery replacements for the price of one",
+          "A longer guarantee period"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "本月帶兩支錶來換電池只需付一支的費用，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "triple",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice: Call for Entries – Lanternfield Short Film Festival",
+        "meta": [
+          {
+            "label": "Issued by:",
+            "value": "Lanternfield Film Society"
+          },
+          {
+            "label": "Date:",
+            "value": "November 16"
+          }
+        ],
+        "paragraphs": [
+          "The Lanternfield Film Society invites filmmakers to submit work for its ninth annual Short Film Festival, to be held at the Orpheum Cinema from March 12 to 14.",
+          "Films may be entered in one of three categories: Drama, Documentary, or Animation. Each film must be no longer than 20 minutes and must have been completed after January 1 of last year. Films in languages other than English must include English subtitles.",
+          "The entry fee is $30 per film, or $15 for full-time students. The deadline for entries is December 20. Selected filmmakers will be notified by January 25 and will receive two free passes to all festival events.",
+          "A panel of judges will award a prize of $2,000 in each category. Entries must be submitted through our Web site; we no longer accept discs by mail."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Question About My Festival Entry",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Anneliese Korda <akorda@brightreel.org>"
+          },
+          {
+            "label": "To:",
+            "value": "entries@lanternfieldfilm.org"
+          },
+          {
+            "label": "Date:",
+            "value": "December 10"
+          },
+          {
+            "label": "Subject:",
+            "value": "Entry question"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I would like to enter my film, The Last Ferryman, in your Documentary category. It follows a retired boat operator during his final week of work. I finished editing it this past June, and most of the interviews are in Hungarian with English subtitles.",
+          "I have two questions. First, the current version of my film runs for 23 minutes. Would you consider making an exception, or should I prepare a shorter version? Second, I am studying film full-time at Dunmere College. What document do I need in order to pay the reduced fee?",
+          "I am also interested in helping at the festival. If you need volunteers in March, please let me know how to apply.",
+          "Thank you for your help.",
+          "Anneliese Korda"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Re: Question About My Festival Entry",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Tobias Wren <twren@lanternfieldfilm.org>"
+          },
+          {
+            "label": "To:",
+            "value": "Anneliese Korda <akorda@brightreel.org>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 13"
+          },
+          {
+            "label": "Subject:",
+            "value": "Re: Entry question"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Korda,",
+          "Thank you for your interest in our festival. Your film sounds fascinating, but to be fair to all participants, we cannot make exceptions to the time limit. You are welcome to submit a shorter version. Because several other filmmakers have asked for more time, we have decided to extend the deadline by one week, so I hope you will be able to make the necessary cuts.",
+          "To receive the reduced fee, please upload a photo of your current college identification card with your entry form.",
+          "We would be delighted to have your help in March. Our volunteer coordinator, Philippa Osei, will hold an online information session on January 14, and I have asked her to send you the details.",
+          "Best wishes,",
+          "Tobias Wren, Festival Director"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is stated about the festival?",
+        "question_zh": "關於影展，公告中說明了什麼？",
+        "options": [
+          "It takes place every year.",
+          "It is held at a college.",
+          "It accepts entries by mail.",
+          "It lasts for one week."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "公告寫明這是第九屆年度短片影展，每年舉辦，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What will selected filmmakers receive?",
+        "question_zh": "入選的影片創作者會得到什麼？",
+        "options": [
+          "A refund of the entry fee",
+          "A $2,000 payment",
+          "A copy of the festival program",
+          "Free admission to events"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "公告說明入選者會獲得兩張可參加所有活動的免費通行證，因此答案是 (D)。"
+      },
+      {
+        "question_en": "How much will Ms. Korda most likely pay to enter her film?",
+        "question_zh": "Korda 女士報名最可能付多少錢？",
+        "options": [
+          "$20",
+          "$15",
+          "$30",
+          "$45"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告載明全職學生的報名費為 15 美元，而她在信中表示自己是全職學生，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Which requirement does Ms. Korda's film currently NOT meet?",
+        "question_zh": "Korda 女士的影片目前不符合哪一項要求？",
+        "options": [
+          "The completion date",
+          "The subtitle language",
+          "The maximum length",
+          "The film category"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "公告規定影片不得超過 20 分鐘，但她的影片長 23 分鐘，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is the new deadline for entries?",
+        "question_zh": "新的報名截止日期是哪一天？",
+        "options": [
+          "December 20",
+          "December 27",
+          "January 14",
+          "January 25"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告原定截止日為 12 月 20 日，Wren 先生說延長一週，即 12 月 27 日，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does Mr. Wren ask Ms. Korda to provide?",
+        "question_zh": "Wren 先生請 Korda 女士提供什麼？",
+        "options": [
+          "An image of a student card",
+          "A letter from an instructor",
+          "A list of interviewees",
+          "A written translation"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "他請她上傳目前學生證的照片以享優惠費用，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why will Ms. Osei contact Ms. Korda?",
+        "question_zh": "Osei 女士為什麼會聯絡 Korda 女士？",
+        "options": [
+          "To explain how to edit a film",
+          "To announce the judges' decision",
+          "To give her information about volunteering",
+          "To collect an unpaid fee"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "Osei 女士是志工協調員，Wren 先生已請她寄送志工說明會的細節，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Parents: Winter Schedule at Little Acorns Childcare Center",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 14"
+          },
+          {
+            "label": "From:",
+            "value": "Geraldine Mbeki, Center Director"
+          }
+        ],
+        "paragraphs": [
+          "Dear parents,",
+          "Please note the following changes to our schedule for the coming weeks.",
+          "The center will close at 1:00 P.M. on Thursday, December 24, and will remain closed until Monday, January 4. Lunch will be served as usual on December 24, but there will be no afternoon snack. Fees for the closure period have already been removed from your January bill.",
+          "From January 4, the main entrance on Birch Street will be closed for about three weeks while a covered walkway is built. During this time, please use the garden gate on Fenwick Road. Because there is no parking on Fenwick Road before 9:00 A.M., we have arranged for families to use the parking area of the Grace Street Bakery, a two-minute walk away. Please display the enclosed orange card on your dashboard so that the bakery staff can recognize your vehicle.",
+          "Finally, if anyone other than a parent will be picking up your child, we need that person's name and phone number in writing at least one day in advance. Staff will ask to see identification.",
+          "Thank you for your cooperation, and best wishes for the season."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "When will the center reopen after the holiday?",
+        "question_zh": "中心在假期後何時重新開放？",
+        "options": [
+          "On December 24",
+          "On December 28",
+          "On January 4",
+          "On January 25"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "公告說明中心將休館至 1 月 4 日星期一，因此答案是 (C)。"
+      },
+      {
+        "question_en": "Why will the main entrance be closed?",
+        "question_zh": "為什麼正門會關閉？",
+        "options": [
+          "A structure is being added.",
+          "The street is being repaved.",
+          "The door was damaged.",
+          "The garden is being replanted."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "公告說明正門關閉約三週是為了興建有遮蔽的走道，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is the orange card for?",
+        "question_zh": "橘色卡片的用途是什麼？",
+        "options": [
+          "Entering through the garden gate",
+          "Receiving a discount at a bakery",
+          "Picking up a child",
+          "Identifying cars in a parking area"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "公告請家長把橘色卡片放在儀表板上，讓麵包店員工能辨識車輛，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What must parents do if a friend will collect their child?",
+        "question_zh": "若由朋友接孩子，家長必須做什麼？",
+        "options": [
+          "Call the center on the same day",
+          "Send the person's details beforehand",
+          "Pay an additional fee",
+          "Accompany the person to the gate"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告要求至少提前一天以書面提供接送者的姓名和電話，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Tastewright Research – Snack Panel Application",
+        "meta": [
+          {
+            "label": "Applicant:",
+            "value": "Mr. Florian Adeyemi"
+          },
+          {
+            "label": "Age group:",
+            "value": "35–44"
+          },
+          {
+            "label": "Occupation:",
+            "value": "Bus driver"
+          },
+          {
+            "label": "Food allergies:",
+            "value": "Peanuts"
+          },
+          {
+            "label": "Available times:",
+            "value": "Weekday mornings"
+          },
+          {
+            "label": "How did you hear about us?:",
+            "value": "From a coworker"
+          },
+          {
+            "label": "Date:",
+            "value": "December 15"
+          }
+        ],
+        "paragraphs": [
+          "Tastewright Research helps food companies improve products before they reach the supermarket. Panel members visit our kitchen in Norcott about once a month, sample up to six items, and answer questions on a tablet computer. Each session lasts approximately one hour, and members receive a $35 gift card after every visit.",
+          "Applicants must be at least 18 years old and must not work for a food manufacturer or an advertising agency. Members with allergies are welcome, but they will be invited only to sessions in which the ingredient in question is not used.",
+          "Please do not smoke, drink coffee, or wear perfume for two hours before a session, as these can affect your ability to taste and smell.",
+          "New members attend a short training session before joining their first panel. The next training dates are January 6 at 10:00 A.M. and January 9 at 2:00 P.M.",
+          "Applicant's comments: I took part in a similar panel for a beverage company two years ago and enjoyed it very much. My work shift starts at noon, so I would prefer the earlier training date."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What do panel members do?",
+        "question_zh": "試吃小組成員要做什麼？",
+        "options": [
+          "Prepare snacks in a kitchen",
+          "Give opinions on food products",
+          "Sell products in supermarkets",
+          "Design food packaging"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "表格說明成員會試吃最多六種產品並在平板電腦上回答問題，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Who is NOT eligible to join the panel?",
+        "question_zh": "誰不符合加入資格？",
+        "options": [
+          "An employee of an advertising agency",
+          "A person with a food allergy",
+          "A person who drinks coffee",
+          "A driver who works in the afternoon"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "申請條件規定不得任職於食品製造商或廣告公司，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is suggested about Mr. Adeyemi?",
+        "question_zh": "關於 Adeyemi 先生，文中暗示什麼？",
+        "options": [
+          "He has worked at Tastewright Research before.",
+          "He is available on weekends.",
+          "He learned about the panel online.",
+          "He will not be invited to test products containing peanuts."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "他對花生過敏，而規定指出過敏者只會受邀參加未使用該成分的場次，因此答案是 (D)。"
+      },
+      {
+        "question_en": "When will Mr. Adeyemi most likely attend training?",
+        "question_zh": "Adeyemi 先生最可能何時參加訓練？",
+        "options": [
+          "On January 6 at 10:00 A.M.",
+          "On January 6 at 2:00 P.M.",
+          "On January 9 at 10:00 A.M.",
+          "On January 9 at 2:00 P.M."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "他表示中午開始上班，偏好較早的訓練日期，也就是 1 月 6 日上午 10 點，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "double",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Price Change for Highland Blend Coffee",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Mateus Zelenko <mzelenko@emberandoak.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Noelle Castellan <noelle@thebluekettle.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 15"
+          },
+          {
+            "label": "Subject:",
+            "value": "Highland Blend pricing"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Castellan,",
+          "Thank you for serving Ember & Oak coffee at your three cafés this year. I am writing to let you know about a change that will affect your regular order.",
+          "Poor weather reduced last season's harvest, and the cost of the beans used in our Highland Blend has risen sharply. As a result, from January 15 the price will increase from $19 to $22 per kilogram. The prices of our other coffees will stay the same.",
+          "If you would like to keep your costs down, I suggest trying our new Valley Blend at $18 per kilogram. It has a similar chocolate flavor but is slightly lighter. I would be happy to send you a free two-kilogram sample so that your staff and customers can compare the two.",
+          "Orders placed before January 15 will be charged at the current price, up to a maximum of 60 kilograms per customer.",
+          "Kind regards,",
+          "Mateus Zelenko, Account Manager, Ember & Oak Roasters"
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Re: Price Change for Highland Blend Coffee",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Noelle Castellan <noelle@thebluekettle.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Mateus Zelenko <mzelenko@emberandoak.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 16"
+          },
+          {
+            "label": "Subject:",
+            "value": "Re: Highland Blend pricing"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Zelenko,",
+          "Thank you for telling us about the increase in advance. Our regular customers are very fond of the Highland Blend, so I do not want to replace it completely. However, I would like to accept your offer of a sample. If the reaction is positive, we may use the Valley Blend for our iced drinks.",
+          "In the meantime, please send us the maximum amount of Highland Blend available at the current price. We normally have everything delivered to our Quay Street café, but the storage room there is being repainted. Could you deliver this order to our Milford Avenue location instead? Someone will be there to receive it from 6:30 A.M. on any weekday.",
+          "One more thing: the last two invoices were sent to our former bookkeeper. Please address future invoices to Gideon Pratt at accounts@thebluekettle.com.",
+          "Best regards,",
+          "Noelle Castellan, Owner, The Blue Kettle"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is the price of the Highland Blend increasing?",
+        "question_zh": "Highland Blend 為什麼漲價？",
+        "options": [
+          "Delivery costs have risen.",
+          "The packaging has been redesigned.",
+          "The harvest was smaller than usual.",
+          "Demand from cafés has fallen."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "Zelenko 先生說明惡劣天候使上一季收成減少，咖啡豆成本大增，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What is indicated about the Valley Blend?",
+        "question_zh": "關於 Valley Blend，文中指出什麼？",
+        "options": [
+          "It will become more expensive in January.",
+          "It is a recently introduced product.",
+          "It has a stronger flavor than the Highland Blend.",
+          "It is sold only in two-kilogram bags."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "Zelenko 先生稱它為「我們新的 Valley Blend」，表示是新推出的產品，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How much Highland Blend does Ms. Castellan order?",
+        "question_zh": "Castellan 女士訂購多少 Highland Blend？",
+        "options": [
+          "60 kilograms",
+          "2 kilograms",
+          "19 kilograms",
+          "22 kilograms"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她要求以現價可購買的最大數量，而第一封信說明上限為每位客戶 60 公斤，因此答案是 (A)。"
+      },
+      {
+        "question_en": "How might Ms. Castellan use the Valley Blend?",
+        "question_zh": "Castellan 女士可能如何使用 Valley Blend？",
+        "options": [
+          "In baked goods",
+          "As a gift for customers",
+          "As a replacement at all her cafés",
+          "In cold beverages"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "她表示若反應良好，可能把它用在冰飲上，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why does Ms. Castellan request a different delivery location?",
+        "question_zh": "Castellan 女士為什麼要求更改送貨地點？",
+        "options": [
+          "A café has moved to a new address.",
+          "A storage area is being painted.",
+          "The Quay Street café opens too late.",
+          "An employee is on vacation."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "她說 Quay Street 店的儲藏室正在重新粉刷，因此答案是 (B)。"
+      },
+      {
+        "question_en": "Who most likely is Mr. Pratt?",
+        "question_zh": "Pratt 先生最可能是誰？",
+        "options": [
+          "A person who handles payments",
+          "A delivery driver",
+          "A coffee farmer",
+          "A former bookkeeper"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "Castellan 女士請對方日後把發票寄給 Pratt 先生，其信箱為會計用信箱，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "single",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Cipher Street Escape Rooms – Team Challenges for Companies",
+        "meta": [],
+        "paragraphs": [
+          "Looking for a team event that people will still be talking about next month? At Cipher Street, groups of four to eight have 60 minutes to search for clues, solve puzzles, and unlock the final door.",
+          "Choose from three rooms. The Clockmaker's Attic is ideal for first-time players. Midnight at the Museum requires careful observation and good communication. The Submarine, our most difficult room, has been completed by only one group in five.",
+          "Our Corporate Package costs $34 per person and includes one game, a private meeting room for an hour afterward, and light refreshments. A trained host will also watch your team during the game and lead a short discussion about how its members worked together. Up to 24 people can play at the same time in separate rooms.",
+          "Corporate events are available Monday through Thursday from 10:00 A.M. to 6:00 P.M. A deposit of 20 percent is required to hold your date. Dates may be changed free of charge up to five days before the event.",
+          "Book by January 8 for any date in January or February, and each participant will receive a souvenir team photo. Call 555-0172 or visit www.cipherstreet.com."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "For whom is the advertisement most likely intended?",
+        "question_zh": "這則廣告最可能是針對誰？",
+        "options": [
+          "Teachers organizing school trips",
+          "Designers of computer games",
+          "Families celebrating birthdays",
+          "Managers planning staff activities"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "標題與內容都在介紹給公司團隊的活動與企業方案，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is suggested about The Submarine?",
+        "question_zh": "關於 The Submarine，文中暗示什麼？",
+        "options": [
+          "Most groups fail to finish it.",
+          "It is suitable for beginners.",
+          "It costs more than the other rooms.",
+          "It is the newest room."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告指出五組中只有一組能完成，表示大多數隊伍失敗，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is included in the Corporate Package?",
+        "question_zh": "企業方案包含什麼？",
+        "options": [
+          "Transportation to the site",
+          "A three-course lunch",
+          "A discussion led by a host",
+          "Entry to all three rooms"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "方案包含受過訓練的主持人帶領關於團隊合作的簡短討論，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How can customers receive a photo?",
+        "question_zh": "顧客如何獲得照片？",
+        "options": [
+          "By paying the full price in advance",
+          "By making a reservation by January 8",
+          "By completing a room in 60 minutes",
+          "By bringing 24 participants"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最後一段說明 1 月 8 日前預訂一、二月的日期，每位參加者可獲贈團隊照片，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Postponement of Aerial Survey at Drayton Quarry",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Sunniva Marchetti <smarchetti@skymarkmapping.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Edmund Adebanjo <eadebanjo@draytonstone.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 18"
+          },
+          {
+            "label": "Subject:",
+            "value": "Monday's survey"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Adebanjo,",
+          "I am sorry to tell you that we need to postpone the drone survey of Drayton Quarry scheduled for Monday, December 21. The weather service is forecasting winds of more than 50 kilometers per hour, and our drones cannot be flown safely above 35.",
+          "Conditions should improve by the middle of the week. We could send the same two-person crew on Wednesday, December 23, at 9:00 A.M. If that is too close to the holidays, our next opening is Tuesday, January 5. Either way, you will not be charged for the change, and you will still receive the finished maps within ten working days of the flight.",
+          "As before, we ask that all trucks and digging machines remain parked during the flight, which will take about two hours. It would also help if a member of your staff could meet the crew at the north gate with safety helmets.",
+          "Please let me know by the end of today which date you prefer, as I need to reserve the equipment.",
+          "Sincerely,",
+          "Sunniva Marchetti, Operations Planner, Skymark Mapping"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is the survey being postponed?",
+        "question_zh": "為什麼測量要延期？",
+        "options": [
+          "Strong winds are expected.",
+          "A drone needs repairs.",
+          "A crew member is ill.",
+          "The quarry will be closed."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "信中說明氣象單位預測風速超過每小時 50 公里，無人機無法安全飛行，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is indicated about the new appointment?",
+        "question_zh": "關於新的預約，信中指出什麼？",
+        "options": [
+          "It will require a larger crew.",
+          "It will take place in the afternoon.",
+          "It will not involve an extra fee.",
+          "It must be before the holidays."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "信中表示無論選哪一天都不會因更改而收費，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What should happen at the quarry during the flight?",
+        "question_zh": "飛行期間採石場應該怎麼做？",
+        "options": [
+          "The north gate should be locked.",
+          "Vehicles should not move.",
+          "Staff should take photographs.",
+          "Work should continue as normal."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "信中要求飛行期間所有卡車和挖掘機都停好不動，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is Mr. Adebanjo asked to do today?",
+        "question_zh": "Adebanjo 先生今天被要求做什麼？",
+        "options": [
+          "Order safety helmets",
+          "Review some maps",
+          "Reserve equipment",
+          "Choose a date"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Marchetti 女士請他在今天結束前告知偏好的日期，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "type": "single",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Fairholm Auction House – Consignment Form",
+        "meta": [
+          {
+            "label": "Seller:",
+            "value": "Mrs. Leocadia Brandt"
+          },
+          {
+            "label": "Item:",
+            "value": "Oak writing desk with brass handles, made around 1890"
+          },
+          {
+            "label": "Condition:",
+            "value": "Good; small scratch on left side"
+          },
+          {
+            "label": "Estimated value:",
+            "value": "$1,400 – $1,800"
+          },
+          {
+            "label": "Minimum price:",
+            "value": "$1,200"
+          },
+          {
+            "label": "Sale:",
+            "value": "Winter Furniture Auction, January 23"
+          },
+          {
+            "label": "Form completed:",
+            "value": "December 19"
+          }
+        ],
+        "paragraphs": [
+          "Fairholm Auction House will photograph the item and describe it in the printed and online catalogs. Items must be delivered to our Weir Street warehouse no later than January 9. Collection from the seller's home can be arranged for $60.",
+          "If the item is sold, the seller pays a commission of 12 percent of the final price. Payment is sent by bank transfer within 15 working days of the auction. If bidding does not reach the minimum price, the item will not be sold, and the seller may either collect it within two weeks or enter it in the next auction without an additional charge.",
+          "Sellers may withdraw an item at no cost until the catalog is printed on January 4. After that date, a withdrawal fee of $100 applies.",
+          "Seller's comments: The desk belonged to my grandfather, who was a ship's captain. I have a photograph of him sitting at it and would gladly lend it for the catalog. I do not own a vehicle large enough for the desk, so please contact me to arrange collection."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What will happen if the highest bid is $1,000?",
+        "question_zh": "如果最高出價是 1,000 美元會怎樣？",
+        "options": [
+          "Mrs. Brandt will pay a $100 fee.",
+          "The desk will remain unsold.",
+          "The desk will be sold at a discount.",
+          "The commission will be reduced."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "最低價為 1,200 美元，而條款說明未達最低價就不會售出，因此答案是 (B)。"
+      },
+      {
+        "question_en": "By when must the desk arrive at the warehouse?",
+        "question_zh": "書桌必須在何時之前送達倉庫？",
+        "options": [
+          "December 19",
+          "January 4",
+          "January 9",
+          "January 23"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "條款規定物品最晚須於 1 月 9 日送到 Weir Street 倉庫，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What does Mrs. Brandt offer to provide?",
+        "question_zh": "Brandt 太太表示願意提供什麼？",
+        "options": [
+          "An old family photograph",
+          "A repair receipt",
+          "A letter from a ship's captain",
+          "A set of brass handles"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她在備註表示有祖父坐在書桌前的照片，願意借給目錄使用，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is most likely true about Mrs. Brandt?",
+        "question_zh": "關於 Brandt 太太，何者最可能正確？",
+        "options": [
+          "She will attend the auction in person.",
+          "She plans to withdraw the item.",
+          "She has sold items at Fairholm before.",
+          "She will pay $60 for transportation."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "她要求安排到府收件，而表格註明此服務費用為 60 美元，因此答案是 (D)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "type": "double",
+    "category": "advertisement",
+    "passages": [
+      {
+        "kind": "advertisement",
+        "title": "Latchford Smart Locks – Keyless Entry for Small Offices",
+        "meta": [],
+        "paragraphs": [
+          "Tired of replacing lost keys? With Latchford smart locks, your employees open the door with a phone, a card, or a six-digit code, and you decide who can enter and when.",
+          "The Latchford One ($149) fits most standard doors and stores up to 25 users. The Latchford Pro ($229) stores up to 200 users, keeps a record of every entry for 90 days, and sends an alert to your phone if a door is left open. Both models run on ordinary batteries that last about a year.",
+          "Professional installation is available for $60 per door in the Kelford area. Our technicians will also show you how to add and remove users. Customers who order three or more locks before January 15 receive free installation.",
+          "Every lock comes with a two-year warranty and telephone support seven days a week.",
+          "Not sure which model is right for you? Send a photo of your door to advice@latchfordlocks.com, and one of our specialists will reply within one business day."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Locks for Our New Office",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Rajiv Thornquist <rthornquist@meadowlarkdesign.com>"
+          },
+          {
+            "label": "To:",
+            "value": "advice@latchfordlocks.com"
+          },
+          {
+            "label": "Date:",
+            "value": "December 20"
+          },
+          {
+            "label": "Subject:",
+            "value": "Locks for our new office"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "I manage a design company with 18 employees, and we are moving to a new office in central Kelford on January 11. We would like to install smart locks on four doors: the front entrance, the back entrance, the supply room, and the computer room. I have attached a photo of each door.",
+          "It is important for us to be able to see who has entered the building and at what time, so I believe we need the more advanced model. Can you confirm that it will fit the front entrance? That door is made of glass with a metal frame, and I am concerned that it may not be suitable.",
+          "I would like the work to be finished before our move. The building will be empty from January 4, so your technicians could come at any time that week. If everything is suitable, I will place the order at once.",
+          "Thank you,",
+          "Rajiv Thornquist, Office Manager, Meadowlark Design"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is a feature of both lock models?",
+        "question_zh": "兩款門鎖共同的特點是什麼？",
+        "options": [
+          "They store up to 200 users.",
+          "They send alerts to a phone.",
+          "They are powered by batteries.",
+          "They must be installed by a technician."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "廣告指出兩款都使用一般電池，約可用一年，因此答案是 (C)。"
+      },
+      {
+        "question_en": "According to the advertisement, why should customers send a photo?",
+        "question_zh": "根據廣告，顧客為什麼要寄照片？",
+        "options": [
+          "To get advice on choosing a product",
+          "To receive a warranty",
+          "To report a damaged lock",
+          "To register a new user"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "廣告說不確定哪款適合時，可寄門的照片給專員取得建議，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Which feature is most important to Mr. Thornquist?",
+        "question_zh": "哪項功能對 Thornquist 先生最重要？",
+        "options": [
+          "The long battery life",
+          "The record of entries",
+          "The low price",
+          "The telephone support"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "他說能看到誰在何時進入大樓很重要，因此答案是 (B)。"
+      },
+      {
+        "question_en": "How much will Mr. Thornquist most likely pay for each lock?",
+        "question_zh": "Thornquist 先生每個門鎖最可能付多少錢？",
+        "options": [
+          "$60",
+          "$149",
+          "$289",
+          "$229"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "他需要能記錄進出的進階款，也就是廣告中售價 229 美元的 Latchford Pro，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is Mr. Thornquist concerned about?",
+        "question_zh": "Thornquist 先生擔心什麼？",
+        "options": [
+          "Whether a lock will work on a glass door",
+          "Whether employees will lose their cards",
+          "Whether the building will be open",
+          "Whether a photo was received"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "他擔心玻璃材質加金屬框的前門可能不適合安裝，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What is suggested about Mr. Thornquist's order?",
+        "question_zh": "關於 Thornquist 先生的訂單，文中暗示什麼？",
+        "options": [
+          "It will be delivered to his current office.",
+          "It will include 18 locks.",
+          "It will qualify for free installation.",
+          "It will be placed after January 15."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "他需要四個門鎖並打算在一月初完工前下單，符合廣告中 1 月 15 日前訂三個以上免安裝費的條件，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "single",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Listeners: Program Changes at Radio Calder 98.4",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 21"
+          },
+          {
+            "label": "Issued by:",
+            "value": "Radio Calder Programming Office"
+          }
+        ],
+        "paragraphs": [
+          "Starting Monday, January 4, Radio Calder will introduce a new weekday schedule based on suggestions from more than 900 listeners.",
+          "Morning Harbor, hosted by Winifred Salazar, will begin at 6:00 A.M. instead of 7:00 A.M. so that early commuters can enjoy local news, traffic, and weather reports. The program will now run for four hours. Business Brief will move from the evening to 12:30 P.M. and will be extended from 15 to 30 minutes.",
+          "We are also pleased to announce a new program, Kitchen Table Stories, in which residents of the Calder Valley talk about their lives and work. It will be broadcast at 7:00 P.M. on Wednesdays. If you or someone you know has a story to share, please write to stories@radiocalder.org.",
+          "After 11 years on the air, Classical Evenings will end on December 30, as its host, Barnaby Yoon, is retiring. Past episodes will remain available on our Web site until the end of June.",
+          "Weekend programming will not change. A printed copy of the full schedule can be picked up at our studio on Tanner Street or at any public library in the valley."
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why is the schedule being changed?",
+        "question_zh": "為什麼節目表要更改？",
+        "options": [
+          "The station has a new owner.",
+          "Several hosts resigned.",
+          "The studio is moving.",
+          "Listeners provided ideas."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "公告說明新節目表是根據 900 多位聽眾的建議制定，因此答案是 (D)。"
+      },
+      {
+        "question_en": "When will Morning Harbor end each day?",
+        "question_zh": "Morning Harbor 每天幾點結束？",
+        "options": [
+          "At 10:00 A.M.",
+          "At 7:00 A.M.",
+          "At 11:00 A.M.",
+          "At 12:30 P.M."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "節目改為早上 6 點開始，長度四小時，所以上午 10 點結束，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What are listeners invited to do?",
+        "question_zh": "公告邀請聽眾做什麼？",
+        "options": [
+          "Vote for a favorite host",
+          "Suggest people to appear on a program",
+          "Attend a retirement party",
+          "Volunteer at a library"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告請有故事可分享的人，或認識這類人的聽眾寫信給新節目，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is indicated about Classical Evenings?",
+        "question_zh": "關於 Classical Evenings，文中指出什麼？",
+        "options": [
+          "It will move to weekends.",
+          "It will have a new host.",
+          "It can still be heard online for several months.",
+          "It was first broadcast last year."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "節目結束後，過去的集數仍會在網站上保留到六月底，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "single",
+    "category": "correspondence",
+    "passages": [
+      {
+        "kind": "email",
+        "title": "E-mail: Measurements for Hotel Staff Uniforms",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Clementine Dubrow <cdubrow@stitchandvale.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Hamish Abernethy <habernethy@larkspurinn.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 22"
+          },
+          {
+            "label": "Subject:",
+            "value": "Uniform order SV-518"
+          }
+        ],
+        "paragraphs": [
+          "Dear Mr. Abernethy,",
+          "Thank you for choosing Stitch & Vale to make the new uniforms for your front desk and dining room teams. I have received the size list you sent yesterday, and I need to check a few details before we begin cutting the fabric.",
+          "Your order is for 32 jackets, but the list contains measurements for only 29 people. Could you send me the missing information? If those positions have not been filled yet, we can make the remaining jackets in medium, our most commonly requested size, and adjust them later at no charge.",
+          "Also, the burgundy fabric you selected can be cleaned only by a professional dry cleaner. For the dining room, where stains are common, you may prefer our washable version. It looks almost identical and costs $4 less per jacket. I mailed a small sample to you this morning.",
+          "Our workshop will be closed from December 25 to January 3. If I receive your answers by tomorrow evening, production can begin on January 4, and the uniforms will be delivered by January 29, in time for your reopening.",
+          "Best regards,",
+          "Clementine Dubrow, Client Services, Stitch & Vale"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "Why did Ms. Dubrow write to Mr. Abernethy?",
+        "question_zh": "Dubrow 女士為什麼寫信給 Abernethy 先生？",
+        "options": [
+          "To clarify the details of an order",
+          "To announce a price increase",
+          "To apologize for a late delivery",
+          "To request payment"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她表示在開始裁布前需要確認幾項訂單細節，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What problem does Ms. Dubrow mention?",
+        "question_zh": "Dubrow 女士提到什麼問題？",
+        "options": [
+          "A fabric is out of stock.",
+          "Some jackets are the wrong color.",
+          "A size list was sent to the wrong address.",
+          "Some measurements are missing."
+        ],
+        "answer_index": 3,
+        "explanation_zh": "訂單為 32 件外套，但名單上只有 29 人的尺寸，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why does Ms. Dubrow recommend a different fabric?",
+        "question_zh": "Dubrow 女士為什麼推薦另一種布料？",
+        "options": [
+          "It is warmer.",
+          "It is easier to clean.",
+          "It is more colorful.",
+          "It lasts longer."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "原布料只能乾洗，而餐廳常有污漬，所以她推薦可水洗的版本，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What must happen for production to start on January 4?",
+        "question_zh": "要在 1 月 4 日開始生產，必須先發生什麼事？",
+        "options": [
+          "The hotel must reopen.",
+          "Three employees must be hired.",
+          "Mr. Abernethy must reply by December 23.",
+          "The sample must be returned."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "信件日期為 12 月 22 日，她要求在明天晚上前收到答覆，也就是 12 月 23 日，因此答案是 (C)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "triple",
+    "category": "form",
+    "passages": [
+      {
+        "kind": "form",
+        "title": "Whitlock Snow Services – Service Request Form",
+        "meta": [
+          {
+            "label": "Business name:",
+            "value": "Juniper Lane Veterinary Supply"
+          },
+          {
+            "label": "Contact:",
+            "value": "Ms. Odette Rasmussen"
+          },
+          {
+            "label": "Address:",
+            "value": "210 Juniper Lane, Stowbridge"
+          },
+          {
+            "label": "Area to be cleared:",
+            "value": "Customer parking lot (24 spaces) and front walkway"
+          },
+          {
+            "label": "Plan requested:",
+            "value": "Standard"
+          },
+          {
+            "label": "Start date:",
+            "value": "January 4"
+          },
+          {
+            "label": "Submitted:",
+            "value": "December 21"
+          }
+        ],
+        "paragraphs": [
+          "Please describe any special conditions at your property:",
+          "Our delivery trucks arrive at 6:30 each morning, so the parking lot must be cleared before then. There is a low stone wall along the east side of the lot that is difficult to see when it is covered with snow. We will mark it with orange poles before the season begins.",
+          "Please do not pile snow near the loading door at the rear of the building.",
+          "How did you learn about our company?",
+          "The owner of the garden center next door, Mr. Pascoe, has used your service for three winters and speaks highly of it."
+        ],
+        "table": null
+      },
+      {
+        "kind": "webpage",
+        "title": "Whitlock Snow Services – Seasonal Plans",
+        "meta": [],
+        "paragraphs": [
+          "All plans run from the start date you choose until March 31. A crew is sent automatically whenever at least five centimeters of snow has fallen, so there is no need to call us.",
+          "Basic Plan – $180 per month. Parking areas of up to 15 spaces. Clearing completed by 9:00 A.M.",
+          "Standard Plan – $260 per month. Parking areas of up to 30 spaces and one walkway. Clearing completed by 8:00 A.M.",
+          "Priority Plan – $340 per month. Parking areas of up to 30 spaces and all walkways. Clearing completed by 6:00 A.M. Salt is spread on icy surfaces at no additional charge.",
+          "Customers on the Basic and Standard plans may add salt treatment for $25 per visit.",
+          "Refer a neighbor! When a new customer names you on the request form, you will receive $50 off your next monthly bill."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Your Snow Clearing Request",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Ignatius Bell <ibell@whitlocksnow.com>"
+          },
+          {
+            "label": "To:",
+            "value": "Odette Rasmussen <orasmussen@juniperlanevet.com>"
+          },
+          {
+            "label": "Date:",
+            "value": "December 23"
+          },
+          {
+            "label": "Subject:",
+            "value": "Your service request"
+          }
+        ],
+        "paragraphs": [
+          "Dear Ms. Rasmussen,",
+          "Thank you for your request. After reading your form, I believe that a different plan would suit you better. The one you selected does not guarantee that your lot will be cleared before your trucks arrive, whereas our Priority Plan does. I have attached an agreement for that plan. If you are happy with it, please sign and return it by December 30.",
+          "I would also like to visit your property before the first snowfall to look at the wall you described and decide where the snow should be piled. Would Tuesday, December 29, at 10:00 A.M. be convenient? The visit should take no more than 20 minutes.",
+          "Our crew leader for Stowbridge, Marguerite Tan, will come with me so that she can become familiar with the site.",
+          "Sincerely,",
+          "Ignatius Bell, Customer Accounts, Whitlock Snow Services"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What does Ms. Rasmussen mention about the stone wall?",
+        "question_zh": "關於石牆，Rasmussen 女士提到什麼？",
+        "options": [
+          "It was recently damaged.",
+          "It is hard to see in snow.",
+          "It belongs to a neighbor.",
+          "It blocks the loading door."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "她在表格中說明停車場東側的矮石牆被雪覆蓋時很難看見，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What does the Web page indicate about all plans?",
+        "question_zh": "網頁指出所有方案的共同點是什麼？",
+        "options": [
+          "Crews come without being called.",
+          "They include salt treatment.",
+          "They begin on January 4.",
+          "They cover all walkways."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "網頁說明降雪達五公分時會自動派員，不需要打電話，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What will Mr. Pascoe most likely receive?",
+        "question_zh": "Pascoe 先生最可能會得到什麼？",
+        "options": [
+          "A free salt treatment",
+          "A set of orange poles",
+          "A new service agreement",
+          "A discount on a bill"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "Rasmussen 女士在表格上寫了他的名字，而網頁說明被新客戶提名的人下期帳單可減 50 美元，因此答案是 (D)。"
+      },
+      {
+        "question_en": "Why does Mr. Bell recommend a different plan?",
+        "question_zh": "Bell 先生為什麼推薦另一個方案？",
+        "options": [
+          "The parking lot is too large.",
+          "The business has two locations.",
+          "The lot must be cleared early in the morning.",
+          "The requested plan is no longer offered."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "送貨卡車 6 點半抵達，而她選的方案不保證在那之前清完，因此答案是 (C)。"
+      },
+      {
+        "question_en": "How much will Ms. Rasmussen pay per month if she accepts Mr. Bell's suggestion?",
+        "question_zh": "若接受 Bell 先生的建議，Rasmussen 女士每月要付多少？",
+        "options": [
+          "$340",
+          "$180",
+          "$260",
+          "$285"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "Bell 先生建議 Priority Plan，網頁載明每月 340 美元，因此答案是 (A)。"
+      },
+      {
+        "question_en": "What does Mr. Bell want to do on December 29?",
+        "question_zh": "Bell 先生想在 12 月 29 日做什麼？",
+        "options": [
+          "Sign a contract",
+          "Clear the walkway",
+          "Inspect the property",
+          "Repair a wall"
+        ],
+        "answer_index": 2,
+        "explanation_zh": "他想在第一場雪之前到現場查看石牆並決定堆雪位置，因此答案是 (C)。"
+      },
+      {
+        "question_en": "Who is Ms. Tan?",
+        "question_zh": "Tan 女士是誰？",
+        "options": [
+          "The owner of a garden center",
+          "The leader of a work crew",
+          "A delivery truck driver",
+          "An accounts manager"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "信中介紹 Marguerite Tan 是 Stowbridge 地區的工作隊隊長，因此答案是 (B)。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "double",
+    "category": "notice",
+    "passages": [
+      {
+        "kind": "notice",
+        "title": "Notice to Customers: Holiday Shipping Schedule at Papyrus & Pine",
+        "meta": [
+          {
+            "label": "Date:",
+            "value": "December 17"
+          },
+          {
+            "label": "From:",
+            "value": "Papyrus & Pine Paper Wholesalers"
+          }
+        ],
+        "paragraphs": [
+          "To our valued customers:",
+          "Our warehouse will be closed on December 25 and from December 31 through January 3. Please keep the following dates in mind when planning your orders of paper, envelopes, and packaging.",
+          "Orders received by noon on December 23 will be shipped the same day. Orders received after that time will be shipped on December 28. The final shipment of the year will leave our warehouse on December 30, and regular daily shipping will resume on January 4.",
+          "Custom-printed items require an additional five working days. We are unable to accept rush requests for these products until January 11.",
+          "Customers who prefer to collect their orders may do so at our Harwell Road warehouse between 8:00 A.M. and 3:00 P.M. on any day we are open. Please wait for a confirmation message before coming.",
+          "Our customer service team will answer e-mails throughout the holiday period, although replies may take up to two days. We thank you for your business and wish you a successful new year."
+        ],
+        "table": null
+      },
+      {
+        "kind": "email",
+        "title": "E-mail: Order 60733",
+        "meta": [
+          {
+            "label": "From:",
+            "value": "Lucinda Verhoeven <lverhoeven@inkwellcards.com>"
+          },
+          {
+            "label": "To:",
+            "value": "service@papyrusandpine.com"
+          },
+          {
+            "label": "Date:",
+            "value": "December 24"
+          },
+          {
+            "label": "Subject:",
+            "value": "Order 60733"
+          }
+        ],
+        "paragraphs": [
+          "Hello,",
+          "Yesterday at about 3:00 P.M., I placed an order for 40 boxes of cream envelopes and 10 boxes of heavy white card. Only after sending it did I notice your holiday schedule. I need the envelopes for a large wedding order that my shop must complete by December 30, so I am worried that they will not arrive in time.",
+          "Would it be possible for me to collect the envelopes from your warehouse on Monday, December 28? I can be there as soon as you open. The white card is not urgent and can be shipped as usual.",
+          "In addition, I would like to order 500 gift boxes printed with our shop's logo. We used the same design last spring, so you should still have the file. There is no hurry for these; any time before the end of January would be fine.",
+          "Thank you, and happy holidays.",
+          "Lucinda Verhoeven, Inkwell Cards"
+        ],
+        "table": null
+      }
+    ],
+    "questions": [
+      {
+        "question_en": "What is the purpose of the notice?",
+        "question_zh": "這則公告的目的是什麼？",
+        "options": [
+          "To advertise a new type of paper",
+          "To announce a warehouse move",
+          "To introduce a delivery company",
+          "To inform customers about shipping dates"
+        ],
+        "answer_index": 3,
+        "explanation_zh": "公告說明假期期間的休息日與出貨日期，因此答案是 (D)。"
+      },
+      {
+        "question_en": "What is stated about customer service?",
+        "question_zh": "關於客戶服務，公告說明了什麼？",
+        "options": [
+          "It will be closed until January 4.",
+          "Responses may be slower than usual.",
+          "It is available only by telephone.",
+          "It is open from 8:00 A.M. to 3:00 P.M."
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告表示假期間仍會回覆電子郵件，但可能需要兩天，因此答案是 (B)。"
+      },
+      {
+        "question_en": "When would Ms. Verhoeven's order normally be shipped?",
+        "question_zh": "Verhoeven 女士的訂單正常會在何時出貨？",
+        "options": [
+          "On December 28",
+          "On December 23",
+          "On December 30",
+          "On January 4"
+        ],
+        "answer_index": 0,
+        "explanation_zh": "她在 12 月 23 日下午 3 點下單，已過中午，依公告會在 12 月 28 日出貨，因此答案是 (A)。"
+      },
+      {
+        "question_en": "Why does Ms. Verhoeven need the envelopes soon?",
+        "question_zh": "Verhoeven 女士為什麼急需信封？",
+        "options": [
+          "She is getting married.",
+          "She is opening a new shop.",
+          "She has to finish a customer's order.",
+          "She has run out of gift boxes."
+        ],
+        "answer_index": 2,
+        "explanation_zh": "她的店必須在 12 月 30 日前完成一筆大型婚禮訂單，因此答案是 (C)。"
+      },
+      {
+        "question_en": "What should Ms. Verhoeven do before going to the warehouse?",
+        "question_zh": "Verhoeven 女士前往倉庫之前應該做什麼？",
+        "options": [
+          "Pay a collection fee",
+          "Wait for a confirmation",
+          "Send a design file",
+          "Cancel her original order"
+        ],
+        "answer_index": 1,
+        "explanation_zh": "公告請自取的顧客收到確認訊息後再前往，因此答案是 (B)。"
+      },
+      {
+        "question_en": "What is suggested about the gift boxes?",
+        "question_zh": "關於禮物盒，文中暗示什麼？",
+        "options": [
+          "They will take longer to prepare than standard items.",
+          "They must be ordered in January.",
+          "They are needed for a wedding.",
+          "They will feature a new design."
+        ],
+        "answer_index": 0,
+        "explanation_zh": "禮物盒要印上店家標誌，而公告指出客製印刷品需要額外五個工作天，因此答案是 (A)。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "type": "single",
     "category": "advertisement",
